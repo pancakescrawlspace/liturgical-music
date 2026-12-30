@@ -6,8 +6,8 @@
     </work>
   <identification>
     <encoding>
-      <software>MuseScore Studio 4.7.5</software>
-      <encoding-date>2026-10-28</encoding-date>
+      <software>MuseScore Studio 4.7.8</software>
+      <encoding-date>2026-12-30</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="no"/>
@@ -171,8 +171,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>су́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -199,7 +200,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>шу,</text>
           </lyric>
         </note>
@@ -724,8 +725,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>я́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -752,7 +754,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ше:</text>
           </lyric>
         </note>
@@ -998,8 +1000,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>на́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -1026,7 +1029,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>ше</text>
           </lyric>
         </note>
@@ -2426,8 +2429,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ве</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -2454,7 +2458,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>ко</text>
           </lyric>
         </note>
@@ -4268,8 +4272,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ве</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -4296,7 +4301,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>ко</text>
           </lyric>
         </note>
@@ -4846,8 +4851,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ча́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -4875,7 +4881,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ли</text>
           </lyric>
         </note>
@@ -5691,8 +5697,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>о́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -5719,7 +5726,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>на:</text>
           </lyric>
         </note>
@@ -6659,8 +6666,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ю́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -6687,7 +6695,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ще:</text>
           </lyric>
         </note>
@@ -7131,8 +7139,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Не</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -7158,7 +7167,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>бе́</text>
           </lyric>
         </note>
@@ -7389,8 +7398,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>А́</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -7418,7 +7428,7 @@
         <type>quarter</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>нге</text>
           </lyric>
         </note>

@@ -12,8 +12,8 @@ U = \tweak Stem.direction #UP \etc
 \header {
   title = "Ектения сугубая"
   composer = \markup \right-column { "Киевский распев" "(ikliros)" }
-  "id: software" = "MuseScore Studio 4.7.6"
-  "id: encoding-date" = "2026-11-02"
+  "id: software" = "MuseScore Studio 4.7.8"
+  "id: encoding-date" = "2026-12-30"
 }
 \layout {
   \context {
@@ -41,9 +41,9 @@ PartPOneVoiceOneLyricsOne = \lyricmode {
   \set includeGraceNotes = ##t
   "Сла" -- "ва" "Те" -- "бе" "Гос" -- "по" -- "ди," "сла" -- "ва" "Те" -- "бе."
   "Гос" -- "по" -- "ди" "по" -- "ми" -- "луй." "Гос" -- "по" -- "ди" "по" --
-  "ми" -- \skip1 \skip1 "луй." "Гос" -- "по" -- "ди," "по" -- "ми" -- "луй,"
-  "Гос" -- "по" -- "ди," "по" -- "ми" -- "луй," "Гос" -- "по" -- "ди" "по" --
-  \skip1 "ми" -- \skip1 "луй."
+  "ми" __ \skip1 \skip1 "луй." "Гос" -- "по" -- "ди," "по" -- "ми" -- "луй,"
+  "Гос" -- "по" -- "ди," "по" -- "ми" -- "луй," "Гос" -- "по" -- "ди" "по" __
+  \skip1 "ми" __ \skip1 "луй."
 }
 
 PartPOneVoiceTwo = \relative f' {

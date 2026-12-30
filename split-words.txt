@@ -1,0 +1,137 @@
+# Words split for a melisma ("sme ___ king"), for voice-explode-mscz.py.
+#
+# The house style splits a word after a melisma syllable, since MuseScore
+# draws the melisma line only at a word's end. After that, the score can't
+# tell such a split ("sme ___ king", one word) from a melisma at the end of
+# a word ("U ___ roep", two words). This list says which splits are inside
+# a word.
+#
+# How to read a line
+#
+#   |  marks the melisma split: the place in the word where the soprano
+#      holds a syllable over several notes, and where the score therefore
+#      breaks the word in two. Left of it is the syllable with the melisma
+#      line, plus the syllables before it in the same word; right of it is
+#      the rest of the word.
+#   -  just separates syllables, as they appear in the score. It is only
+#      there to make the line readable; the script ignores hyphens, as well
+#      as case and punctuation.
+#
+# Examples:
+#
+#   sme|king        "smeking": sme ___ king. The soprano holds "sme"
+#                   (melisma line), then sings "king".
+#   a-vond-of|fer   "avondoffer": a-vond-of ___ fer. The melisma is on "of";
+#                   "a-vond-of" stays joined in the score, "fer" is split off.
+#   aan|ge-zicht    "aangezicht": aan ___ ge-zicht. The melisma is on "aan".
+#
+# A word with two melismas is split twice, so it gets two lines: in
+# "ge ___ boor ___ te" (geboorte) the lines are ge|boor and boor|te.
+#
+# What the script does with a line: in a voice that sings the melisma
+# syllable on a single note, so without a melisma line, it joins the two
+# halves again with a hyphen ("sme-king"). A split that isn't listed stays
+# split, which is right for two separate words such as "U ___ roep".
+
+# ekteniya_sugubaya_kievskaya_azbyka
+по-ми|луй
+Го|спо-ди
+Го|споди помилуй
+
+# ekteniya_sugubaya_kievskaya_ikliros
+по-ми|луй
+по|ми
+ми|луй
+
+# ekteniya_sugubaya_krymskaya
+по-ми|луй
+по|ми-луй
+
+# ekteniya_sugubaya_umilitelnaya
+сла|ва
+по-ми|луй
+Го|спо-ди
+по|ми
+ми|луй
+по|ми-луй
+
+# irmosy_rozhdestva_lavra
+я|ко
+Пре|жде
+Де|вы
+ча|щи
+Че-ло-ве-ко-лю|бче
+И-о|ну
+Сло|во
+не-вреж-ден|ну
+со-во-спи-та|ни
+от|цев
+бла|го-сло-вен
+о|браз
+ве|ки
+ве-ли-ча|ем
+
+# irmosy_vodu_proshed_anon
+су|шу
+во-пи-я|ше
+на|ше-му
+кру|га
+Че-ло-ве|ко-люб-че
+Ус-лы|шах
+пе-ча|ли
+И-о|на
+по-ю|ще
+Е|го
+Ан|гель-сти-и
+
+# irmosy_vodu_proshed_kpds42
+су́|шу
+во-пи-я́|ше
+на́|ше-му
+Че-ло-ве|ко-лю́-бче
+пе-ча́|ли
+И-о́|на
+по-ю́|ще
+Не|бе́-сна-го
+А́|нге-льсти-и
+
+# nebo_i_zemlya_allemanov
+Не|бо
+про|ро
+ро|чес-ки
+воз|ве-се-лят
+ве-се-лят|ся
+ан-ге|ли
+че-ло-ве|цы
+ду|хов
+хов|но
+тор|жест-ву
+жест-ву|ют
+пло|ти
+я|ви
+ви|ся
+су|щим
+се-дя|щим
+Де|вы
+вер|теп
+яс|ли
+при-я|ша
+пас|ты-ри-е
+про-по|ве-ду-ют
+в Виф|ле
+ле|ем
+при|но
+но|сят
+не-до-стой-ны|ми
+уст|на
+на|ми
+при|не
+не|сем
+в выш|них
+при-и|де
+я|зы
+зы|ков
+спа|се
+ра|бо
+бо|ты
+вра|жи-я

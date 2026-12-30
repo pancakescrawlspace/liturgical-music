@@ -12,8 +12,8 @@ U = \tweak Stem.direction #UP \etc
 \header {
   title = "Ектения сугубая"
   composer = \markup \right-column { "Киевская" "(азбука певческая)" }
-  "id: software" = "MuseScore Studio 4.7.6"
-  "id: encoding-date" = "2026-11-02"
+  "id: software" = "MuseScore Studio 4.7.8"
+  "id: encoding-date" = "2026-12-30"
 }
 \layout {
   \context {
@@ -48,13 +48,13 @@ PartPOneVoiceOne = \relative a' {
 PartPOneVoiceOneLyricsOne = \lyricmode {
   \set ignoreMelismata = ##t
   \set includeGraceNotes = ##t
-  "Го" -- "спо" -- "ди" "по" -- "ми" -- \skip1 "луй." "Го" -- \skip1 \skip1
-  \skip1 "спо" -- "ди" "по" -- "ми" -- \skip1 \skip1 \skip1 "луй."
+  "Го" -- "спо" -- "ди" "по" -- "ми" __ \skip1 "луй." "Го" __ \skip1 \skip1
+  \skip1 "спо" -- "ди" "по" -- "ми" __ \skip1 \skip1 \skip1 "луй."
   "Господи помилуй," "Господи поми" -- "луй," "Го" -- "спо" -- "ди" "по" -- "ми"
-  -- \skip1 "луй." "Го" -- \skip1 \skip1 \skip1 "споди помилуй," "Господи поми"
-  -- "луй," "Го" -- "спо" -- "ди" "по" -- "ми" -- \skip1 \skip1 \skip1 "луй."
-  "Го" -- \skip1 \skip1 \skip1 "споди помилуй," "Господи поми" -- "луй," "Го" --
-  "спо" -- "ди" "по" -- "ми" -- \skip1 "луй."
+  __ \skip1 "луй." "Го" __ \skip1 \skip1 \skip1 "споди помилуй," "Господи поми"
+  -- "луй," "Го" -- "спо" -- "ди" "по" -- "ми" __ \skip1 \skip1 \skip1 "луй."
+  "Го" __ \skip1 \skip1 \skip1 "споди помилуй," "Господи поми" -- "луй," "Го" --
+  "спо" -- "ди" "по" -- "ми" __ \skip1 "луй."
 }
 
 PartPOneVoiceTwo = \relative e' {

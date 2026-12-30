@@ -7,8 +7,8 @@
   <identification>
     <creator type="composer">Напев Троице-Сергиевой лавры</creator>
     <encoding>
-      <software>MuseScore Studio 4.7.7</software>
-      <encoding-date>2026-11-22</encoding-date>
+      <software>MuseScore Studio 4.7.8</software>
+      <encoding-date>2026-12-30</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
       <supports element="print" attribute="new-page" type="no"/>
@@ -798,8 +798,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>я</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -825,7 +826,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ко</text>
           </lyric>
         </note>
@@ -916,8 +917,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Пре</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -943,7 +945,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>жде</text>
           </lyric>
         </note>
@@ -1235,8 +1237,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Де</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -1262,7 +1265,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>вы</text>
           </lyric>
         </note>
@@ -2269,8 +2272,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ча</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -2296,7 +2300,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>щи,</text>
           </lyric>
         </note>
@@ -3740,8 +3744,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>лю</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -3769,7 +3774,7 @@
           <fermata type="upright"/>
           </notations>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>бче.</text>
           </lyric>
         </note>
@@ -3867,8 +3872,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>о</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -3894,7 +3900,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ну</text>
           </lyric>
         </note>
@@ -4227,8 +4233,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Сло</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -4254,7 +4261,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>во</text>
           </lyric>
         </note>
@@ -4799,8 +4806,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ден</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -4828,7 +4836,7 @@
           <fermata type="upright"/>
           </notations>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ну.</text>
           </lyric>
         </note>
@@ -5020,8 +5028,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>та</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -5047,7 +5056,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ни,</text>
           </lyric>
         </note>
@@ -5655,8 +5664,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>от</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -5686,7 +5696,7 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>цев</text>
           <extend/>
           </lyric>
@@ -5752,8 +5762,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>бла</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -5779,7 +5790,7 @@
         <type>half</type>
         <stem>up</stem>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>begin</syllabic>
           <text>го</text>
           </lyric>
         </note>
@@ -6146,8 +6157,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>о</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -6173,7 +6185,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>браз:</text>
           </lyric>
         </note>
@@ -6467,8 +6479,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>Де</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -6494,7 +6507,7 @@
         <voice>1</voice>
         <type>whole</type>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>вы,</text>
           </lyric>
         </note>
@@ -7013,8 +7026,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>begin</syllabic>
+          <syllabic>single</syllabic>
           <text>ве</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -7042,7 +7056,7 @@
           <fermata type="upright"/>
           </notations>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ки.</text>
           </lyric>
         </note>
@@ -7871,8 +7885,9 @@
           <slur type="start" number="1"/>
           </notations>
         <lyric number="1">
-          <syllabic>middle</syllabic>
+          <syllabic>end</syllabic>
           <text>ча</text>
+          <extend/>
           </lyric>
         </note>
       <note>
@@ -7900,7 +7915,7 @@
           <fermata type="upright"/>
           </notations>
         <lyric number="1">
-          <syllabic>end</syllabic>
+          <syllabic>single</syllabic>
           <text>ем.</text>
           </lyric>
         </note>

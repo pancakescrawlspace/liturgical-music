@@ -12,8 +12,8 @@ U = \tweak Stem.direction #UP \etc
 \header {
   title = "Ектения сугубая"
   composer = \markup \right-column { "Крымская" "(азбука певческая)" }
-  "id: software" = "MuseScore Studio 4.7.6"
-  "id: encoding-date" = "2026-11-02"
+  "id: software" = "MuseScore Studio 4.7.8"
+  "id: encoding-date" = "2026-12-30"
 }
 \layout {
   \context {
@@ -43,11 +43,11 @@ PartPOneVoiceOne = \relative bes' {
 PartPOneVoiceOneLyricsOne = \lyricmode {
   \set ignoreMelismata = ##t
   \set includeGraceNotes = ##t
-  "Гос" -- "по" -- "ди," "по" -- "ми" -- \skip1 "луй." "Гос" -- "по" -- "ди," __
-  \skip1 "по" -- \skip1 "ми" -- "луй." "Гос" -- "поди, помилуй, Господи, поми"
-  -- "луй," "Гос" -- "по" -- "ди," "по" -- "ми" -- \skip1 "луй." "Гос" --
+  "Гос" -- "по" -- "ди," "по" -- "ми" __ \skip1 "луй." "Гос" -- "по" -- "ди," __
+  \skip1 "по" __ \skip1 "ми" -- "луй." "Гос" -- "поди, помилуй, Господи, поми"
+  -- "луй," "Гос" -- "по" -- "ди," "по" -- "ми" __ \skip1 "луй." "Гос" --
   "поди, помилуй, Господи, поми" -- "луй," "Гос" -- "по" -- "ди," __ \skip1 "по"
-  -- \skip1 "ми" -- "луй."
+  __ \skip1 "ми" -- "луй."
 }
 
 PartPOneVoiceTwo = \relative g' {
