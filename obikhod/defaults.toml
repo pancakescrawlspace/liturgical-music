@@ -1,0 +1,5 @@
+# Videos of the scores in obikhod/ (tools/make-videos.py obikhod/NAME), as the
+# Znamenny ones: reflow's own layout, Arachno's piano
+[video.single]
+instrument = "Arachno-SoundFont-1.0:Grand Piano"
+volume_db = 0.1

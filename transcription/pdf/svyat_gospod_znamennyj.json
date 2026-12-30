@@ -1,0 +1,13 @@
+{
+ "pdf": "references/znamenny/azbyka_series/13_svyat-gospod_znamennyj-raspev.pdf",
+ "title": "Свят Господь Бог наш",
+ "sub": "на 8 гласов",
+ "fix_all": {
+  "Ст7ъ": "Свят",
+  "бг7ъ": "Бог"
+ },
+ "caps": [
+  "господь",
+  "бог"
+ ]
+}

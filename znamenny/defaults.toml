@@ -1,0 +1,5 @@
+# Videos of the Znamenny scores (tools/make-videos.py znamenny/NAME): reflow's own
+# layout, Arachno's piano (the whole-score videos' sound)
+[video.single]
+instrument = "Arachno-SoundFont-1.0:Grand Piano"
+volume_db = 0.1

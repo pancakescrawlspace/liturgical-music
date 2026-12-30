@@ -1,0 +1,4 @@
+# the piano can't hold the long notes: choir aahs
+[video.single]
+instrument = "Arachno-SoundFont-1.0:Choir Aahs"
+volume_db = -0.8

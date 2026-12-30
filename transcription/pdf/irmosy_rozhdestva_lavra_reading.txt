@@ -1,0 +1,78 @@
+# Lavra Irmologion ch. 2 (1982), Christmas canon I irmoi, read by eye from enlarged crops (lines named)
+# and zooms. Key two flats (b = B flat, e = E flat). One line per printed bar (| in the source).
+# ode 1: PDF p. 5 staves 5-7 (printed p. 7); the pitches as first read on 2026-11-19,
+# but the phrase-end notes then read as breves are whole notes: the same glyph as in odes 3-9 (zoomed side by side)
+b4:2 b4:2 c5:2 d5:1 c5:2 d5:2 e5:2 d5:2 e5:1   # p5 s5: Хри-стос ра-жда-е-тся, сла-ви-те!
+d5:2 d5:2 c5:2 (d5:2 e5:2) d5:2 c5:2 b4:1   # p5 s5: Хри-стос с_Не-бес, сря-щи-те!
+d5:2 f5:1 d5:2 e5:2 f5:1 f5:2 f5:2 f5:2 d5:2 e5:1   # p5 s6: Хри-стос на зем-ли, во-зно-си-те-ся!
+f5:1 f5:2 f5:2 f5:2 f5:2 f5:2 (f5:1 e5:2) d5:2   # p5 s6: Пой-те Го-спо-де-ви вся зе- (no bar line at the staff's end)
+e5:1   # p5 s7: -мля
+d5:2 e5:2 f5:2 d5:2 e5:1   # p5 s7: и ве-се-ли-ем
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 (d5:2 c5:2) d5:2 e5:2 d5:1 c5:1 b4:1^ |.   # p5 s7: во-спой-те, лю-ди-е, я-ко про-сла-ви-ся.
+# ode 3: PDF p. 8 staff 12 (printed p. 10), p. 9 staves 1-2 (printed p. 11)
+(b4:1 c5:2) d5:2 e5:1 d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:1 e5:1   # p8 s12: Пре-жде век от От-ца рож-ден-но-му не-тлен-но Сы-ну (zoom: Пре B4 whole + C5 half slurred; век, Сы, ну wholes)
+d5:2 d5:2 d5:2 d5:2 c5:2 d5:2 (e5:2 d5:2) e5:1   # p9 s1: и в_по-сле-дня-я от Де-вы (lyrics: «в» with «по»)
+d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 d5:2 e5:1   # p9 s1: во-пло-щен-но-му без-се-мен-но,
+d5:2 e5:2 d5:1 d5:2 d5:2 c5:2 d5:2 e5:1   # p9 s2: Хри-сту Бо-гу во-зо-пи-им:
+d5:2 e5:2 f5:1 f5:1 e5:1   # p9 s2: воз-не-сый рог наш,
+(d5:2 c5:2) d5:2 e5:2 d5:1 c5:1 b4:1^ |.   # p9 s2: Свят е-си, Го-спо-ди. (fermata, final double bar)
+# ode 4: PDF p. 11 staves 11-12 (printed p. 13), p. 12 staves 1-2 (printed p. 14)
+b4:2 c5:2 d5:1 d5:2 d5:2 c5:2 b4:2 c5:2 d5:2 e5:1   # p11 s11: Жезл из ко-ре-не И-е-ссе-о-ва
+d5:2 f5:2 f5:2 f5:2 f5:2 d5:2 e5:1   # p11 s11: и цвет от не-го, Хри-сте, (no bar line at the staff's end)
+d5:2 d5:1 c5:2 d5:2 e5:2 d5:2 e5:1   # p11 s12: от Де-вы про-зябл е-си,
+d5:2 e5:2 (f5:2 g5:2) f5:1 e5:1   # p11 s12: из го-ры, Хваль-ный,
+d5:2 d5:2 d5:2 d5:2 c5:2   # p11 s12: при-о-се-нен-ны- (no bar line at the staff's end)
+d5:2 (e5:2 d5:2) e5:1   # p12 s1: -я ча-щи, (the bar began on p11 s12)
+d5:2 f5:2 f5:2 f5:2 f5:2 f5:1 e5:1   # p12 s1: при-шел е-си, во-площ-ся
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 d5:2   # p12 s1: от Не-и-ску-со-муж-ны-я, (no bar line at the staff's end)
+d5:2 d5:2 d5:2 d5:2 d5:2 e5:2 f5:1 e5:1   # p12 s2: Не-ве-ще-ствен-ный и Бо-же.
+d5:2 d5:2 d5:2 c5:2 d5:2 e5:2 d5:1 c5:1 b4:1^ |.   # p12 s2: Сла-ва си-ле Тво-ей, Го-спо-ди.
+# ode 5: PDF p. 15 staves 4-7 (printed p. 17)
+b4:2 c5:2 d5:1 c5:2 b4:2 c5:2 d5:2 e5:1   # p15 s4: Бог сый ми-ра, О-тец щед-рот,
+d5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2   # p15 s4: Ве-ли-ка-го Со-ве-та Тво- (no bar line at the staff's end)
+f5:2 f5:2 f5:2 d5:2 d5:1   # p15 s5: -е-го Ан-ге-ла,
+d5:1 d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 d5:1 c5:2 d5:2 e5:1   # p15 s5: мир по-да-ва-ю-ща, по-слал е-си нам;
+f5:1 f5:2 f5:2 f5:2 f5:2 d5:2 e5:2 f5:1 f5:2 f5:2 f5:2 d5:2 e5:1   # p15 s6: тем, Бо-го-ра-зу-ми-я к_све-ту на-ставль-ше-ся,
+b4:2 d5:2 d5:2 d5:2   # p15 s6: от но-щи ут- («от» B flat 4, zoomed; no bar line at the staff's end)
+b4:2 c5:2 d5:2 e5:1   # p15 s7: -ре-ню-ю-ще, (the bar began on s6)
+d5:2 e5:2 f5:1 f5:1 e5:1   # p15 s7: сла-во-сло-вим Тя,
+d5:2 c5:2 d5:2 e5:2 (d5:1 c5:1) b4:1^ |.   # p15 s7: Че-ло-ве-ко-лю-бче.
+# ode 6: PDF p. 18 staves 4-7 (printed p. 20)
+b4:2 c5:2 d5:1 c5:2 b4:2 (c5:2 d5:2) e5:1   # p18 s4: Из у-тро-бы И-о-ну
+d5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:1 e5:1   # p18 s4: мла-ден-ца из-бле-ва мор-ский зверь,
+d5:2 e5:2 f5:1 d5:1 e5:1   # p18 s5: я-ко-ва при-ят:
+d5:1 d5:2 d5:2 d5:2 d5:2 c5:2 d5:2 (e5:2 d5:2) e5:1   # p18 s5: в_Де-ву же всель-ше-е-ся Сло-во
+d5:2 f5:2   # p18 s5: и плоть (no bar line at the staff's end)
+f5:2 f5:2 f5:2 f5:2 f5:1 f5:2 d5:2 d5:2 d5:2 d5:2 e5:2 f5:1 e5:1   # p18 s6: при-ем-ше-е прой-де, со-хран-ше-е не-тлен-ну: (the bar began on s5)
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2   # p18 s6: Е-го-же, бо не по- (no bar line at the staff's end)
+d5:2 d5:2 d5:2 c5:2 d5:2 e5:1   # p18 s7: -стра-да ис-тле-ни-я, (the bar began on s6)
+f5:1 f5:2 f5:2 f5:2 f5:2 e5:1 d5:2 e5:2 (d5:1 c5:1) b4:1^ |.   # p18 s7: Рожд-шу-ю со-хра-ни не-вреж-ден-ну.
+# ode 7: PDF p. 21 staves 8-11 (printed p. 23)
+b4:2 b4:2 b4:2 b4:2 c5:2 d5:2 d5:2 d5:2 d5:2 c5:2 d5:2 (e5:2 d5:2) e5:1   # p21 s8: От-ро-цы, бла-го-че-сти-ю со-во-спи-та-ни,
+d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 d5:2 e5:2 f5:1 e5:1   # p21 s9: зло-че-сти-ва-го ве-ле-ни-я не-брег-ше,
+d5:2 d5:2 d5:2 d5:2 d5:2   # p21 s9: о-гнен-на-го пре- (no bar line at the staff's end)
+d5:2 d5:2 d5:2 d5:2 c5:2 d5:2 e5:2 d5:2 e5:1   # p21 s10: -ще-ни-я не у-бо-я-ша-ся, (the bar began on s9)
+e5:2 d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:1   # p21 s10: но по-сре-ди пла-ме-не сто-я- (no bar line at the staff's end)
+f5:2 e5:2 f5:1 e5:1   # p21 s11: -ще, по-я-ху: (the bar began on s10)
+(d5:2 e5:2) (f5:2 g5:2) f5:1 e5:1   # p21 s11: от-цев Бо-же,
+(d5:2 c5:2) d5:2 e5:2 d5:1 c5:1 b4:1^ |.   # p21 s11: бла-го-сло-вен е-си.
+# ode 8: PDF p. 25 staves 5-9 (printed p. 27), the irmos only (the book prints the refrain «Хвалим, благословим» before it, staves 3-4)
+f5:2 f5:2 d5:2 e5:2 f5:1 f5:2 d5:2 e5:1   # p25 s5: Чу-да пре-е-сте-ствен-на-го
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2   # p25 s5: ро-со-да-тель-на-я (no bar line at the staff's end)
+d5:2 d5:2 d5:2 d5:2 d5:2 (c5:2 d5:2) e5:1   # p25 s6: и-зо-бра-зи пещь о-браз: (the bar began on s5)
+d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 d5:2 e5:1   # p25 s6: не бо, я-же при-ят, па-лит ю-ны-я,
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 (c5:2 d5:2) e5:1   # p25 s7: я-ко ни-же огнь Бо-же-ства Де-вы,
+d5:2 e5:2 f5:2 f5:2 f5:2 f5:1 e5:1   # p25 s7: в_Ню-же вни-де у-тро-бу.
+d5:1 b4:2 c5:2 d5:1 d5:2 d5:2 c5:2 d5:2 e5:1   # p25 s8: Тем, во-спе-ва-ю-ще, во-спо-ем:
+d5:2 d5:2 d5:2 e5:2 f5:2 f5:2 f5:2   # p25 s8: да бла-го-сло-вит тварь вся (no bar line at the staff's end)
+f5:2 d5:2 e5:1   # p25 s9: Го-спо-да (the bar began on s8)
+d5:2 d5:2 d5:2 d5:2 d5:2 d5:2 e5:2 (d5:1 c5:1) b4:1^ |.   # p25 s9: и пре-воз-но-сит во вся ве-ки.
+# ode 9: PDF p. 29 staves 9-12 (printed p. 31), the irmos only (after «Первого канона. Припев 1», staves 7-8)
+f5:2 d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:2 d5:2 e5:1   # p29 s9: Та-ин-ство стран-но-е ви-жу и пре-слав-но-е:
+d5:1 c5:2 d5:2 e5:1   # p29 s10: Не-бо-вер-теп,
+d5:2 f5:2 f5:2 f5:2 f5:2 f5:2 f5:1 e5:1   # p29 s10: пре-стол Хе-ру-вим-ский-Де-ву,
+d5:1   # p29 s10: яс- (no bar line at the staff's end)
+d5:2 d5:2 c5:2 d5:2 e5:1   # p29 s11: -ли-вме-сти-ли-ще, (the bar began on s10)
+f5:2 f5:2 d5:2 e5:2 f5:2 f5:2 f5:2 f5:2 f5:2   # p29 s11: в_них-же воз-ле-же Не-вме-сти-мый (no bar line at the staff's end)
+f5:2 f5:1 e5:1   # p29 s12: Хри-стос Бог: (the bar began on s11)
+d5:2 d5:2 d5:2 d5:2 d5:2 c5:2 d5:2 e5:1 d5:2 e5:2 (d5:1 c5:1) b4:1^ |.   # p29 s12: Е-го же, вос-пе-ва-ю-ще, ве-ли-ча-ем.

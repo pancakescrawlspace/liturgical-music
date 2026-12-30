@@ -1,0 +1,55 @@
+{
+  "pdf": "references/geboorte_des_heren/nebo-i-zemlya-allemanov.pdf",
+  "out": "nebo_i_zemlya_allemanov.mscz",
+  "title": "Небо и земля",
+  "subtitle": "Стихира на литии Рождества Христова",
+  "composer": "свящ. Д. В. Аллеманов, op. 34",
+  "style_from": "nebo_i_zemlya_allemanov.mscz",
+  "lyric_font": "TimesFL32",
+  "bracket": true,
+  "above": "^Умеренно",
+  "meter": [
+    2,
+    2,
+    "cut"
+  ],
+  "tempo": [
+    "half",
+    58
+  ],
+  "fix": [
+    [
+      2,
+      2,
+      37,
+      1,
+      {
+        "p": [
+          [
+            "C",
+            0,
+            3,
+            false
+          ]
+        ]
+      }
+    ],
+    [
+      2,
+      2,
+      37,
+      2,
+      {
+        "p": [
+          [
+            "C",
+            0,
+            3,
+            false
+          ]
+        ]
+      }
+    ]
+  ],
+  "fix_note": "m37: the PDF draws the bass halves C3 on a stem from the tenor's C4, with a second C4 head under the tenor's (a C4+C3 chord in Finale): the bass is C3"
+}
