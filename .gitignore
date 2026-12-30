@@ -5,3 +5,4 @@
 __pycache__/
 # the downloaded sources (download-references.sh fetches them; see docs/*_sources.md and znamenny/znamenny_sources.md)
 references/
+IDEAS.md
