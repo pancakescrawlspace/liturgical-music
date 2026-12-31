@@ -44,6 +44,8 @@ of a score video.
   - how to read square notation;
   - an English translation of I. Voznesensky, *Church Singing of Orthodox
     South-Western Rus'* (1898), in `docs/voznesensky_translation/`;
+  - an English translation of V. Metallov, *Outline of the History of Orthodox
+    Church Singing in Russia* (1893), in `docs/metallov_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
