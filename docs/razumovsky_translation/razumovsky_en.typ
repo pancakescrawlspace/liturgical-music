@@ -1,0 +1,16 @@
+// English translation of Дим. Разумовскій, «Церковное пѣніе въ Россіи (опытъ историко-техническаго
+// изложенія)», Moscow 1867–69 (public domain).
+// Source: the scan of azbyka.ru (https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/).
+// The fonts are those of the Metallov translation; build, in this directory:
+//   typst compile --font-path ../metallov_translation/fonts razumovsky_en.typ   (makes razumovsky_en.pdf)
+
+#import "common.typ": *
+#show: edition
+#set document(title: "Church Singing in Russia (D. Razumovsky, 1867–69) — English translation",
+  author: "D. V. Razumovsky (translation)")
+#include "front.typ"
+#include "d1c1.typ"
+#include "d1c2.typ"
+#include "d1c3.typ"
+#include "d1c4.typ"
+#include "d2c5.typ"
