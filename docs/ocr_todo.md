@@ -11,7 +11,8 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ## Next
 
-- [ ] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On the Church Singing of the Orthodox Greco-Russian Church: the Great and Little Znamenny Chant*), 2nd ed., Riga 1890, about 230 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout.
+- [x] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant*), 2nd ed., Riga 1890, 229 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout: [done](voznesensky_znamenny_translation/znamenny_en.pdf), except p. 129.
+- [ ] Find p. 129 of the same book, which is missing from the scan on azbyka.ru (p. 132 stands in its place), and its musical appendices (the lines of each tone, the fitnik), probably a separate volume, Riga 1889.
 
 ## Public domain
 

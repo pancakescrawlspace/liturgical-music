@@ -84,4 +84,28 @@
   #v(3mm)
   #align(center, line(length: 20mm, stroke: 0.5pt))
 ]
+#pagebreak()
+
+#nohead
+#[
+  #set text(size: 9.4pt)
+  #set par(leading: lead(9.4pt, 11.9pt), spacing: lead(9.4pt, 11.9pt))
+  #align(center, text(font: condensed, weight: "medium", size: 11pt)[Note on this translation])
+  #v(2mm)
+  In this book Fr.~Ioann Voznesensky (born 1838), who had taught Greek and church singing at the Kostroma Seminary, lays the foundation for his studies of the chants of the Russian Church. The first five sections treat of church reading and singing in general, of the eight tones, and of the chants and books of the Russian Church; the other nine take the melodies of Znamenny chant apart into their lines, and show how these are built, varied, adorned and joined to the text.
+
+  _Its age._ The book is of 1890, and its history of the eight tones is that of its time. The system is no longer held to be the work of St~John of Damascus alone; Byzantine chant is no longer derived straight from the scales of the ancient Greeks; and the oldest Russian notation is read as a branch of the Byzantine. What Voznesensky says of Lydian and Hypolydian tonalities is best taken as his way of describing the melodies. His descriptions of the melodies themselves rest on the notated books, and can be checked against them. A few notes point out what is plainly out of date; the rest is left to the reader.
+
+  _Terms._ #ru[_Роспѣвъ_] is "chant" (Znamenny, Kievan, Bulgarian); #ru[_напѣвъ_], the particular way in which a hymn or tone is sung, is kept as _napev_, plural _napevy_. A "line" (#ru[_строка_]) is a melodic line, the phrase to which one line of the text is sung. The "dominant" (#ru[_господствующій звукъ_]) is the note on which a melody chiefly dwells, not the fifth degree of a scale. "Staffless" or "kryuk" notation is that of the neumes, "linear" that of the staff; "notated" is said of both. Words such as _popevka, kulizma, fita, pochin_ are kept.
+
+  _Layout._ It follows the print. The numbers in the outer margin, and those in the contents, are its pages. Letterspacing is the print's way of stressing a word; italics are used here for the names of notes, for the letters of examples and for the English titles of books. Voznesensky's own notes have his marks, #super[1]) and #super[2]), beginning again on each page; the notes lettered a, b, c are the translation's, and so is everything in square brackets.
+
+  _Music._ The staves are taken from the print, with its words under the notes; only the headings and captions are in English. The strokes and dots at the beginning are the C clef: #it[do] is on the line between the dots.
+
+  _Quotations_ keep the original too, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note or above its English. Hymns are named by their first words in the original.
+
+  _What is missing._ Page~129 is wanting in the scan used here, and its place is marked in §~8. The musical appendices to which Voznesensky refers (the lines of each tone, and the _fitnik_) are not in this volume either.
+
+  _Corrections._ The list of misprints at the end of the print has been worked into the text, and, on pp.~127 and 146, into the music. Other small misprints are corrected silently; where the print is doubtful or mistaken in a fact, a note or a bracket says so.
+]
 #pagebreak(to: "odd")

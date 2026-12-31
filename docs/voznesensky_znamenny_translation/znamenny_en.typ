@@ -6,7 +6,7 @@
 
 #import "common.typ": *
 #show: edition
-#set document(title: "On the Church Singing of the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant (I. Voznesensky, 1890) — English translation",
+#set document(title: "On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant (I. Voznesensky, 1890) — English translation",
   author: "I. Voznesensky (translation)")
 #include "front.typ"
 #counter(page).update(1)

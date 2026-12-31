@@ -53,6 +53,9 @@ of a score video.
     (1888), in `docs/voznesensky_osmoglasie_translation/`;
   - an English translation of Archpriest D. Razumovsky, *Church Singing in
     Russia* (1867–69), in `docs/razumovsky_translation/`;
+  - an English translation of I. Voznesensky, *On Church Singing in the
+    Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant* (1890),
+    in `docs/voznesensky_znamenny_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
