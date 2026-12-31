@@ -93,7 +93,7 @@ A suggested reading order for the theory behind the eight-tone system and the hi
 
   A compact history in four parts. I: singing in the early Church, with ancient Greek music (tetrachords, their joining, the modes), eight-tone singing in East and West in the 4th–7th centuries, John of Damascus, early notation. II: Russian melodic singing: the beginnings, Znamenny chant and its history, aids to reading the neumes, the history of the chant-book texts (correction of khomonia), singing schools in North-Eastern and South-Western Rus', the later chants. III–IV: harmonised singing from partesny singing to Bortniansky, Turchaninov, Lvov, Bakhmetev, the Court chant and the composers of Metallov's day. Compared: the best short pre-1917 survey; covers the ground of Martynov in a fraction of the space, with the 19th-century view of the Greek origins of the tones.
 
-- Протопопов С., прот. [О художественном элементе в православном церковном пении](https://azbyka.ru/otechnik/Sergij-Protopopov/o-hudozhestvennom-elemente-v-pravoslavnom-tserkovnom-penii/). 1901.
+- Протопопов С., прот. [О художественном элементе в православном церковном пении](https://azbyka.ru/otechnik/Sergij-Protopopov/o-hudozhestvennom-elemente-v-pravoslavnom-tserkovnom-penii/). 1901. English translation: [PDF](protopopov_translation/protopopov_en.pdf).
 
   A defence (about 22,000 words) of artistic, harmonised church singing against calls for plain unison: purely diatonic harmony is too uniform and lacks expression, and the music should follow the meaning and place of each hymn in the service; much of the book goes through the Vigil and the Liturgy hymn by hymn. Compared: the opposite pole to Voznesensky's 1891 programme and to Nikolaev.
 

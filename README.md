@@ -46,6 +46,8 @@ of a score video.
     South-Western Rus'* (1898), in `docs/voznesensky_translation/`;
   - an English translation of V. Metallov, *Outline of the History of Orthodox
     Church Singing in Russia* (1893), in `docs/metallov_translation/`;
+  - an English translation of Fr. S. Protopopov, *On the Artistic Element in
+    Orthodox Church Singing* (1901), in `docs/protopopov_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
