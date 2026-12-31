@@ -21,3 +21,4 @@
 #include "s09.typ"
 #include "s10.typ"
 #include "s11.typ"
+#include "s12.typ"
