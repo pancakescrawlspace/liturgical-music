@@ -78,10 +78,10 @@
 })
 // the short rule between two subjects
 #let rule = block(width: 100%, above: 10pt, below: 10pt, align(center, line(length: 16mm, stroke: 0.4pt)))
-// #sect("1", [title]): a section title; a hidden heading feeds the PDF outline
-#let sect(num, title) = block(width: 100%, above: 20pt, below: 14pt, sticky: true, {
+// #sect("1")[title]: a section title (note: a footnote to it); a hidden heading feeds the PDF outline
+#let sect(num, title, note: none) = block(width: 100%, above: 20pt, below: 14pt, sticky: true, {
   place(hide(heading(level: 1, outlined: true, [§ #num. #title])))
-  narrow(size: 11.6pt, x: 82%)[§ #num. #title]
+  narrow(size: 11.6pt, x: 82%)[§ #num. #title#note]
 })
 // a subtitle in spaced capitals (TONE ONE)
 #let tone-head(body, at-start: none) = block(width: 100%, above: 17pt, below: 12pt, sticky: true, {

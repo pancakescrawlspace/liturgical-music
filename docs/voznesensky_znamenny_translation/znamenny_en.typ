@@ -12,3 +12,6 @@
 #counter(page).update(1)
 #include "s01.typ"
 #include "s02.typ"
+#include "s03.typ"
+#include "s04.typ"
+#include "s05.typ"
