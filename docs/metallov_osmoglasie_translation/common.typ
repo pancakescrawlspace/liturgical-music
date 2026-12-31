@@ -74,10 +74,12 @@
 // The tables of popevki. #pop("t57-1", w, (x, n, [Russian], [English]), …): a staff from the print, w
 // pixels wide, with the names of its popevki over it, each beginning at x: the print's, and the
 // English under it
+#let tone-now = state("tone", 0)
 #let pop(name, w, ..items, gap: 6.5pt) = block(width: 100%, breakable: false, above: gap, below: 0pt, {
   set par(first-line-indent: 0pt, justify: false)
   set text(hyphenate: false)
   block(width: 100%, height: 20.5pt, above: 0pt, below: 0pt, for (x, n, r, e) in items.pos() {
+    place(top + left, context [#metadata(n)#label("p-" + str(tone-now.get()) + "-" + str(n))])
     place(top + left, dx: x * px, box({
       let num = text(font: modern, weight: "bold", size: 8.8pt, number-type: "lining")[#n.]
       grid(columns: 2, column-gutter: 4pt, row-gutter: 3.4pt, num, text(size: 9.1pt, lang: "ru", r), [], text(size: 8.2pt, style: "italic", fill: luma(75), e))
@@ -93,11 +95,48 @@
   }) }
   image("img/" + name + ".png", width: w * px)
 })
-#let tone(num) = block(width: 100%, above: 17pt, below: 11pt, sticky: true, {
+#let tone(num) = tone-now.update(num) + block(width: 100%, above: 17pt, below: 11pt, sticky: true, {
   place(hide(heading(level: 2, outlined: true, [Tone #num])))
   set par(first-line-indent: 0pt)
   align(center, scale(x: 135%, reflow: true, text(font: modern, weight: "bold", size: 12.5pt, tracking: 0.16em, number-type: "lining")[Tone #num.]))
 })
+
+// Church Slavonic type of the headings over the two hymns: Ponomar Unicode (OFL 1.1)
+#let slav(body) = text(font: "Ponomar Unicode", lang: "cu", hyphenate: false, body)
+
+// A brace opening to the right, w wide and h high, with its point at the height m; t is the weight of the stem
+#let brace(w, h, m: none, t: 1.1pt) = {
+  let m = if m == none { h / 2 } else { m }
+  let s = w * 0.42 // the stem
+  let r = calc.min(w * 1.5, h * 0.22)
+  let half(sy, e) = curve(fill: black, stroke: 0.25pt + black,
+    curve.move((w, sy)),
+    curve.cubic((w * 0.72, sy + e * r * 0.25), (s, sy + e * r * 0.6), (s, sy + e * r)),
+    curve.line((s, m - e * r)),
+    curve.cubic((s, m - e * r * 0.4), (w * 0.2, m - e * r * 0.12), (0pt, m)),
+    curve.cubic((w * 0.3, m - e * r * 0.16), (s + t, m - e * r * 0.45), (s + t, m - e * r)),
+    curve.line((s + t, sy + e * r)),
+    curve.cubic((s + t, sy + e * r * 0.6), (w * 0.8, sy + e * r * 0.25), (w, sy)),
+    curve.close())
+  box(width: w, height: h, { place(top + left, half(0pt, 1)); place(top + left, half(h, -1)) })
+}
+
+// The music of the two hymns, set out as in the print. Measures are those of the scan at 150 dpi, from the
+// corner (x0, y0). staves: (name, x, y, w); nums: (x, y, [1.]); braces: (x, y, w, h, point, weight);
+// labels: (x, y, size, body), turned to read upwards, centred on (x, y)
+// vs draws the staves nearer together
+#let score(x0, y0, height, vs: 1, staves: (), nums: (), braces: (), labels: ()) = {
+  let u = 98mm / 919
+  block(width: 100%, height: height * u * vs, breakable: false, {
+    set par(first-line-indent: 0pt, justify: false)
+    set text(hyphenate: false, number-type: "lining")
+    let at(x, y, body) = place(top + left, dx: (x - x0) * u, dy: (y - y0) * u * vs, body)
+    for (name, x, y, w) in staves { at(x, y, image("img/" + name + ".png", width: w * px)) }
+    for (x, y, t) in nums { at(x, y, place(bottom + left, text(font: modern, weight: "bold", size: 9.6pt, bottom-edge: "baseline", t))) }
+    for (x, y, w, h, m, t) in braces { at(x, y, brace(w * u, (h * vs + 48 * (1 - vs)) * u, m: (m * vs + 24 * (1 - vs)) * u, t: t)) }
+    for (x, y, size, t) in labels { at(x, y, place(center + horizon, rotate(-90deg, reflow: true, box(text(font: modern, size: size, t))))) }
+  })
+}
 
 #let has-note(c) = {
   if c.func() == footnote { true }
@@ -121,7 +160,16 @@
         else { align(center)[#box(baseline: -0.25em, line(length: 5mm, stroke: 0.4pt))#h(0.5em)#counter(page).display()#h(0.5em)#box(baseline: -0.25em, line(length: 5mm, stroke: 0.4pt))] }
       }
     },
-    footer: none)
+    footer: none,
+    // the rule between the columns of the index
+    background: context {
+      let ys = query(<idx-item>).map(m => m.location().position()).filter(p => p.page == here().page()).map(p => p.y)
+      if ys.len() > 0 {
+        let first = query(<idx-item>).first().location().page() == here().page()
+        let top-y = if first or calc.min(..ys) > margin-top + 15mm { calc.min(..ys) - 8pt } else { margin-top }
+        place(top + left, dx: page-w / 2, dy: top-y, line(angle: 90deg, length: calc.max(..ys) + 3pt - top-y, stroke: 0.4pt))
+      }
+    })
   set text(font: serif, size: body-size, lang: "en", hyphenate: true, number-type: "old-style")
   set par(justify: true, leading: lead(body-size, pitch), spacing: lead(body-size, pitch),
     first-line-indent: (amount: 8mm, all: true))
