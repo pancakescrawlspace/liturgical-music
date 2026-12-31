@@ -19,3 +19,4 @@
 #include "s07.typ"
 #include "s08.typ"
 #include "s09.typ"
+#include "s10.typ"
