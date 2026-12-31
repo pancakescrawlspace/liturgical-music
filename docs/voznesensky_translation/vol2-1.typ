@@ -15,7 +15,7 @@
   #v(0.3em)
   #text(size: 9.5pt)[Published by P. Jurgenson, agent of the Court Chapel, of the Imperial Russian Musical Society and of the Moscow Conservatory. Moscow, Neglinny proezd 14; Leipzig, Thalstrasse 19; St Petersburg, J. Jurgenson; Warsaw, G. Sennewald. 1898.]
   #v(0.2em)
-  #text(size: 9.5pt)[Printing permitted by the Moscow Spiritual Censorship Committee. Moscow, 30 April 1898. Censor: Priest Grigory Dyachenko. — P. Jurgenson's steam music press, Moscow.]
+  #text(size: 9.5pt)[Printing permitted by the Moscow Spiritual Censorship Committee. Moscow, 30 April 1898. Censor: Fr.~Grigory Dyachenko. — P. Jurgenson's steam music press, Moscow.]
 ]
 
 #figure(
