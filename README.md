@@ -48,6 +48,9 @@ of a score video.
     Church Singing in Russia* (1893), in `docs/metallov_translation/`;
   - an English translation of Fr. S. Protopopov, *On the Artistic Element in
     Orthodox Church Singing* (1901), in `docs/protopopov_translation/`;
+  - an English translation of I. Voznesensky, *The Eight-Tone Chants of the
+    Last Three Centuries of the Orthodox Russian Church*, part I, Kievan chant
+    (1888), in `docs/voznesensky_osmoglasie_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
