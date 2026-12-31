@@ -1,0 +1,69 @@
+#import "common.typ": *
+
+#nohead
+#[
+  #set par(first-line-indent: 0pt, justify: false, leading: 0.5em, spacing: 0pt)
+  #set text(font: modern, hyphenate: false, number-type: "lining")
+  #set align(center)
+  #v(-5mm)
+  #align(right, box(inset: (right: 3mm), align(center, stack(spacing: 2mm, text(size: 17pt, style: "italic", tracking: 0.05em)[Fr.~V.~Metallov.], line(length: 68mm, stroke: 0.9pt)))))
+  #v(15mm)
+  #scale(x: 92%, reflow: true, text(size: 23pt, tracking: 0.09em)[THE EIGHT TONES])
+  #v(4mm)
+  #text(size: 11pt, tracking: 0.12em)[OF]
+  #v(5mm)
+  #scale(x: 58%, reflow: true, text(size: 35pt, weight: "bold", tracking: 0.07em)[ZNAMENNY CHANT.])
+  #v(6mm)
+  #line(length: 11mm, stroke: 0.4pt)
+  #v(5.5mm)
+  #scale(x: 66%, reflow: true, block(width: 98mm / 0.66, { set par(leading: 0.55em); text(size: 16.5pt, weight: "bold", tracking: 0.02em)[An attempt at a guide to the study of the eight tones \ of Znamenny chant by the popevki of the tones.] }))
+  #v(6mm)
+  #line(length: 11mm, stroke: 0.4pt)
+  #v(6mm)
+  #block(width: 98mm, { set par(justify: true, leading: 0.48em); set text(size: 8pt); set align(left)
+    [By the decision of the Educational Committee, confirmed by the Chief Procurator of the Most Holy Synod on 21 January 1899, the work is approved for use in the theological seminaries as a teaching aid, and by the ruling of the Most Holy Synod of 29 January – 7 February 1899, No.~352, it is awarded the prize of the Most Reverend Macarius, Metropolitan of Moscow.] })
+  #v(8mm)
+  #text(size: 9pt, style: "italic")[Translated from the Russian]
+  #v(6mm)
+  #grid(columns: 3, align: horizon, line(length: 17mm, stroke: 0.4pt), pic("title-orn", 135), line(length: 17mm, stroke: 0.4pt))
+  #v(1fr)
+  #text(size: 8.4pt, weight: "bold", tracking: 0.4em)[MOSCOW.]
+  #v(1.6mm)
+  #text(size: 6.8pt, tracking: 0.12em)[Synodal Printing House.]
+  #v(1.6mm)
+  #text(size: 9pt)[1899.]
+  #v(2mm)
+]
+#pagebreak()
+
+#nohead
+#[
+  #set par(first-line-indent: 0pt, justify: false)
+  #set text(size: 9.6pt)
+  #v(48mm)
+  Printing is permitted by the Moscow Committee of Ecclesiastical Censorship. Moscow, the 3rd day of May 1899.
+  #v(1mm)
+  #align(right)[Censor, Archpriest #it[Alexander Smirnov].#h(8mm)]
+]
+#pagebreak()
+
+#counter(page).update(1)
+#nohead
+#[
+  #set text(font: modern, size: 10.6pt, number-type: "lining")
+  #set par(leading: 12.4pt - 0.7 * 10.6pt, spacing: 12.4pt - 0.7 * 10.6pt)
+  #place(hide(heading(level: 1, outlined: true)[Introduction]))
+  #v(-8mm)
+  #align(center, pic("head-intro", 1300))
+  #v(12mm)
+  #align(center, text(size: 15.5pt, tracking: 0.2em)[INTRODUCTION.])
+  #v(4mm)
+  #align(center, line(length: 12mm, stroke: 0.4pt))
+  #v(4mm)
+  #pg("I")The book here offered has for its aim to give a guide to the study of the eight tones of Znamenny chant by the popevki#tr-fn[_Popevka_ (#ru[попѣвка], plural _popevki_), from #ru[пѣть], "to sing": a short melodic figure with a name of its own, of which the melodies of a tone are put together.] of its tones, and in this sense to satisfy the requirements of the programme of the first class of the theological seminaries. Another aim of it is to serve as a preparation for the study of the kryuk writing, with a view to the _Azbuka of Kryuk Singing_ compiled by the author,#n[#ru[«Азбука крюкового пѣнія. Опытъ систематическаго руководства къ чтенію безлинейной семіографіи пѣснопѣній знаменнаго роспѣва, періода киноварныхъ помѣтъ»] [_The Azbuka of Kryuk Singing: An Attempt at a Systematic Guide to the Reading of the Staffless Semeiography of the Hymns of Znamenny Chant, of the Period of the Cinnabar Marks_]. Moscow 1899.] since with such a course of the work the study of the kryuki is made twice as easy, and the student comes to see consciously the close, unbroken bond that exists between the napevy in notes and those in kryuki; and there is made clear, too, the very structure, rhythmic and melodic, and also, from the side of form, artistic, of the old Znamenny chant, which is for the Orthodox Russian Church a priceless treasure. The foundation of the present work has been chiefly the kryuk manuscripts, the azbuki and the collections of popevki of the time of the reign of Alexei Mikhailovich and of #pg("II")Feodor Alexeevich, and even of the time of the reign of Mikhail Feodorovich,#tr-fn[Tsars of Russia: Mikhail Feodorovich reigned from 1613 to 1645, Alexei Mikhailovich to 1676, Feodor Alexeevich to 1682.] and then the notated liturgical books, chiefly the Oktoikh and the Irmologion, of the Synodal edition, as the more ancient books by the time of their final compilation in kryuki, in comparison with the Triodia and the Prazdniki, which were finally worked out in kryuki only in the 16th century, in the reign of Ivan Vasilievich the Terrible.#n[See #ru[«Очеркъ исторіи православнаго церковнаго пѣнія въ Россіи»] [_Outline of the History of Orthodox Church Singing in Russia_], 2nd ed., Moscow 1896, p.~43 and note, and p.~59.]
+
+  #v(1fr)
+  #align(center, pic("tail-intro", 320))
+  #v(1fr)
+]
+#pagebreak(to: "odd")
