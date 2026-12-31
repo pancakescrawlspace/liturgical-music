@@ -15,3 +15,5 @@
 #include "s03.typ"
 #include "s04.typ"
 #include "s05.typ"
+#include "s06.typ"
+#include "s07.typ"

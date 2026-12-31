@@ -71,10 +71,10 @@
 // transliterated words
 #let it(body) = text(style: "italic", body)
 // #part([big line], [the rest]): the title of a part
-#let part(big, rest) = block(width: 100%, above: 0pt, below: 13pt, {
+#let part(big, rest, above: 0pt, below: 13pt, small: 14pt, dash: true) = block(width: 100%, above: above, below: below, sticky: true, {
   set par(first-line-indent: 0pt, justify: false, leading: 0.5em)
   set text(hyphenate: false)
-  align(center, { scale(x: 82%, reflow: true, text(size: 19pt, big)); v(1mm); text(size: 14pt, rest); v(2mm); line(length: 12mm, stroke: 0.4pt) })
+  align(center, { scale(x: 82%, reflow: true, text(size: 19pt, big)); v(1mm); text(size: small, rest); if dash { v(2mm); line(length: 12mm, stroke: 0.4pt) } })
 })
 // the short rule between two subjects
 #let rule = block(width: 100%, above: 10pt, below: 10pt, align(center, line(length: 16mm, stroke: 0.4pt)))
@@ -116,6 +116,7 @@
 // #subsect[1)~…]: a subtitle in italics, as in § 2 of the print
 #let subsect(body) = block(width: 100%, above: 20pt, below: 11pt, sticky: true, {
   set par(first-line-indent: 0pt, justify: false)
+  set text(hyphenate: false)
   align(center, text(size: 11.5pt, style: "italic", body))
 })
 
