@@ -144,14 +144,18 @@
 
 // A crop of a staff with rows of words or figures centred beneath its notes: rows = ((label, xs, items), …),
 // xs in scan pixels; heads = captions over the staff, centred: ((x, [text]), …); right: a source, at the right end
-#let staff(name, w, heads: (), rows: (), right: none, label: none, indent: 0mm, gap: 9pt, at-start: none, pitch: 12pt, size: small-size + 0.5pt) = block(width: 100%, breakable: false, above: gap, below: 0pt, {
+#let staff(name, w, heads: (), rows: (), right: none, label: none, over: (), indent: 0mm, gap: 9pt, at-start: none, pitch: 12pt, size: small-size + 0.5pt) = block(width: 100%, breakable: false, above: gap, below: 0pt, {
   set par(first-line-indent: 0pt, justify: false)
   set text(size: size, hyphenate: false)
   let put(x, dy, t) = place(top + left, dx: indent + x * px - 25mm, dy: dy, box(width: 50mm, align(center, t)))
   if at-start != none { place(top + left, dy: 0.66em, box(pg(at-start))) }
   if heads.len() > 0 { block(width: 100%, height: 10pt, above: 0pt, below: 2pt, for (x, t) in heads { put(x, 0pt, t) }) }
   if label != none { place(top + left, dy: if heads.len() > 0 { 19pt } else { 9pt }, box(label)) }
-  block(above: 0pt, below: 0pt, inset: (left: indent), image("img/" + name + ".png", width: w * px))
+  block(width: 100%, above: 0pt, below: 0pt, {
+    pad(left: indent, image("img/" + name + ".png", width: w * px))
+    // over = captions on the crop itself, centred on the point (x, y): ((x, y, [text]), …)
+    for (x, y, t) in over { place(top + left, dx: indent + x * px - 25mm, dy: y * px - 20mm, box(width: 50mm, height: 40mm, align(center + horizon, t))) }
+  })
   let k = rows.len()
   if k > 0 { block(width: 100%, height: k * pitch + 2pt, above: 0pt, below: 0pt, for (i, r) in rows.enumerate() {
     let y = 4pt + i * pitch
