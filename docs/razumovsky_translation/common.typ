@@ -82,7 +82,7 @@
 // a subheading inside a chapter, and a heading over music
 #let sub(title) = block(width: 100%, above: 14pt, below: 9pt, sticky: true, narrow(size: 11pt, x: 80%, title))
 #let mhead(title) = block(width: 100%, above: 13pt, below: 7pt, sticky: true, narrow(size: 10.6pt, x: 80%, title))
-#let mcap(title, at-start: none) = block(width: 100%, above: 12pt, below: 7pt, sticky: true, { if at-start != none { place(top + left, dy: 0.5em, box(pg(at-start))) }; align(center, text(size: 7.6pt, tracking: 0.1em, upper(title))) })
+#let mcap(title, at-start: none, note: none) = block(width: 100%, above: 12pt, below: 7pt, sticky: true, { if at-start != none { place(top + left, dy: 0.5em, box(pg(at-start))) }; align(center, text(size: 7.6pt, tracking: 0.1em, { upper(title); note })) })
 
 // Music. #mus("p106-1", w, above: …, below: …): a crop of the print's staff, w = its width in scan
 // pixels (430 dpi); 2570 px are the 104 mm of the text block. The print's captions are cut
@@ -108,6 +108,13 @@
     }
   })
 }
+// Several crops one below the other: the staves p-from, p-from+1, … with the widths ws.
+// at: the first of them begins page p of the print
+#let staves(p, from, ws, gap: 5pt, first: auto, at: false) = for (i, w) in ws.enumerate() {
+  mus("s" + str(p) + "-" + str(from + i), w, gap: if i == 0 and first != auto { first } else { gap }, at-start: if at and i == 0 { p } else { none })
+}
+// a neume or a cinnabar letter in the line of text; h = its height in scan pixels, drop = the part below the line
+#let zn(name, h, drop: 26%) = box(baseline: drop, inset: (x: 1.6pt), image("img/" + name + ".png", height: h * px * 0.92))
 // the space after a group of staves
 #let mend = v(11pt, weak: true)
 #let nohead = [#metadata(none)<nohead>]
