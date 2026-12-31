@@ -86,11 +86,11 @@
   image("img/" + name + ".png", width: w * px)
 })
 // a staff in the text, with figures over it: marks = ((x, [1.]), …)
-#let mus(name, w, marks: ()) = block(width: 100%, breakable: false, above: 7pt, below: 8pt, {
+#let mus(name, w, marks: (), above: 7pt, below: 8pt) = block(width: 100%, breakable: false, above: above, below: below, {
   set par(first-line-indent: 0pt, justify: false)
-  block(width: 100%, height: 9.5pt, above: 0pt, below: 1.5pt, for (x, t) in marks {
+  if marks.len() > 0 { block(width: 100%, height: 9.5pt, above: 0pt, below: 1.5pt, for (x, t) in marks {
     place(top + left, dx: x * px, text(font: modern, weight: "bold", size: 9.6pt, number-type: "lining", t))
-  })
+  }) }
   image("img/" + name + ".png", width: w * px)
 })
 #let tone(num) = block(width: 100%, above: 17pt, below: 11pt, sticky: true, {
