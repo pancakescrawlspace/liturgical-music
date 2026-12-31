@@ -6,7 +6,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ## Now
 
-- [ ] Razumovsky, [Церковное пение в России](https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/) (*Church Singing in Russia*), Moscow 1867–69. The main text, pp. 1–263.
+- [x] Razumovsky, [Церковное пение в России](https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/) (*Church Singing in Russia*), Moscow 1867–69. The main text, pp. 1–263: [done](razumovsky_translation/razumovsky_en.pdf).
 - [ ] Find a complete copy of its third part («Выпускъ третій и послѣдній», 1869). The scan on azbyka.ru lacks the appendices, roughly pp. 265–365: the azbuka of the Znamenny neumes, the kokizy, the fitnik, the azbuka of the demestvenny neumes, and the examples of singing from both.
 
 ## Next

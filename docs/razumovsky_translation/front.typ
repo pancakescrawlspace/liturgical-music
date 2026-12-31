@@ -91,3 +91,48 @@
   #set par(first-line-indent: 0pt)
   #h(10mm)Moscow. \ #h(6mm)16 March 1867.
 ]
+#pagebreak()
+
+#nohead
+#[
+  #set text(size: 9.2pt)
+  #set par(leading: lead(9.2pt, 11.1pt), spacing: lead(9.2pt, 11.1pt))
+  #v(-4mm)
+  #align(center, text(font: condensed, weight: "medium", size: 11pt)[Note on this translation])
+  #v(1.5mm)
+  Archpriest Dimitry Vasilievich Razumovsky (1818–1889) came of a family of clergy in the province of Tula. He studied at the Kiev Theological Academy, taught physics, mathematics and Hebrew at the Bethany Seminary, and served in Moscow from 1850 to the end of his life. In 1866 the Moscow Conservatory opened the first chair of the history of church singing in Russia, and gave it to him. _Church Singing in Russia_ grew out of his lessons there, and came out in three issues: pp.~1–136 in 1867, pp.~137–258 in 1868, and the contents and appendices in 1869. It was the first full history of the subject, and those who wrote after him, Voznesensky, Metallov and others, build on it.
+
+  _Its age._ The book is more than a century and a half old, and much has been learned since, above all about its earliest chapters. The eight tones are not the work of one man, St~John of Damascus; Byzantine chant did not come straight out of the ancient Greek modes; and the staffless notation of the oldest Russian manuscripts is a Byzantine one, of which Razumovsky could read far less than is read now. The notes do not argue such points.
+
+  _Layout._ It follows the print. The numbers in the outer margin give its pages, and the print's own detailed contents, at the end of the book, refer to them. Notes marked #super[(1)], #super[(2)] are Razumovsky's, or Prince Odoevsky's, which are signed; those lettered a, b, c are the translation's, and so is everything in square brackets.
+
+  _Terms._ #ru[_Роспѣвъ_] is "chant" (Znamenny, Kievan, Greek); #ru[_напѣвъ_], the particular way in which a hymn or tone is sung, or the way of a place, is kept as _napev_, plural _napevy_. "Staffless" (#ru[_безлинейный_]) notation is that of the neumes, "linear" (#ru[_линейный_]) that of the staff; "notated" is said of both. The names of the neumes, and words such as _znamya, pomety, popevka, kokizy_, are kept and explained where they first come.
+
+  _Quotations_ keep the original too, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note or above its English. Hymns are named by their first words in the original. Psalms are numbered as in the Slavonic Bible. In Greek quotations the accents, which the print mostly leaves out, are supplied.
+
+  _Music._ The staves and neumes are taken from the print, with their Russian text; only the headings and captions are in English. The colours, red and black, are those of the print. In the tables of the tones F (final) and D (dominant) stand for the #ru[К] and #ru[Г] of the print.
+
+  _What is missing._ The scan used here lacks the six appendices (pp.~269–368); only their list can be given. Where a broken letter or figure could not be made out with certainty, a note says so. Small misprints are corrected silently, plain mistakes of fact in a note.
+]
+#pagebreak()
+
+#nohead
+#[
+  #set par(first-line-indent: 0pt, justify: false, leading: 0.55em)
+  #set text(size: 9.6pt, hyphenate: false)
+  #v(2mm)
+  #align(center, text(font: condensed, weight: "medium", size: 11pt)[Contents])
+  #v(2mm)
+  #context for h in query(heading.where(outlined: true)) {
+    let where = h.location()
+    // the folios begin with the first chapter
+    let start = query(<text-start>).first().location().page()
+    let page = if where.page() < start { [] } else if where.page() == start { [1] } else [#counter(page).at(where).first()]
+    if h.level == 1 {
+      block(above: 11pt, below: 6pt, width: 100%, link(where, grid(columns: (1fr, 9mm), align: (left, right + bottom), text(weight: "bold", h.body), page)))
+    } else if h.level == 2 {
+      block(above: 5pt, below: 0pt, width: 100%, inset: (left: 5mm), link(where, grid(columns: (1fr, 9mm), align: (left, right + bottom), par(hanging-indent: 6mm, h.body), page)))
+    }
+  }
+]
+#pagebreak(to: "odd")

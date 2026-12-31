@@ -39,7 +39,13 @@
   let x = if odd { page-w - margin-x + 2.2mm - p.x } else { margin-x - 2.2mm - 9mm - p.x }
   place(top + left, dx: x, dy: -0.66em, box(width: 9mm, align(if odd { left } else { right },
     text(font: serif, size: 7pt, weight: "regular", style: "normal", tracking: 0pt, fill: luma(110))[#n])))
-})#sym.wj]
+})#metadata(n)<pgmark>#sym.wj]
+// a page of the print, as a link to where it begins in the translation: #pr(59)
+#let pr(n, body: none) = context {
+  let t = if body == none { [#n] } else { body }
+  let m = query(<pgmark>).filter(m => m.value == n)
+  if m.len() > 0 { link(m.first().location(), t) } else { t }
+}
 // translator's addition
 #let tr(body) = [\[#body\]]
 // Russian or Church Slavonic, in the spelling of the print

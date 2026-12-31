@@ -51,6 +51,8 @@ of a score video.
   - an English translation of I. Voznesensky, *The Eight-Tone Chants of the
     Last Three Centuries of the Orthodox Russian Church*, part I, Kievan chant
     (1888), in `docs/voznesensky_osmoglasie_translation/`;
+  - an English translation of Archpriest D. Razumovsky, *Church Singing in
+    Russia* (1867–69), in `docs/razumovsky_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
