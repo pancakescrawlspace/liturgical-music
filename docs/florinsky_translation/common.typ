@@ -126,10 +126,28 @@
 // the title over a hymn, with its English
 #let piece(orig, en) = block(width: 100%, above: 11pt, below: 2pt, sticky: true, align(center, {
   set par(justify: false)
+  set text(hyphenate: false)
   ru(it(orig))
   linebreak()
   text(size: 9.2pt, fill: luma(75), style: "italic", en)
 }))
+// the same two inside a note: a title, and a hymn with its English
+#let n-piece(orig, en) = block(width: 100%, above: 6pt, below: 3pt, sticky: true, align(center, {
+  set par(justify: false)
+  set text(hyphenate: false)
+  ru(it(orig))
+  linebreak()
+  text(size: 8pt, fill: luma(75), style: "italic", en)
+}))
+#let n-hymn(orig, en) = {
+  block(width: 100%, above: 3.4pt, below: 0pt, par(first-line-indent: (amount: 5.5mm, all: true), ru(orig)))
+  block(width: 100%, above: 3.2pt, below: 4.6pt, {
+    set text(size: 8.1pt, fill: luma(75))
+    set par(leading: lead(8.1pt, 9.4pt))
+    par(first-line-indent: (amount: 5.5mm, all: true), en)
+  })
+}
+#let n-par(body) = block(width: 100%, above: 3.4pt, below: 0pt, par(first-line-indent: (amount: 5.5mm, all: true), body))
 // the paragraph goes on after a quotation that is set off
 #let cont(body) = par(first-line-indent: 0pt, body)
 
@@ -158,7 +176,9 @@
   show footnote.entry: it => {
     let loc = it.note.location()
     let mark = if it.note.at("label", default: none) == <own> [(#numbering(it.note.numbering, 1))] else { raised(fn-letter(loc)) }
-    par(first-line-indent: 0pt, [#h(5.5mm)#mark#h(0.4em)#it.note.body])
+    // not par(…): a paragraph drops the blocks (hymns, titles) that some notes contain
+    set par(first-line-indent: 0pt)
+    block(width: 100%, breakable: true, [#h(5.5mm)#mark#h(0.4em)#it.note.body])
   }
   // Typst's widow/orphan control can leave the note of a moved line behind, so it is switched off
   // in paragraphs that contain a footnote
