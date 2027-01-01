@@ -15,6 +15,18 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 - [ ] Find p. 129 of the same book, which is missing from the scan on azbyka.ru (p. 132 stands in its place), and its musical appendices (the lines of each tone, the fitnik), probably a separate volume, Riga 1889.
 - [x] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), 2nd ed., Kiev 1881, 208 pp. The hymnographers and their hymns, century by century, with long quotations: [done](florinsky_translation/florinsky_en.pdf).
 
+## Znamenny chant: the plan
+
+Chosen 2027-01-01. In the suggested order:
+
+- [ ] **In progress:** Metallov, [Азбука крюкового пения](https://azbyka.ru/otechnik/Vasili_Metallov/azbuka-kryukovogo-penija-opyt-sistematicheskogo-rukovodstva-k-chteniyu-kryukovoj-semiografii-pesnopenij-znamennogo-rospeva-perioda-kinovarnyh-pomet/) (*Azbuka of Kryuk Singing*), Moscow 1899, 144 pp. The practical way in: the neumes group by group with their melodies in square notes, the popevki and litsa of each tone, and reading exercises. The companion of his *Eight Tones of Znamenny Chant*.
+- [ ] 1. Gardner, [Проблема построения т. н. «церковного звукоряда» (гаммы) знаменного роспева](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/problema-postroenija-t-n-tserkovnogo-zvukorjada-gammy-znamennogo-rospeva/) (*The Church Scale of the Znamenny Chant*), 1968; short. Why a popevka belongs to a particular trichord, and how the neumes came to be matched with staff notes. In copyright (not for this repository).
+- [ ] 2. Smolensky, [Азбука знаменного пения старца Александра Мезенца](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/azbuka-znamennogo-penija-startsa-aleksandra-mezentsa/) (*The Azbuka of Znamenny Singing by the Elder Alexander Mezenets*), Kazan 1888, 171 pp. The primer of 1668 in Church Slavonic, with a commentary and tables that compare the same lines from the 11th century to the Synodal books. The hardest to typeset: neumes in red and black, large folding tables.
+- [ ] 3. Metallov, [Русская семиография](https://azbyka.ru/otechnik/Vasili_Metallov/russkaja-semiografija-iz-oblasti-tserkovno-pevcheskoj-arheologii-i-paleografii/) (*Russian Semeiography*), Moscow 1912, seven chapters and 115 plates. The history of the notation, with photographs of manuscripts from the 10th to the 17th century.
+- [ ] 4. N. D. Uspensky, [Образцы древнерусского певческого искусства](https://azbyka.ru/otechnik/Nikolaj_Uspenskij/obraztsy-drevnerusskogo-pevcheskogo-iskusstva/) (*Examples of the Old Russian Art of Singing*), 2nd ed., Leningrad 1971, 354 pp. An anthology in transcription with commentary: Znamenny, putevoy and demestvenny chant, the chants of the 17th century. In copyright (not for this repository).
+- [ ] 5. Pozhidaeva, [Певческие традиции Древней Руси](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/pevcheskie-traditsii-drevnej-rusi/) (*The Singing Traditions of Old Rus'*), Moscow 2007, 920 pp., of which about 340 are music. The most detailed modern study of how the chant is built. In copyright (not for this repository).
+- [ ] 6. Shabalin, [Певческие азбуки Древней Руси](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/pevcheskie-azbuki-drevnej-rusi/) (*The Singing Azbuki of Old Rus'*), Krasnodar 2004. A modern edition of the old singing primers; a reference work. In copyright (not for this repository).
+
 ## Public domain
 
 ### General history
@@ -36,8 +48,6 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ### The neumes
 
-- [ ] Metallov, [Азбука крюкового пения](https://azbyka.ru/otechnik/Vasili_Metallov/azbuka-kryukovogo-penija-opyt-sistematicheskogo-rukovodstva-k-chteniyu-kryukovoj-semiografii-pesnopenij-znamennogo-rospeva-perioda-kinovarnyh-pomet/) (*Azbuka of Kryuk Singing*), Moscow 1899, about 140 pp. The practical way in.
-- [ ] Smolensky, [Азбука знаменного пения старца Александра Мезенца](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/azbuka-znamennogo-penija-startsa-aleksandra-mezentsa/) (*The Azbuka of Znamenny Singing by the Elder Alexander Mezenets*), Kazan 1888, about 170 pp. The primer of 1668 with a commentary.
 - [ ] Smolensky, *О древнерусских певческих нотациях* (*On the Old Russian Singing Notations*), 1901, 120 pp. **G**: a survey of the various systems, staffless and on the staff. To find.
 
 ### Short works and debates
@@ -52,10 +62,8 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ## In copyright (not for this repository)
 
-- [ ] Martynov, [Пение, игра и молитва в русской богослужебно-певческой системе](https://azbyka.ru/kliros/wp-content/uploads/2022/09/martynov_v__penie_igra_i_molitva_v_russkoy_bogosluzhebno-pevcheskoy_sisteme.pdf) (*Singing, Playing and Prayer*), 1997, 219 pp. The most spiritual and philosophical book of this list.
-- [ ] N. D. Uspensky, *Древнерусское певческое искусство* (*The Old Russian Art of Singing*), 2nd ed., Moscow 1971, 623 pp. (**G**; to find), and its companion [Образцы древнерусского певческого искусства](https://azbyka.ru/otechnik/Nikolaj_Uspenskij/obraztsy-drevnerusskogo-pevcheskogo-iskusstva/) (*Specimens*), Leningrad 1971, 354 pp.
+- [ ] N. D. Uspensky, *Древнерусское певческое искусство* (*The Old Russian Art of Singing*), 2nd ed., Moscow 1971, 623 pp. (**G**; to find); its companion *Образцы* is in the plan for Znamenny chant above.
 - [ ] Gardner's essays:
-  - [ ] [the church scale of the Znamenny chant](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/problema-postroenija-t-n-tserkovnogo-zvukorjada-gammy-znamennogo-rospeva/) (1968)
   - [ ] [the sung performance of the kathismata](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/pevcheskoe-ispolnenie-kafizm-v-drevne-russkoj-bogosluzhebnoj-praktike/) (1966)
   - [ ] [ekphonetics](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/stranitsy-liturgicheskogo-muzykovedenija-ekfonetika-uchenie-o-vozglasah/): the intonation of readings and exclamations (1969)
   - [ ] «Забытое богатство» (*A Forgotten Treasure*, 1930), on singing to a podoben, printed in [Подобны](https://azbyka.ru/wp-content/uploads/2015/09/Podobny_Gardner.pdf), ed. Vovchuk
