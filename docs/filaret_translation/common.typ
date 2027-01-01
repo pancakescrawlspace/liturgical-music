@@ -61,8 +61,11 @@
 #let nohead = [#metadata(none)<nohead>]
 #let runhead(s) = [#metadata(s)<runhead>]
 
+#let plain(c) = if c.has("text") { c.text } else if c.has("children") { c.children.map(plain).join() } else { " " }
 // a section: its number, its entry in the PDF outline, and the name for the running title
 #let sec(title, head, first: false) = {
+  // "[38. St John Damascene]" is read as an item of a numbered list: make plain text of it
+  if title.func() == enum.item { title = text(str(title.number) + ". " + plain(title.body)) }
   if not first { v(22pt, weak: true) }
   block(width: 100%, height: 0pt, above: if first { 0pt } else { 22pt }, below: 0pt, sticky: true, {
     place(hide(heading(level: 2, outlined: true, title)))

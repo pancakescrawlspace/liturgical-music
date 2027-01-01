@@ -48,7 +48,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ### The hymns and their authors
 
-- [ ] Filaret (Gumilevsky), [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/) (*Historical Survey of the Hymnographers and Hymnody of the Greek Church*), St Petersburg 1902. The classic reference.
+- [x] Filaret (Gumilevsky), [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/) (*Historical Survey of the Hymnographers and Hymnody of the Greek Church*), 3rd ed., St Petersburg 1902, 393 pp. The classic reference: [done](filaret_translation/filaret_en.pdf), except p. 190, which is missing from the scan.
 
 ## In copyright (not for this repository)
 

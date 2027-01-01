@@ -62,6 +62,9 @@ of a score video.
   - an English translation of Archpriest N. Florinsky, *History of the
     Liturgical Hymns of the Orthodox, Catholic Eastern Church* (1881), in
     `docs/florinsky_translation/`;
+  - an English translation of Archbishop Philaret (Gumilevsky) of Chernigov,
+    *Historical Survey of the Hymnographers and of the Hymnody of the Greek
+    Church* (1902), in `docs/filaret_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for

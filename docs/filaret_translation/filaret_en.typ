@@ -16,3 +16,6 @@
 #include "part2.typ"
 
 #include "part3.typ"
+
+#include "lists.typ"
+#include "contents.typ"

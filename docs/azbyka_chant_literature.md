@@ -263,7 +263,7 @@ A series of source volumes: memoirs, letters, articles and documents. They are f
 
   A short history of the hymns of the Eastern Church by period: the 1st–3rd, the 4th–7th and the 8th–9th centuries, and later. Compared: concise; Filaret covers the same authors much more fully.
 
-- Филарет (Гумилевский). [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/). 3rd ed., St Petersburg 1902.
+- Филарет (Гумилевский). [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/). 3rd ed., St Petersburg 1902. English translation: [PDF](filaret_translation/filaret_en.pdf).
 
   Biographical entries on the Greek hymnographers in chronological order, from the Apostles (part 1: to 625; part 2: 626–860; and later), among them Romanos the Melodist, Andrew of Crete, John of Damascus, Kosmas of Maiouma and Theodore the Studite, with their hymns. Compared: the classic reference for who wrote which hymn.
 
