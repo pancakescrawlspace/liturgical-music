@@ -2,7 +2,7 @@
 import json,os,re,sys,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation')
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation')
 PN=['F','G','A','B','c','d','e','f','g','a','b','cc','dd']; PI={n:i for i,n in enumerate(PN)}
 W0,W1,H=-5,15,27       # window: columns from the left edge of the head, rows around its centre
 Z=2

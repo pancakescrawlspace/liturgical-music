@@ -1,6 +1,6 @@
 # copies the traces used in the .typ files into img/ and their measures into img/z.json
 import re,json,shutil,glob,os
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); Z=json.load(open(D+'/img/z.json')); miss=[]
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); Z=json.load(open(D+'/img/z.json')); miss=[]
 ids=set(); rows=set(); T={}
 for f in glob.glob(D+'/*.typ'): ids|=set(re.findall(r'zz\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))
 for f in glob.glob(D+'/*.typ'): rows|=set(re.findall(r'row\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))

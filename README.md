@@ -42,33 +42,32 @@ of a score video.
   - the editions behind the Moscow obikhod tones, and a summary of
     Kustovsky & Potemkina's handbook of them;
   - how to read square notation;
-  - an English translation of I. Voznesensky, *Church Singing of Orthodox
-    South-Western Rus'* (1898), in `docs/voznesensky_translation/`;
-  - an English translation of V. Metallov, *Outline of the History of Orthodox
-    Church Singing in Russia* (1893), in `docs/metallov_translation/`;
-  - an English translation of Fr. S. Protopopov, *On the Artistic Element in
-    Orthodox Church Singing* (1901), in `docs/protopopov_translation/`;
-  - an English translation of I. Voznesensky, *The Eight-Tone Chants of the
-    Last Three Centuries of the Orthodox Russian Church*, part I, Kievan chant
-    (1888), in `docs/voznesensky_osmoglasie_translation/`;
-  - an English translation of Archpriest D. Razumovsky, *Church Singing in
-    Russia* (1867–69), in `docs/razumovsky_translation/`;
-  - an English translation of I. Voznesensky, *On Church Singing in the
-    Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant* (1890),
-    in `docs/voznesensky_znamenny_translation/`;
-  - an English translation of Fr. V. Metallov, *The Eight Tones of Znamenny
-    Chant* (1899), with its tables of popevki, in
-    `docs/metallov_osmoglasie_translation/`;
-  - an English translation of Archpriest N. Florinsky, *History of the
-    Liturgical Hymns of the Orthodox, Catholic Eastern Church* (1881), in
-    `docs/florinsky_translation/`;
-  - an English translation of Archbishop Philaret (Gumilevsky) of Chernigov,
-    *Historical Survey of the Hymnographers and of the Hymnody of the Greek
-    Church* (1902), in `docs/filaret_translation/`;
-  - an English translation of Fr. V. Metallov, *Azbuka of Kryuk Singing*
-    (1899), a course in reading the Znamenny neumes, in
-    `docs/metallov_azbuka_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
+- **`translations/`**: English translations of older Russian books on church
+  singing, laid out like the printed originals (Typst and PDF):
+  - I. Voznesensky, *Church Singing of Orthodox South-Western Rus'* (1898), in
+    `translations/voznesensky_translation/`;
+  - V. Metallov, *Outline of the History of Orthodox Church Singing in Russia*
+    (1893), in `translations/metallov_translation/`;
+  - Fr. S. Protopopov, *On the Artistic Element in Orthodox Church Singing*
+    (1901), in `translations/protopopov_translation/`;
+  - I. Voznesensky, *The Eight-Tone Chants of the Last Three Centuries of the
+    Orthodox Russian Church*, part I, Kievan chant (1888), in
+    `translations/voznesensky_osmoglasie_translation/`;
+  - Archpriest D. Razumovsky, *Church Singing in Russia* (1867–69), in
+    `translations/razumovsky_translation/`;
+  - I. Voznesensky, *On Church Singing in the Orthodox Graeco-Russian Church:
+    Great and Lesser Znamenny Chant* (1890), in
+    `translations/voznesensky_znamenny_translation/`;
+  - Fr. V. Metallov, *The Eight Tones of Znamenny Chant* (1899), with its
+    tables of popevki, in `translations/metallov_osmoglasie_translation/`;
+  - Archpriest N. Florinsky, *History of the Liturgical Hymns of the Orthodox,
+    Catholic Eastern Church* (1881), in `translations/florinsky_translation/`;
+  - Archbishop Philaret (Gumilevsky) of Chernigov, *Historical Survey of the
+    Hymnographers and of the Hymnody of the Greek Church* (1902), in
+    `translations/filaret_translation/`;
+  - Fr. V. Metallov, *Azbuka of Kryuk Singing* (1899), a course in reading the
+    Znamenny neumes, in `translations/metallov_azbuka_translation/`.
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
   scans).

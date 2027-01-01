@@ -1,6 +1,6 @@
 # sfcmp.py OUT ID-PAGES…: each staff of the text pages, print above, drawn below
 import sys,json,os,subprocess
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); T=json.load(open(D+'/img/tabs.json')); c=''
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); T=json.load(open(D+'/img/tabs.json')); c=''
 for i,t in T.items():
     if i not in sys.argv[2:]: continue
     p=i.split('.')[0]

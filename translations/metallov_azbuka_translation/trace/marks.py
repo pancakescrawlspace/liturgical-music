@@ -3,7 +3,7 @@ adds small grey marks that trace2.py missed, and draws a sheet per page to check
 import sys,re,json,glob,os,numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from scipy import ndimage as nd
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); IM={}
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); IM={}
 def img(p):
     if p not in IM: IM[p]=np.array(Image.open(f'pg/p-{p}.jpg').convert('L')).astype(float)
     return IM[p]

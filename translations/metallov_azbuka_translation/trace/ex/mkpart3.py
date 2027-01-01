@@ -1,5 +1,5 @@
 import re,os
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); EN=[l.rstrip('\n') for l in open('ex/en.txt')]; out=['// The reading exercises (pp. 98–127). Made from ex.typ and img/ex.json; the English of the hymns is the translation\'s own.','#import "common.typ": *','#import "ex.typ": *','','#exhead']
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); EN=[l.rstrip('\n') for l in open('ex/en.txt')]; out=['// The reading exercises (pp. 98–127). Made from ex.typ and img/ex.json; the English of the hymns is the translation\'s own.','#import "common.typ": *','#import "ex.typ": *','','#exhead']
 NUM=dict(zip(['а҃','в҃','г҃','д҃','є҃','ѕ҃','з҃','и҃','ѳ҃'],range(1,10)))
 def english(h):
     t=' '.join(h)

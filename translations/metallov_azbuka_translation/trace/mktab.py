@@ -1,6 +1,6 @@
 """mktab.py: tab.json with the corrections of tabcor.txt (as stcor.txt) and the names of the marks -> img/tabs.json"""
 import json,re,os
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); COR={}
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); COR={}
 for l in open('tabcor.txt') if os.path.exists('tabcor.txt') else []:
     l=l.split('#')[0]
     if l.strip(): a=l.split(); COR.setdefault(a[0],[]).extend(a[1:])

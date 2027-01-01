@@ -6,14 +6,14 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ## Now
 
-- [x] Razumovsky, [Церковное пение в России](https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/) (*Church Singing in Russia*), Moscow 1867–69. The main text, pp. 1–263: [done](razumovsky_translation/razumovsky_en.pdf).
+- [x] Razumovsky, [Церковное пение в России](https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/) (*Church Singing in Russia*), Moscow 1867–69. The main text, pp. 1–263: [done](../translations/razumovsky_translation/razumovsky_en.pdf).
 - [ ] Find a complete copy of its third part («Выпускъ третій и послѣдній», 1869). The scan on azbyka.ru lacks the appendices, roughly pp. 265–365: the azbuka of the Znamenny neumes, the kokizy, the fitnik, the azbuka of the demestvenny neumes, and the examples of singing from both.
 
 ## Next
 
-- [x] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant*), 2nd ed., Riga 1890, 229 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout: [done](voznesensky_znamenny_translation/znamenny_en.pdf), except p. 129.
+- [x] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant*), 2nd ed., Riga 1890, 229 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout: [done](../translations/voznesensky_znamenny_translation/znamenny_en.pdf), except p. 129.
 - [ ] Find p. 129 of the same book, which is missing from the scan on azbyka.ru (p. 132 stands in its place), and its musical appendices (the lines of each tone, the fitnik), probably a separate volume, Riga 1889.
-- [x] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), 2nd ed., Kiev 1881, 208 pp. The hymnographers and their hymns, century by century, with long quotations: [done](florinsky_translation/florinsky_en.pdf).
+- [x] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), 2nd ed., Kiev 1881, 208 pp. The hymnographers and their hymns, century by century, with long quotations: [done](../translations/florinsky_translation/florinsky_en.pdf).
 
 ## Znamenny chant: the plan
 
@@ -21,7 +21,7 @@ On the size of these jobs: count the staves, neumes and tables, not only the pag
 
 Chosen 2027-01-01. In the suggested order:
 
-- [x] Metallov, [Азбука крюкового пения](https://azbyka.ru/otechnik/Vasili_Metallov/azbuka-kryukovogo-penija-opyt-sistematicheskogo-rukovodstva-k-chteniyu-kryukovoj-semiografii-pesnopenij-znamennogo-rospeva-perioda-kinovarnyh-pomet/) (*Azbuka of Kryuk Singing*), Moscow 1899, 144 pp. The practical way in: the neumes group by group with their melodies in square notes, the popevki and litsa of each tone, and reading exercises. The companion of his *Eight Tones of Znamenny Chant*: [done](metallov_azbuka_translation/azbuka_en.pdf).
+- [x] Metallov, [Азбука крюкового пения](https://azbyka.ru/otechnik/Vasili_Metallov/azbuka-kryukovogo-penija-opyt-sistematicheskogo-rukovodstva-k-chteniyu-kryukovoj-semiografii-pesnopenij-znamennogo-rospeva-perioda-kinovarnyh-pomet/) (*Azbuka of Kryuk Singing*), Moscow 1899, 144 pp. The practical way in: the neumes group by group with their melodies in square notes, the popevki and litsa of each tone, and reading exercises. The companion of his *Eight Tones of Znamenny Chant*: [done](../translations/metallov_azbuka_translation/azbuka_en.pdf).
 - [ ] 1. Gardner, [Проблема построения т. н. «церковного звукоряда» (гаммы) знаменного роспева](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/problema-postroenija-t-n-tserkovnogo-zvukorjada-gammy-znamennogo-rospeva/) (*The Church Scale of the Znamenny Chant*), 1968; short. Why a popevka belongs to a particular trichord, and how the neumes came to be matched with staff notes. In copyright (not for this repository).
 - [ ] 2. Smolensky, [Азбука знаменного пения старца Александра Мезенца](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/azbuka-znamennogo-penija-startsa-aleksandra-mezentsa/) (*The Azbuka of Znamenny Singing by the Elder Alexander Mezenets*), Kazan 1888, 171 pp. The primer of 1668 in Church Slavonic, with a commentary and tables that compare the same lines from the 11th century to the Synodal books. The hardest to typeset: neumes in red and black, large folding tables.
 - [ ] 3. Metallov, [Русская семиография](https://azbyka.ru/otechnik/Vasili_Metallov/russkaja-semiografija-iz-oblasti-tserkovno-pevcheskoj-arheologii-i-paleografii/) (*Russian Semeiography*), Moscow 1912, seven chapters and 115 plates. The history of the notation, with photographs of manuscripts from the 10th to the 17th century.
@@ -40,11 +40,11 @@ Chosen 2027-01-01. In the suggested order:
 
 ### The eight tones and the chants
 
-- [ ] Voznesensky, *Осмогласные роспевы трех последних веков* (*The Eight-Tone Chants of the Last Three Centuries*); part I (Kievan) is [done](voznesensky_osmoglasie_translation/osmoglasie1_en.pdf).
+- [ ] Voznesensky, *Осмогласные роспевы трех последних веков* (*The Eight-Tone Chants of the Last Three Centuries*); part I (Kievan) is [done](../translations/voznesensky_osmoglasie_translation/osmoglasie1_en.pdf).
   - [ ] [Part II, Bulgarian chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-2/), Kiev 1891, 96 pp.
   - [ ] [Part III, Greek chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/), Kiev 1893, 115 pp.
   - [ ] Part IV, *Образцы осмогласия* (music examples to parts I–III), Riga 1893, 197 pp. (**G**). To find.
-- [x] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes: [done](metallov_osmoglasie_translation/osmoglasie_en.pdf).
+- [x] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes: [done](../translations/metallov_osmoglasie_translation/osmoglasie_en.pdf).
 - [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. To find.
 - [ ] Arnold, [Гармонизация древнерусского церковного пения](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/garmonizatsija-drevnerusskogo-tserkovnogo-penija-po-ellinskoj-i-vizantijskoj-teorii-i-akusticheskomu-analizu/) (*The Harmonisation of Old Russian Church Singing*), Moscow 1886, about 270 pp. Very theoretical.
 
@@ -54,13 +54,13 @@ Chosen 2027-01-01. In the suggested order:
 
 ### Short works and debates
 
-- [ ] Voznesensky, [О современных нам нуждах и задачах русского церковного пения](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-sovremennyh-nam-nuzhdah-i-zadachah-russkogo-tserkovnogo-penija/) (*On the Present Needs and Tasks of Russian Church Singing*), Riga 1891, 32 pp. A counterpart to [Protopopov](protopopov_translation/).
+- [ ] Voznesensky, [О современных нам нуждах и задачах русского церковного пения](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-sovremennyh-nam-nuzhdah-i-zadachah-russkogo-tserkovnogo-penija/) (*On the Present Needs and Tasks of Russian Church Singing*), Riga 1891, 32 pp. A counterpart to [Protopopov](../translations/protopopov_translation/).
 - [ ] Lisitsyn, [О новом направлении в русской церковной музыке](https://azbyka.ru/otechnik/Mihail_Lisicyn/o-novom-napravlenii-v-russkoj-tserkovnoj-muzyke/) (*On the New Direction in Russian Church Music*), Moscow 1909, about 15,000 words. In defence of Kastalsky, Chesnokov and others.
 - [ ] Preobrazhensky, [Вопрос о единогласном пении в русской церкви XVII века](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/vopros-o-edinoglasnom-penii-v-russkoj-tserkvi-xvii-veke/) (*The Question of Edinoglasie in the Russian Church of the 17th Century*), St Petersburg 1904.
 
 ### The hymns and their authors
 
-- [x] Filaret (Gumilevsky), [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/) (*Historical Survey of the Hymnographers and Hymnody of the Greek Church*), 3rd ed., St Petersburg 1902, 393 pp. The classic reference: [done](filaret_translation/filaret_en.pdf), except p. 190, which is missing from the scan.
+- [x] Filaret (Gumilevsky), [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/) (*Historical Survey of the Hymnographers and Hymnody of the Greek Church*), 3rd ed., St Petersburg 1902, 393 pp. The classic reference: [done](../translations/filaret_translation/filaret_en.pdf), except p. 190, which is missing from the scan.
 
 ## In copyright (not for this repository)
 

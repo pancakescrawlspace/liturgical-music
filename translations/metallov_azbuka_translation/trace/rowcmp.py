@@ -1,6 +1,6 @@
 # rowcmp.py PAGE...: for each row of the tables the print above, the typeset row below -> rowcmp-PAGE.png
 import sys,re,json,os,subprocess
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); rows=json.load(open('tr2/z.json'))
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); rows=json.load(open('tr2/z.json'))
 os.makedirs('cmpi',exist_ok=True)
 L=[l.strip() for l in open('rows.out') if l.strip()]
 for p in sys.argv[1:]:

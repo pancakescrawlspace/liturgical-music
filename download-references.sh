@@ -241,7 +241,7 @@ curl -sSL -o $d/ratzin_kolady_1952.pdf https://mci.archpitt.org/songs/sources/Ra
 curl -sSL -o $d/mci_nativity_hymnal_2007.pdf https://mci.archpitt.org/sheetmusic/general/NativityHymnal.pdf
 curl -sSL -o $d/papp_1969_p136.gif https://mci.archpitt.org/books/PappHymnal/pages/136.gif
 curl -sSL -A "Mozilla/5.0" -o $d/nova_radist_stala_1946.jpg "https://upload.wikimedia.org/wikipedia/commons/2/21/Nova_radist_stala_%281946%29.jpg"
-# Voznesensky, Церковное пение ... Юго-Западной Руси (1898), vols. 1–2 (docs/voznesensky_translation/):
+# Voznesensky, Церковное пение ... Юго-Западной Руси (1898), vols. 1–2 (translations/voznesensky_translation/):
 # azbyka.ru's web text. The 1898 scans («оригинал») and azbyka's text PDFs need an azbyka.ru login.
 d=references/voznesensky; mkdir -p $d
 curl -sSL -A "Mozilla/5.0" -o $d/voznesensky_v1_azbyka.html https://azbyka.ru/otechnik/Ioann_Voznesenskij/tserkovnoe-penie-pravoslavnoj-yugo-zapadnoj-rusi-po-notno-linejnym-irmologam-xvii-xviii-vekov/

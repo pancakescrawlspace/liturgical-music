@@ -2,7 +2,7 @@
 import json,re,os
 _s=open('ex/align.py').read(); exec(_s[:_s.index('def segs')])
 OVX=json.load(open('ex/ovx.json')) if os.path.exists('ex/ovx.json') else {}
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); TX=json.load(open('ex/text.json')); B0=json.load(open('ex/b0.json')); IT=json.load(open('ex/items.json')); PT=json.load(open('ex/patch.json')); O={}; L={}; p=None; import statistics
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); TX=json.load(open('ex/text.json')); B0=json.load(open('ex/b0.json')); IT=json.load(open('ex/items.json')); PT=json.load(open('ex/patch.json')); O={}; L={}; p=None; import statistics
 for l in open('ex/text.txt'):
     l=l.rstrip('\n')
     if re.match(r'P \d+$',l): p=int(l[2:]); L[p]=[]; continue

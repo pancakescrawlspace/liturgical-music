@@ -1,6 +1,6 @@
 # stcmp.py PAGE...: every staff, print above, typeset below -> stcmp-PAGE.png
 import sys,re,os,subprocess
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); W=900
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); W=900
 for p in sys.argv[1:]:
     c=''
     for j,l in enumerate(l for l in open('staves2.txt') if l.startswith(p)):

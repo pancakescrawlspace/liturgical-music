@@ -1,7 +1,7 @@
 "xend.py: the true right end of each staff: the last place where at least four of the five lines are still there"
 import json,os,numpy as np
 from PIL import Image
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); T=json.load(open(D+'/img/staves.json')); I={}
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation'); T=json.load(open(D+'/img/staves.json')); I={}
 for i,(x0,x1,y,g,c,b,n) in T.items():
     p=int(i.split('.')[0]); a=I.setdefault(p,np.array(Image.open(f'pg/p-{p:03d}.jpg').convert('L')).astype(float))
     # bars: a run of dark over the height of the staff

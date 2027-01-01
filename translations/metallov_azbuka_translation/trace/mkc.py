@@ -5,7 +5,7 @@ def S(p,y,x=None):
     c=[l for l in ST if l.startswith(f'{p:03d} ') and abs(float(re.match(r'\d+ staff\(\d+, \d+, ([\d.]+)',l).group(1))-y)<6 and (x is None or abs(int(re.match(r'\d+ staff\((\d+)',l).group(1))-x)<14)]
     if len(c)>1: c=[min(c,key=lambda l:abs(float(re.match(r'\d+ staff\(\d+, \d+, ([\d.]+)',l).group(1))-y))]
     assert len(c)==1,(p,y,x,c); return c[0][4:].replace(', bars: ()','').replace(', )',',)').replace(', clef: none','')
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation/part1c.typ'); base=open(D).read().split('\n// p. 33')[0].rstrip()+'\n'
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation/part1c.typ'); base=open(D).read().split('\n// p. 33')[0].rstrip()+'\n'
 out=[]
 used=set()
 for blk in open('pages.txt').read().split('\n@')[1:]:

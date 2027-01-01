@@ -2,7 +2,7 @@
 import re,json,sys,os,numpy as np
 from PIL import Image,ImageFont
 from scipy import ndimage as nd
-IT=json.load(open('ex/items.json')); F=ImageFont.truetype(os.path.expanduser('~/dev/liturgical-music/docs/metallov_osmoglasie_translation/fonts/PonomarUnicode.otf'),200); SUP='⁰¹²³⁴⁵⁶⁷⁸⁹'
+IT=json.load(open('ex/items.json')); F=ImageFont.truetype(os.path.expanduser('~/dev/liturgical-music/translations/metallov_osmoglasie_translation/fonts/PonomarUnicode.otf'),200); SUP='⁰¹²³⁴⁵⁶⁷⁸⁹'
 import unicodedata
 def width(s):
     w=0

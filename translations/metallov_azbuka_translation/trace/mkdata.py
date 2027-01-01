@@ -1,7 +1,7 @@
 """mkdata.py: strings of neumes (rows.out) and staves (rd/*.json with stcor.txt) of the text pages -> img/strings.json, img/staves.json.
 stcor.txt: "62.0 clef=none x1=940 bars=789,938 -797 +823:c4 846:f2 …": -x drops the note at x, +x:note puts one in (or in place of the one at x)"""
 import json,re,os
-D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation')
+D=os.path.expanduser('~/dev/liturgical-music/translations/metallov_azbuka_translation')
 S={}
 for l in open('rows.out'):
     i,n=re.match(r'row\("([\d.]+\w?)", "(.*)"\)',l).groups()
