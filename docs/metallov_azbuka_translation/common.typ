@@ -53,19 +53,22 @@
   m: (0x1CF06, -318, 397, -21, 560), p: (0x1CF07, -226, 400, -35, 560), v: (0x1CF08, -229, 400, -35, 560),
   mt: (0x1CF09, -325, 397, -28, 634), pt: (0x1CF0A, -226, 400, -35, 634), vt: (0x1CF0B, -229, 400, -35, 634),
   r: (0x1CF22, -185, 386, -32, 559),
+  b: (0x1CF24, -262, 397, -24, 561), u: (0x1CF25, -280, 299, -34, 562), lo: (0x1CF27, 33, 399, 350, 561), ka: (0x1CF29, -193, 631, -80, 725),
+  z: (0x1CF2A, 22, -62, 156, 100),
 )
 #let msize = 21pt
 #let mark-red = rgb("#ff0000") // the red built into the font
+#let z-size = (b: 21.5pt, u: 19pt, z: 25pt, ka: 27pt, lo: 24pt)
 // one mark, its foot (400) on the line, raised by up
 #let mk(k, up: 0pt, size: msize) = if k == "s" or k == "ve" {
   box(height: 0pt, move(dy: -up, text(fill: mark-red, style: "italic", size: size * 0.47, lang: "ru", bottom-edge: "baseline", top-edge: "baseline", if k == "s" [с] else [в])))
 } else if k == "gn" or k == "kgn" { [#mk(if k == "gn" { "g" } else { "kg" }, up: up, size: size)#h(-0.1pt)#mk("n", up: up, size: size)] } else {
   let (c, l, b, r, t) = marks.at(k)
-  box(width: (r - l) / 1000 * size, height: 0pt, place(bottom + left, dx: -l / 1000 * size, dy: 0.4 * size - up,
+  box(width: (r - l) / 1000 * size, height: 0pt, place(bottom + left, dx: -l / 1000 * size, dy: (if k in ("z", "ka", "u", "lo", "b") { b / 1000 } else { 0.4 }) * size - up,
     text(font: neumes, size: size, bottom-edge: "baseline", top-edge: "baseline", str.from-unicode(c))))
 }
 // #m("g", "n", "t"): marks in the line of the text
-#let m(..ks) = box(ks.pos().map(k => mk(k)).join(h(0.45em)))
+#let m(..ks) = box(ks.pos().map(k => mk(k, size: z-size.at(k, default: msize))).join(h(0.45em)))
 
 // #z("kryuk"): a neume in the line of the text. mark: a cinnabar mark at its upper left, its foot drop pixels
 // below the top of the neume; above: over the neume, instead of before it
@@ -76,6 +79,40 @@
   if mark == none { pic }
   else if above { box[#box(width: 0pt, mk(mark, up: (b + 3) * u))#pic] }
   else { box[#mk(mark, up: (b - drop) * u)#h(0.6pt)#pic] }
+}
+
+// #zz("31.0", …"s -"…): neume 0 of the scan's page 31, with its cinnabar marks. The places of the marks are in z.json, from
+// left to right; here they are named in that order, "-" for one that is not a mark (a speck, a mark of the next neume).
+#let zz(id, names, dy: 0) = {
+  let (w, h0, b, places, ink) = zmeta.at("p" + id)
+  let u = px
+  let ns = names.split(" ").filter(x => x != "")
+  let used = ()
+  for (i, n) in ns.enumerate() { if n != "-" { used.push((n, places.at(i))) } }
+  for p in places { if p.len() == 5 and p.at(2) - p.at(0) > 13 and p.at(3) - p.at(1) < 5 and (p.at(1) > ink.at(1) + 5) { used.push(("line", p)) } }
+  let geo(n) = { let (c, l, bo, r, t) = marks.at(n); let s = z-size.at(n, default: 17.5pt); (c, l / 1000 * s, bo / 1000 * s, r / 1000 * s, t / 1000 * s, s) }
+  let x0 = ink.at(0) * u
+  let x1 = ink.at(2) * u
+  for (n, p) in used {
+    let c = (p.at(0) + p.at(2)) / 2 * u
+    let half = if n == "line" { (p.at(2) - p.at(0)) / 2 * u } else if n == "s" { 1.6pt } else { let g = geo(n); (g.at(3) - g.at(1)) / 2 }
+    x0 = calc.min(x0, c - half); x1 = calc.max(x1, c + half)
+  }
+  let bot = ink.at(3)
+  // where the baseline of the line was not found rightly, the usual place: a strela hangs half below the line
+  let base = (if b > bot + 3 or b < bot - 25 { if bot - ink.at(1) > 34 { bot - 18 } else { bot } } else { b }) + dy
+  box(width: x1 - x0, height: 0pt, {
+    place(top + left, dx: -x0, dy: -base * u, image("img/p" + id + ".svg", width: w * u, height: h0 * u))
+    for (n, p) in used {
+      let cx = (p.at(0) + p.at(2)) / 2 * u - x0; let cy = ((p.at(1) + p.at(3)) / 2 - base) * u
+      if n == "line" { place(top + left, dx: p.at(0) * u - x0, dy: cy, line(length: (p.at(2) - p.at(0)) * u, stroke: 0.6pt + mark-red)) }
+      else if n == "s" { place(top + left, dx: cx - 1.9pt, dy: cy + 1.5pt, text(fill: mark-red, style: "italic", size: 9.5pt, lang: "ru", bottom-edge: "baseline", top-edge: "baseline")[с]) }
+      else {
+        let (c, l, bo, r, t, s) = geo(n)
+        place(top + left, dx: cx - (l + r) / 2, dy: cy + (bo + t) / 2, text(font: neumes, size: s, bottom-edge: "baseline", top-edge: "baseline", str.from-unicode(c)))
+      }
+    }
+  })
 }
 
 // ---- square notes -------------------------------------------------------------------------------
@@ -92,7 +129,7 @@
     curve.quad((.62 * g, -.1 * g), (.68 * g, .1 * g)), curve.line((.64 * g, e * g)), curve.line((.42 * g, e * g)), curve.line((.44 * g, .33 * g)), curve.line((.02 * g, .22 * g)), curve.close())
 }
 #let diamond(g, r: .25) = polygon(fill: black, (0pt, -r * g), (r * g, 0pt), (0pt, r * g), (-r * g, 0pt))
-#let whole(g) = { place(top + left, dx: .27 * g, dy: -.5 * g, diamond(g, r: .27)); place(top + left, dx: .27 * g, dy: .5 * g, diamond(g, r: .27)) }
+#let whole(g) = { place(top + left, dx: .27 * g, dy: -.5 * g, diamond(g, r: .33)); place(top + left, dx: .27 * g, dy: .5 * g, diamond(g, r: .33)) }
 // notes in the line of the text, without a staff: #note(1), #note(2), #note(4); #note("2.") dotted
 #let note(v) = {
   let g = 9.85 * px
@@ -101,26 +138,56 @@
   box(width: w * g, height: 0pt, place(top + left, dy: dy * g, b))
 }
 // #staff("f e d2"): a little staff in the line of the text; a bare letter is a quarter, 2 a half, 1 a whole note
-#let staff-body(notes, g, step: 2.33, first: .9, clef: false, width: none) = {
-  let ns = notes.split(" ").filter(x => x != "")
-  let w = if width != none { width } else { (.65 + step * ns.len()) * g }
+// "." after a note: a dot; "|" a bar; "_b" a flat; "[a g]" two quarters joined at the foot; "f/d" two heads on one stem
+#let staff-parse(notes) = {
+  let out = (); let x = .9; let beam = none
+  for t in notes.replace("[", " [ ").replace("]", " ] ").split(" ").filter(t => t != "") {
+    if t == "|" { out.push((kind: "bar", x: x - .35)); x += .55 }
+    else if t == "[" { beam = out.len() }
+    else if t == "]" { out.push((kind: "beam", a: beam, b: out.len() - 1)) }
+    else {
+      let flat = t.starts-with("_"); let u = t.trim("_", at: start); let dot = u.ends-with("."); u = u.trim(".", at: end)
+      if flat { x += .9 }
+      let d = u.match(regex("[0-9]+$")); let v = if d == none { 4 } else { int(d.text) }
+      let ps = u.replace(regex("[0-9]+$"), "").split("/").map(q => pitches.at(q))
+      out.push((kind: "note", x: x, ps: ps, v: v, dot: dot, flat: flat))
+      x += if dot { 2.75 } else if v == 1 { 2.1 } else { 2.15 }
+      if ps.len() > 1 { x += .4 }
+    }
+  }
+  (out, x - .25)
+}
+#let staff-body(notes, g) = {
+  let (ns, w) = staff-parse(notes)
+  let w = w * g
+  let bar(x) = place(top + left, dx: x, dy: -.05 * g, line(angle: 90deg, length: 4.1 * g, stroke: .2 * g))
   box(width: w, height: 4 * g, {
     for i in range(5) { place(top + left, dy: i * g, line(length: w, stroke: .045 * g)) }
-    place(top + left, dx: .1 * g, dy: -.05 * g, line(angle: 90deg, length: 4.1 * g, stroke: .2 * g))
-    place(top + left, dx: w - .1 * g, dy: -.05 * g, line(angle: 90deg, length: 4.1 * g, stroke: .2 * g))
-    for (i, n) in ns.enumerate() {
-      let d = n.match(regex("[0-9]+$")); let p = pitches.at(n.replace(regex("[0-9]+$"), ""))
-      let v = if d == none { 4 } else { int(d.text) }
-      let on = calc.rem(p, 2) == 0
-      place(top + left, dx: (first + step * i) * g, dy: (4 - p / 2) * g, if v == 1 { whole(g) } else if v == 2 { half(g, online: on) } else { quarter(g, online: on) })
+    bar(.1 * g); bar(w - .1 * g)
+    for n in ns {
+      if n.kind == "bar" { bar(n.x * g) }
+      else if n.kind == "beam" {
+        let foot(k) = { let q = ns.at(k); ((q.x + .64) * g, (4 - q.ps.at(0) / 2 + 2.3) * g) }
+        let (p, q) = (foot(n.a), foot(n.b))
+        place(top + left, polygon(fill: black, (p.at(0) - .08 * g, p.at(1) - .28 * g), (q.at(0) + .08 * g, q.at(1) - .28 * g), (q.at(0) + .08 * g, q.at(1) + .12 * g), (p.at(0) - .08 * g, p.at(1) + .12 * g)))
+      } else {
+        let p = n.ps.at(0); let on = calc.rem(p, 2) == 0; let y = (4 - p / 2) * g
+        for l in range(10, calc.max(p, 9) + 1, step: 2) { place(top + left, dx: (n.x - .2) * g, dy: (4 - l / 2) * g, line(length: 1.15 * g, stroke: .045 * g)) }
+        if n.flat { place(top + left, dx: (n.x - 1.25) * g, dy: y - 1.05 * g, image("img/flat.svg", height: 1.65 * g)) }
+        if n.ps.len() > 1 {
+          let y2 = (4 - n.ps.at(1) / 2) * g
+          place(top + left, dx: n.x * g, dy: y, polygon(fill: black, (0 * g, -.2 * g), (.8 * g, -.32 * g), (.78 * g, y2 - y), (.44 * g, y2 - y), (.47 * g, .2 * g), (.04 * g, .36 * g)))
+          place(top + left, dx: (n.x + .44) * g, dy: y2, quarter(g, online: calc.rem(n.ps.at(1), 2) == 0))
+        } else { place(top + left, dx: n.x * g, dy: y, if n.v == 1 { whole(g) } else if n.v == 2 { half(g, online: on) } else { quarter(g, online: on) }) }
+        if n.dot { place(top + left, dx: (n.x + 1.5) * g, dy: y, diamond(g, r: .22)) }
+      }
     }
   })
 }
 #let staff(notes) = {
   let g = 9.85 * px
-  let b = staff-body(notes, g)
-  let n = notes.split(" ").filter(x => x != "").len()
-  box(width: (.65 + 2.33 * n) * g, height: 0pt, place(top + left, dy: -3.05 * g, b))
+  let (_, w) = staff-parse(notes)
+  box(width: w * g, height: 0pt, place(top + left, dy: -3.05 * g, staff-body(notes, g)))
 }
 // the church scale with its marks and syllables, p. 7 of the print
 #let scale-figure = block(width: 100%, above: 6mm, below: 5mm, breakable: false, {
@@ -175,7 +242,8 @@
 #let nohead = [#metadata(none)<nohead>]
 #let pic(name, w) = image("img/" + name + ".png", width: w * px)
 #let rule(w) = line(length: w, stroke: 0.4pt)
-#let tailrule = block(width: 100%, above: 14pt, below: 0pt, align(center, rule(13mm)))
+#let tail-rule(above: 14pt) = block(width: 100%, height: 0pt, above: above, below: 0pt, align(center, rule(13mm)))
+#let tailrule = tail-rule()
 // an initial of three lines in a frame, as at the beginning of the foreword and the introduction
 #let initial(letter, size: 14.4mm) = box(width: size, height: size, stroke: 0.5pt + luma(90), inset: 0.9mm,
   box(width: 100%, height: 100%, stroke: 0.3pt + luma(130), fill: red.lighten(92%), align(center + horizon,
@@ -187,7 +255,7 @@
 }
 #let big(letter) = text(size: 1.5em, bottom-edge: "baseline", top-edge: "baseline", letter)
 // #sect("1")[title]; a hidden heading feeds the PDF outline
-#let sect(num, title, above: 22pt, orig: none) = block(width: 100%, above: above, below: 17pt, sticky: true, {
+#let sect(num, title, above: 22pt, orig: none, note: none) = block(width: 100%, above: above, below: 17pt, sticky: true, {
   place(hide(heading(level: 2, outlined: true, [§ #num. #title])))
   set par(first-line-indent: 0pt, justify: false, leading: 0.52em)
   set text(font: modern, weight: "bold", hyphenate: false, number-type: "lining")
@@ -195,7 +263,7 @@
   align(center, {
     scale(x: 122%, reflow: true, text(size: 13.5pt)[§ #num.])
     v(7.5pt)
-    scale(x: 74%, reflow: true, block(width: 98mm / 0.74, text(size: 12.6pt, tracking: 0.02em, title)))
+    scale(x: 74%, reflow: true, block(width: 98mm / 0.74, text(size: 12.6pt, tracking: 0.02em, weight: "bold", title + note)))
   })
 })
 #let part(num, title, head, orig: none) = {

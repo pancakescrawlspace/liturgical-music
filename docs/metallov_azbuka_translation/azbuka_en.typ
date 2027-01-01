@@ -8,3 +8,5 @@
 #set document(title: "Azbuka of Kryuk Singing (V. Metallov, 1899) — English translation", author: "V. Metallov (translation)")
 #include "front.typ"
 #include "part1.typ"
+#include "part1b.typ"
+#include "part1c.typ"

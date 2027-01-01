@@ -1,0 +1,12 @@
+# copies the traces used in the .typ files into img/ and their measures into img/z.json
+import re,json,shutil,glob,os
+D=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); M=json.load(open('tr2/z.json')); Z=json.load(open(D+'/img/z.json')); miss=[]
+ids=set(); rows=set(); T={}
+for f in glob.glob(D+'/*.typ'): ids|=set(re.findall(r'zz\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))
+for f in glob.glob(D+'/*.typ'): rows|=set(re.findall(r'row\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))
+for i in ids|rows:
+    p,n=i.split('.'); k=f'p{int(p):03d}-{n}'
+    if k not in M: miss.append(i); continue
+    if i in rows: T['p'+i]=[round(v,1) for v in M[k][4]]
+    Z['p'+i]=M[k][:4]+[M[k][5]]; shutil.copy(f'tr2/{k}.svg',D+f'/img/p{i}.svg')
+json.dump(T,open(D+'/img/rows.json','w'),separators=(',',':')); json.dump(Z,open(D+'/img/z.json','w'),separators=(',',':')); print(len(ids),'missing',miss)
