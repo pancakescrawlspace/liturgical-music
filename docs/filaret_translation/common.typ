@@ -69,6 +69,8 @@
     runhead(head)
   })
 }
+// a hymnographer without a number of his own, within a section
+#let sub(toc, head) = { v(6mm, weak: true); place(hide(heading(level: 2, outlined: true, toc))); runhead(head) }
 // a part: headpiece, number, years, contents
 #let part(img, w, num, years, contents, toc: none, head: "") = {
   pagebreak(weak: true)
@@ -169,6 +171,9 @@
 #let n-par(body) = block(width: 100%, above: 3.4pt, below: 0pt, par(first-line-indent: (amount: 5.5mm, all: true), body))
 // who sings or speaks, centred over the words, the English after the original
 #let role(orig, en) = block(width: 100%, above: 5pt, below: 1.5pt, sticky: true, align(center)[#ru(orig) #text(size: 9.3pt, fill: luma(75), en)])
+// the three stars between the odes of a canon
+#let aster = block(width: 100%, above: 7pt, below: 7pt, sticky: true, align(center, text(size: 9pt, box(height: 7pt, {
+  place(center, dy: -3pt, [\*]); place(center, dx: -6pt, dy: 1.5pt, [\*]); place(center, dx: 6pt, dy: 1.5pt, [\*]) }))))
 // a page wanting in the print
 #let gap(body) = block(width: 100%, breakable: false, above: 9pt, below: 9pt, inset: (x: 8mm), text(size: 9.3pt, fill: luma(75), style: "italic", par(first-line-indent: 0pt, leading: lead(9.3pt, 11pt), body)))
 // the paragraph goes on after a quotation that is set off
