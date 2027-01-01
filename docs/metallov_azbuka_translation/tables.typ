@@ -23,6 +23,7 @@
       at(x, y, image("img/p" + id + ".svg", width: w * px, height: h0 * px))
       for (i, n) in names.split(" ").filter(t => t != "").enumerate() {
         if n == "-" { continue }
+        if n == "ink" { let p = places.at(i); at(x + p.at(0), y + p.at(1), rect(width: (p.at(2) - p.at(0) - .4) * px, height: (p.at(3) - p.at(1)) * px, fill: black)); continue }
         // a red line at absolute places: "line@x0,y,x1", a slanting one "sl@x0,y0,x1,y1"
         if n.starts-with("line@") or n.starts-with("sl@") {
           let c = n.split("@").at(1).split(",").map(float); let (x0, y0, x1, y1) = if c.len() == 3 { (c.at(0), c.at(1), c.at(2), c.at(1)) } else { c }
@@ -121,3 +122,62 @@
   block(above: 6pt, below: 7pt, breakable: false, sticky: false, { set par(first-line-indent: 0pt, leading: 0pt); h((x0 - left-edge) * px); sf(id, up: up, down: down, above: above) })
 }
 #let noindent(body) = par(first-line-indent: 0pt, body)
+
+// ---- Tables One and Two -------------------------------------------------------------------------------------
+// One page for one page of the print, on its coordinates; img/tabs.json has for every staff what stands over it:
+// (x, number, string of neumes, name of the fita, x of the name, names of the marks). Where the notes at the foot
+// need the room, the staves stand a little closer.
+// tones: staff -> tone that begins with it; ab: "a": the letter of the note on the names, set after the first of them
+#let tabs = json("img/tabs.json")
+#let tab-rule = line(length: 27mm, stroke: 0.3pt)
+#let tone-head(t) = scale(x: 165%, reflow: true, text(font: modern, weight: "bold", size: 9.5pt, tracking: .22em, number-type: "lining", hyphenate: false)[Tone #text(tracking: 0pt)[#t.]])
+#let tab-page(p, orig, first: none, head: none, head-h: 0, tones: (:), notes: (), names: none, tail: none) = {
+  pagebreak(weak: true)
+  let ids = tabs.keys().filter(k => k.starts-with(str(p) + ".")).sorted(key: k => int(k.split(".").at(1)))
+  let S = ids.map(i => tabs.at(i)); let lf = calc.min(..S.map(s => s.at(0))); let y0 = S.at(0).at(2)
+  let foot = if notes == () and names == none { none } else { block(width: 100%, {
+    set text(size: small-size); set par(leading: lead(small-size, small-pitch), spacing: lead(small-size, small-pitch), first-line-indent: (amount: 7mm, all: true))
+    tab-rule; v(2pt)
+    for n in notes { par(n) }
+    if names != none { par([#raised[a]#h(0.35em)#names]) }
+  }) }
+  block(width: 100%, height: 159.6mm, above: 0pt, below: 0pt, breakable: false, layout(size => {
+    let fh = if foot == none { 0pt } else { measure(block(width: size.width, foot)).height }
+    let off = head-h + if ids.at(0) in tones { 98 } else { 52 }
+    let room = size.height / px - fh / px - off - 41 - 14; let span = S.last().at(2) - y0
+    let s = calc.min(1, room / calc.max(span, 1))
+    if head != none { place(top + left, block(width: 100%, head)) }
+    place(top + left, pg(orig))
+    let lettered = false
+    for (id, r) in ids.zip(S) {
+      let (x0, x1, y, g, clef, bars, notes, open, row) = r
+      let Y = off + (y - y0) * s
+      let o = on(lf, y)
+      if id in tones { place(top + left, dy: (Y - 77) * px, box(width: 100%, align(center, place(center + bottom, tone-head(tones.at(id)))))) }
+      place(top + left, dy: Y * px, {
+        (o.staff)(x0, x1, y, notes, bars: bars, clef: clef, g: g, open: open)
+        for (i, (x, num, sid, name, nx, marks, b)) in row.enumerate() {
+          if not num.starts-with("=") {
+            if i > 0 { (o.at)(x - 1.5, y + b - 32, rect(width: 3.4 * px, height: 38 * px, fill: black)) }
+            (o.txt)(x + if i > 0 { 7 } else { 0 }, y + b, size: 11pt, text(font: modern)[#num.])
+          }
+          if sid != "" { (o.row)(sid, marks) }
+          if name != "" {
+            let st = name.len() - name.trim("*", at: end).len()
+            (o.txt)(nx, y + b, size: 9.9pt, text(lang: "ru", font: serif, name.trim("*", at: end)) + if st > 0 { box(height: 0pt, text(size: 9pt, baseline: -1pt, "*" * st)) } + if not lettered and names != none { raised[a] })
+            lettered = true
+          }
+        }
+      })
+    }
+    if tail != none { place(top + left, dy: (off + span * s + 41) * px, box(width: 100%, height: room * px - span * s * px, align(center + horizon, tail))) }
+    if foot != none { place(top + left, dy: size.height - fh, foot) }
+  }))
+}
+#let tab-title(pic-name, w, title, sub, gap: 19mm) = {
+  nohead
+  align(center, move(dy: -4mm, pic(pic-name, w)))
+  v(gap)
+  place(hide(heading(level: 1, outlined: true, [#title])))
+  align(center, { set par(justify: false, leading: 0.6em); set text(font: modern, hyphenate: false); text(size: 19pt, tracking: .16em, upper(title) + "."); v(4.5mm); text(size: 13.6pt, font: serif, sub) })
+}

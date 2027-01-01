@@ -5,6 +5,7 @@ ids=set(); rows=set(); T={}
 for f in glob.glob(D+'/*.typ'): ids|=set(re.findall(r'zz\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))
 for f in glob.glob(D+'/*.typ'): rows|=set(re.findall(r'row\("([0-9]+\.[0-9]+[a-z]?)"',open(f).read()))
 if glob.glob('rows.out'): rows|=set(re.findall(r'row\("([0-9]+\.[0-9]+[a-z]?)"',open('rows.out').read()))
+rows|={r[2] for v in json.load(open(D+'/img/tabs.json')).values() for r in v[8] if r[2]}
 for i in ids|rows:
     p,n=i.split('.'); k=f'p{int(p):03d}-{n}'
     if k not in M: miss.append(i); continue

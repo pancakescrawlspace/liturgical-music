@@ -12,3 +12,7 @@
 #include "part1c.typ"
 #include "part1d.typ"
 #include "part2.typ"
+#include "part2b.typ"
+#include "part3.typ"
+#include "part4.typ"
+#include "note.typ"

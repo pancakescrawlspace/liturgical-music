@@ -65,6 +65,9 @@ of a score video.
   - an English translation of Archbishop Philaret (Gumilevsky) of Chernigov,
     *Historical Survey of the Hymnographers and of the Hymnody of the Greek
     Church* (1902), in `docs/filaret_translation/`;
+  - an English translation of Fr. V. Metallov, *Azbuka of Kryuk Singing*
+    (1899), a course in reading the Znamenny neumes, in
+    `docs/metallov_azbuka_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for

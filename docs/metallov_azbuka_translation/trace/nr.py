@@ -26,8 +26,9 @@ def train(skip=()):
             if q=='K' or '/' in q or '[' in q or ']' in q: continue
             m=re.match(r'_?([a-gA-G]+)(\d?)(\.?)$',q); p=PI.get(m.group(1))
             if p is None: continue
-            x=float(x); d=int(m.group(2) or 4); S.setdefault((d,p%2),[]).append(patch(a,x,L(x)+(4-p/2)*g))
-    return {k:np.mean(v,0) for k,v in S.items()},{k:len(v) for k,v in S.items()}
+            x=float(x); d=int(m.group(2) or 4); v=patch(a,x,L(x)+(4-p/2)*g); S.setdefault((d,p%2),[]).append(v)
+            if p>=7: S.setdefault((d,'h',p),[]).append(v)
+    return {k:np.mean(v,0) for k,v in S.items() if len(k)==2 or len(v)>=3},{k:len(v) for k,v in S.items()}
 def lev(a,x0,x1,y,g):
     "the top line's height along the staff (it may slope): line fitted to the darkest comb in windows"
     xs,ys=[],[]
@@ -46,10 +47,9 @@ def score(T,a,x,ytop,g,pr=range(0,13)):
     for p in pr:
         v=patch(a,x,ytop+(4-p/2)*g)
         for d in (1,2,4):
-            t=T.get((d,p%2))
-            if t is None: continue
-            # correlation within the staff lines' pattern removed by their common mean row
-            out.append((float((norm(v*WT)*norm(t*WT)).sum()),p,d))
+            for t in (T.get((d,p%2)),T.get((d,'h',p))):
+             if t is None: continue
+             out.append((float((norm(v*WT)*norm(t*WT)).sum()),p,d))
     return out
 def read(T,a,x0,x1,y,g,bars=(),clefw=28):
     L=lev(a,x0,x1,y,g); C=[]
