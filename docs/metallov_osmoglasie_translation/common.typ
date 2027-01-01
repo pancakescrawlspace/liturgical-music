@@ -73,17 +73,33 @@
 
 // The tables of popevki. #pop("t57-1", w, (x, n, [Russian], [English]), …): a staff from the print, w
 // pixels wide, with the names of its popevki over it, each beginning at x: the print's, and the
-// English under it
+// English under it, both drawn in a little where the next name is too near. A name without a number
+// (n: none) is the end of the name before it. sub: ((x, [a)]), …), the variants of a popevka; page: the
+// page of the original that begins here. A fifth item is the number in the list, where the table has another
 #let tone-now = state("tone", 0)
-#let pop(name, w, ..items, gap: 6.5pt) = block(width: 100%, breakable: false, above: gap, below: 0pt, {
+#let pop(name, w, ..items, sub: (), page: none, gap: 6.5pt) = block(width: 100%, breakable: false, above: gap, below: 0pt, {
   set par(first-line-indent: 0pt, justify: false)
   set text(hyphenate: false)
-  block(width: 100%, height: 20.5pt, above: 0pt, below: 0pt, for (x, n, r, e) in items.pos() {
-    place(top + left, context [#metadata(n)#label("p-" + str(tone-now.get()) + "-" + str(n))])
-    place(top + left, dx: x * px, box({
-      let num = text(font: modern, weight: "bold", size: 8.8pt, number-type: "lining")[#n.]
-      grid(columns: 2, column-gutter: 4pt, row-gutter: 3.4pt, num, text(size: 9.1pt, lang: "ru", r), [], text(size: 8.2pt, style: "italic", fill: luma(75), e))
-    }))
+  let its = items.pos()
+  let hh = (if its.len() > 0 { 20.5pt } else { 0pt }) + (if sub.len() > 0 { 9.5pt } else { 0pt })
+  block(width: 100%, height: if hh > 0pt { hh } else { 5pt }, above: 0pt, below: 0pt, {
+    if page != none { place(top + left, dy: 7pt, box(pg(page))) }
+    for (i, it) in its.enumerate() {
+      let (x, n, r, e) = it.slice(0, 4)
+      let key = it.at(4, default: n)
+      if key != none { place(top + left, context [#metadata(n)#label("p-" + str(tone-now.get()) + "-" + str(key))]) }
+      place(top + left, dx: x * px, context {
+        let num = if n != none { [#text(font: modern, weight: "bold", size: 8.8pt, number-type: "lining")[#n.]#h(4pt)] }
+        let ind = measure(num).width
+        let end = if i + 1 < its.len() { its.at(i + 1).at(0) * px - 5pt } else { 98mm + 5pt }
+        let room = end - x * px - ind
+        let fit(body) = { let m = measure(body).width; if m > room { scale(x: room / m * 100%, origin: left, reflow: true, body) } else { body } }
+        place(top + left, box(height: 7pt, align(bottom, num)))
+        place(top + left, dx: ind, box(height: 7pt, align(bottom, fit(text(size: 9.1pt, lang: "ru", r)))))
+        place(top + left, dx: ind, dy: 9.6pt, box(height: 7pt, align(bottom, fit(text(size: 8.2pt, style: "italic", fill: luma(75), e)))))
+      })
+    }
+    for (x, t) in sub { place(top + left, dx: x * px, dy: hh - 9.5pt, text(size: 9.1pt, t)) }
   })
   image("img/" + name + ".png", width: w * px)
 })
@@ -100,6 +116,16 @@
   set par(first-line-indent: 0pt)
   align(center, scale(x: 135%, reflow: true, text(font: modern, weight: "bold", size: 12.5pt, tracking: 0.16em, number-type: "lining")[Tone #num.]))
 })
+
+// the ornament between the tables of two tones, and the heading of the second table
+#let ornament = block(width: 100%, above: 16pt, below: 0pt, align(center, pic("tail-rule", 589)))
+#let fity-head = {
+  tone-now.update("f")
+  nohead
+  place(hide(heading(level: 1, outlined: true)[Fity common to the tones of Znamenny chant]))
+  align(center, text(size: 14.4pt, hyphenate: false)[#pg(88)II. Fity common to the tones of Znamenny chant.])
+  v(5mm)
+}
 
 // Church Slavonic type of the headings over the two hymns: Ponomar Unicode (OFL 1.1)
 #let slav(body) = text(font: "Ponomar Unicode", lang: "cu", hyphenate: false, body)

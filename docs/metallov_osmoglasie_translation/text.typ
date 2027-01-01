@@ -282,7 +282,7 @@ The whole hymn falls into two halves, equal in the number of lines, and into fou
 #include "index.typ"
 #pagebreak()
 
-// The tables (pp. 57–92); only the first page is done
+// The tables (pp. 57–92); from p. 58 on in tables.typ
 #nohead
 #v(-3mm)
 #place(hide(heading(level: 1, outlined: true)[The popevki of the eight tones of Znamenny chant]))
@@ -298,3 +298,4 @@ The whole hymn falls into two halves, equal in the number of lines, and into fou
 #pop("t57-6", 1403, (86, 11, [Пригласка или киза малая.], [Small priglaska or kiza.]), (712, 12, [Пригласка или киза средняя.], [Middle priglaska or kiza.]))
 #pop("t57-7", 1399, (86, 13, [Пригласка или киза большая.], [Great priglaska or kiza.]), (776, 14, [Пригласка полная.], [Full priglaska.]))
 #pop("t57-8", 1400, (86, 15, [Пригласка или киза переметная.], [Peremetnaya priglaska or kiza.]), (786, 16, [Пригласка заводная высокая.], [High zavodnaya priglaska.]))
+#include "tables.typ"
