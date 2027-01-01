@@ -95,3 +95,5 @@ p25-e2 25 22 708 955 764 soft
 p25-e3 25 22 792 955 846 soft
 p25-e4 25 22 869 955 926 soft
 p25-e5 25 22 954 955 1005 soft
+# the tailpiece of the preface, p. 43
+orn43 47 250 732 680 778 black

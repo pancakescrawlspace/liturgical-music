@@ -96,9 +96,14 @@
   set page(width: page-w, height: page-h, margin: (x: margin-x, top: 17mm, bottom: 14mm), header-ascent: 3.2mm,
     header: context {
       if not query(<nohead>).any(m => m.location().page() == here().page()) {
-        // the page of the print, — 57 —
+        // the page of the print, — 57 —, or the pages, — 28–29 —, where the print's page turns lower down than the first line
         let m = query(<print-page>).filter(m => m.location().page() <= here().page())
-        if m.len() > 0 { align(center, text(size: 10.5pt, number-type: "lining", [— #m.last().value —])) }
+        if m.len() > 0 {
+          let on = m.filter(m => m.location().page() == here().page()); let before = m.slice(0, m.len() - on.len())
+          let first = if before.len() == 0 or (on.len() > 0 and on.first().location().position().y < 22mm) { on.first().value } else { before.last().value }
+          let last = m.last().value
+          align(center, text(size: 10.5pt, number-type: "lining", [— #first#if last != first [–#last] —]))
+        }
       }
     }, footer-descent: 3mm, footer: context {
       // the facing pages of the primer
@@ -119,3 +124,10 @@
   body
 }
 #let print-page(k) = [#metadata(k)<print-page>]
+// a longer quotation: the original, and the translation beneath it
+#let bq(mark: none, o, e, ..tail) = {
+  let m = if mark == none { [] } else { [#mark ] }
+  block(above: 2.3mm, below: 1.7mm, width: 100%, { set text(size: 9.4pt, lang: "ru"); set par(leading: lead(9.4pt, 10.8pt), spacing: lead(9.4pt, 10.8pt)); par(first-line-indent: (amount: 8mm, all: true), [#m«#o»]) })
+  block(above: 1.7mm, below: 2.3mm, width: 100%, par(first-line-indent: (amount: 8mm, all: true), [#m"#e"#if tail.pos().len() > 0 [ #tail.pos().at(0)]]))
+}
+#let short-rule = align(center, block(above: 3.6mm, below: 3.6mm, line(length: 36mm, stroke: 0.7pt)))
