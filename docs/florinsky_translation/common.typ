@@ -65,7 +65,7 @@
 #let narrow(x, body) = scale(x: x * 100%, reflow: true, box(width: page-w / x, align(center, body)))
 
 // a chapter: its number, its title, and the words that stand over it
-#let chapter(num, title, page: none, epigraph: none, source: none) = {
+#let chapter(num, title, page: none, epigraph: none, source: none, epigraph-width: 50mm) = {
   pagebreak(weak: true)
   nohead
   place(hide(heading(level: 1, outlined: true, [#num. #title])))
@@ -76,7 +76,7 @@
   align(center, { set par(justify: false); text(size: 10.4pt, tracking: 0.02em, hyphenate: false, upper(title)) })
   if epigraph != none {
     v(2mm)
-    align(right, block(width: 50mm, {
+    align(right, block(width: epigraph-width, {
       set align(left)
       set text(size: small-size)
       set par(leading: lead(small-size, small-pitch), spacing: lead(small-size, small-pitch), justify: true)
