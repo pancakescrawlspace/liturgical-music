@@ -9,7 +9,8 @@
 //   Greek letters; the first two lines of the titles condensed; the author's name in a script, here
 //   Niconne (OFL 1.1);
 // - words quoted from Scripture and the hymns in italics or between « »;
-// - notes marked (¹), (²) …, numbered through each chapter, under a short rule.
+// - notes marked (¹), (²) …, under a short rule; 1–7 in the introduction, then from 1 again through the
+//   whole book.
 //
 // build: typst compile --font-path fonts --font-path ../metallov_translation/fonts florinsky_en.typ
 
@@ -41,7 +42,7 @@
 #let gr(body) = text(lang: "el", body)
 #let it(body) = text(style: "italic", body)
 
-// Notes. Florinsky's own, #n(3)[…], keep the print's numbers, which run through a chapter. The
+// Notes. Florinsky's own, #n(3)[…], keep the numbers of the print. The
 // translation's (#tr-fn, and #orig-fn or #sl-fn for the original of a quotation) are lettered a, b, c…,
 // beginning again on each page; the mark is worked out from the note's own location.
 #let fn-count(loc, lbl) = {
@@ -72,7 +73,7 @@
   v(14mm)
   align(center, scale(x: 74%, reflow: true, text(size: 21pt, weight: "bold")[#num.]))
   v(5mm)
-  align(center, text(size: 10.4pt, tracking: 0.02em, upper(title)))
+  align(center, { set par(justify: false); text(size: 10.4pt, tracking: 0.02em, hyphenate: false, upper(title)) })
   if epigraph != none {
     v(2mm)
     align(right, block(width: 50mm, {
@@ -96,10 +97,19 @@
   else { false }
 }
 
+#let len-of(c) = {
+  if type(c) == str { c.len() / 2 }
+  else if c.has("text") { c.text.len() / 2 } // Cyrillic letters take two bytes
+  else if c.has("children") { c.children.map(len-of).sum(default: 0) }
+  else if c.has("child") { len-of(c.child) }
+  else if c.has("body") and type(c.body) == content { len-of(c.body) }
+  else { 1 }
+}
 // a hymn or a long quotation, set off: the original as in the print, the English beneath it in grey
 #let hymn(orig, en) = {
-  // (a block that must stay with the next one would leave its note behind on the page before)
-  block(width: 100%, above: lead(body-size, pitch), below: 0pt, sticky: not has-note(orig), par(ru(orig)))
+  // a short original stays on one page with its English; a long one may break between pages
+  // (and one with a note must, or the note is left behind on the page before)
+  block(width: 100%, above: lead(body-size, pitch), below: 0pt, sticky: not has-note(orig) and len-of(orig) < 260, par(ru(orig)))
   block(width: 100%, above: 5.6pt, below: 8.6pt, {
     set text(size: 9.6pt, fill: luma(75))
     set par(leading: lead(9.6pt, 11.3pt))
@@ -111,6 +121,13 @@
   let c = orig.clusters()
   ru(text(tracking: 0.16em, c.first() + text(size: 0.8em, upper(c.slice(1).join()))))
   h(0.5em)
+  text(size: 9.2pt, fill: luma(75), style: "italic", en)
+}))
+// the title over a hymn, with its English
+#let piece(orig, en) = block(width: 100%, above: 11pt, below: 2pt, sticky: true, align(center, {
+  set par(justify: false)
+  ru(it(orig))
+  linebreak()
   text(size: 9.2pt, fill: luma(75), style: "italic", en)
 }))
 // the paragraph goes on after a quotation that is set off

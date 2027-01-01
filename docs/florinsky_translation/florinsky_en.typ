@@ -12,3 +12,4 @@
 #include "front.typ"
 #include "intro.typ"
 #include "ch1.typ"
+#include "ch2.typ"
