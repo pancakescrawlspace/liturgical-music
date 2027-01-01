@@ -1,0 +1,449 @@
+
+@44 113 172 1385
+H 522,194 C. Znamena of one degree of the voice, equal to a quarter note, or a quarter-bar.
+C 233 326 s; 504 d; 675 b; 846 t
+S 263.9
+L 113,340 1.~Kryuk with|an otseka . .
+R 0
+L 113,409 2.~Stopitsa with|an otseka . .
+R 1
+D 416 265 314 362 776 831 880
+L 113,468 3.~Paraklit|with an|otseka . . . .
+R 2
+D 485 266 315 362 776 830 880
+L 113,546 4.~Palka with|an otseka . .
+R 3
+D 553 266 314 362 776 828 880
+O 477,608
+N 522,667 II.
+H 522,707 A. Znamena of two degrees downwards, equal to a dotted half-bar and a quarter.
+C 747 415 d; 765 b
+S 768.4
+L 113,846 1.~Closed small|statya#n[Sometimes the closed middle statya also is met with having the same napev, but in such a case without the tikhaya mark.] . . . .
+R 4
+L 532,836 Closed middle|statya with a|sorochya|nozhka . . .
+R 5
+L 113,924 2.~Dark statya|with an|oblachko . .
+R 6
+L 532,924 Bright statya|with an|oblachko . . .
+R 7
+L 113,1002 3.~Simple strela|with an|oblachko . .
+R 8
+D 1007 697 779 875
+H 522,1083 B. Znamena equal to two half-bars.
+C 1123 326 s; 503 d; 679 b; 847 t
+S 1154.3
+L 113,1232 1.~Kryuk with a|podchashie . .
+R 9
+L 113,1291 2.~Paraklit|with a|podchashie . .
+R 10
+D 1306 278 351 769
+L 113,1360 3.~Simple|statya with a|podvertka . .
+R 11
+D 1374 280 353 594 663 715 774
+
+@45 211 186 1448
+H 622,202 C. Znamena equal to two quarters.
+S 228.6
+L 211,312 1.~Kryuk with a podvertka
+R 0
+L 211,361 2.~Podchashie . . . . . . .
+R 1
+L 211,410 3.~Stopitsa with an ochko
+R 2
+D 407 474 536 958
+L 211,459 4.~Palka with a podvertka
+R 3
+D 457 476 532 956
+L 211,499 5.~Slozhitya. Znamya|without a priznak . . . .
+R 4
+D 505 475 530 596 834 899 958
+L 211,558 6.~Chashka. Without a priznak
+R 5
+D 554 475 530 596 840 900 958
+H 622,618 D. Znamena equal to a bar with a dot and a half-bar.
+S 644.6
+T 211,705 Closed middle statya
+T 230,725 with the tikhaya mark . .
+R 6
+O 576,770
+N 622,823 III.
+H 622,862 A. Znamena of two degrees of the voice upwards, equal to two half-bars.
+C 898 561 d; 768 b; 942 t
+S 924.3
+L 211,1003 1.~Dark strela . . . . . .
+R 7
+D 999 687 741 799 897
+L 211,1052 2.~Slow skameitsa . . . .
+R 8
+D 1047 470
+L 211,1091 3.~Slow golubchik. Znamya|without a priznak . . . .
+R 9 14
+T 938,1108 #text(size: 10pt)[or]
+L 211,1140 4.~Slow perevodka. Znamya|without a priznak . . . .
+R 10
+H 622,1216 B. Znamena equal to two quarters.
+C 1253 551 d; 757 b; 935 t
+S 1278.6
+L 211,1353 1.~Skameitsa#n[In the _Krug_ the dark skameitsa is marked with one dot below.] . . . . . . .
+R 11
+L 211,1392 2.~Quick golubchik. Znamya|without a priznak . . . .
+R 12
+L 211,1441 3.~Perevodka. Znamya|without a priznak . . . .
+R 13
+
+@46 112 192 1362
+H 520,196 C. Znamena equal to a quarter and a half-bar with a dot.
+C 236 553 d
+S 256.7
+L 112,333 1.~Strela kryzhevaya with|the borzaya mark#n[In the _Krug_ the marks _borzaya, udarka, kachka, lomka_, the _cinnabar tikhaya_ and _zevok_ are not used at all\; the cinnabar tikhaya mark is replaced by a _black_ one, all of which has no antiquity behind it, and is nothing more than an innovation.] . .
+R 0
+H 520,416 D. Znamena equal to a half-bar with a dot and a quarter.
+C 456 555 b
+S 477
+L 112,545 1.~Bright statya with a|sorochya nozhka and|a zevok . . . . . . .
+R 1
+L 112,613 2.~Simple strela with a|sorochya nozhka and|a zevok . . . . . . .
+R 2
+O 481,691
+N 522,754 IV.
+H 522,794 Vospyatoglasnye znamena of three degrees of the voice.
+C 835 460 d; 818 d
+S 855.1,347 855.3,708
+L 112,933 1.~Skameitsa with an|oblachko . . . . . . .
+R 3
+L 572,933 Slow skameitsa|with an oblachko
+R 4
+C 1010 505 d; 789 b
+S 1030.9
+L 112,1099 1.~Simple strela and
+L 112,1119 2.~Strela kryzhevaya with|a drawn-out|oblachko . . . . . . .
+R 5
+L 112,1187 3.~Strela mrachnotikhaya|with a drawn-out|oblachko . . . . . . .
+R 6
+D 1202 375 466 675 770 872
+S 1255.1
+L 112,1323 4.~Strela kryzhevaya with|a podvertka and the|borzaya mark . . . . .
+R 7
+
+@47 215 160 1470
+N 619,194 V.
+H 619,235 A. Znamena of three degrees of the voice upwards: strely, equal to two
+H 619,267 quarters and a half-bar.
+C 319 522 Dark agr.; 719 b; 931 Thrice-bright agreement.
+S 349.5
+L 215,430 1.~Bright strela and|thrice-bright . . . . .
+R 0
+D 435 752 864
+L 215,489 2.~Strela gromosvetlaya|and gromotresvetlaya
+R 1
+D 494 487 953
+L 215,538 3.~Strela gromomrachnaya.|Znamya without a|priznak . . . . . . . .
+R 2
+D 553 487 683 753 864 953
+L 215,616 4.~Strela povodnaya . .
+R 3
+D 612 755 864 953
+H 619,693 B. Strely of three degrees of the voice, represented by notes of different duration.
+C 742 620 b; 910 Thrice-bright agreement.
+S 772.8
+L 215,843 1.~Strela gromosvetlaya|with a kryzh and the|cinnabar tikhaya mark
+R 4
+C 929 636 b
+S 949.7
+L 215,1025 2.~Strela kryzhevaya with|a sorochya nozhka and|a zevok . . . . . . . .
+R 5
+C 1111 638 d
+S 1131.3
+L 215,1201 3.~Dark strela with a|sorochya nozhka and|a zevok . . . . . . . .
+R 6
+C 1283 551 b; 948 b
+S 1303.3,432 1302.9,883
+L 215,1382 4.~Strela svetlotikhaya|with the tikhaya mark
+R 7
+L 672,1382 6.~Strela gromnaya.|Without a priznak . . .
+R 8
+L 215,1451 5.~Strela gromosvetlaya|slow, with the|tikhaya mark . . . . .
+R 9
+D 1468 466
+
+@48 118 166 1436
+C 186 438 b; 847 b
+S 205.8 208.7
+L 118,282 7.~Strela gromomrachnaya|with a kryzh and a|sorochya nozhka#n[_Note._ For the performance of the same strela with a zevok see further on.] . . .
+R 0
+L 541,305 8.~Strela svetlotikhaya
+R 1
+L 541,373 9.~Strela povodnaya|with the tikhaya mark
+R 2
+C 420 439 b
+S 441.2
+L 118,508 10.~Strela gromosvetlaya|with the tikhaya|mark . . . . . . . . .
+R 3
+O 482,557
+N 525,619 VI.
+H 525,660 Strely of four degrees of the voice (upwards) and turning back in four degrees,
+H 525,695 represented by notes of different duration.
+C 740 430 d; 617 b
+S 761.3
+L 118,832 1.~Bright strela with a|sorochya nozhka . . . .
+R 4
+D 842 768
+L 118,881 2.~Strela gromosvetlaya|with a sorochya nozhka|and a zevok . . . . . .
+R 5
+D 895 400
+C 951 441 d; 688 b
+S 971.7
+L 118,1047 3.~Strela povodnaya with|a sorochya nozhka . . .
+R 6
+L 118,1097 4.~Strela gromomrachnaya|with a sorochya nozhka|and a zevok. Znamya|without a priznak . . .
+R 7
+D 1124 402 702
+C 1186 577 b
+S 1206.4
+L 118,1273 5.~Strela gromosvetlaya|with a kryzh, a|sorochya nozhka and|a zevok . . . . . . . .
+R 8
+L 118,1360 6.~Strela gromomrachnaya|with a kryzh, a|sorochya nozhka and|a zevok. Znamya|without a priznak . . .
+R 9
+D 1398 510 624
+
+@49 221 188 1395
+C 186 533 d; 715 b
+S 211.1
+L 231,279 7.~Bright strela with a|podchashie . . . . . . .
+R 0
+D 286 880
+L 231,328 8.~Strela gromosvetlaya|with a podchashie . . .
+R 1
+D 336 506
+C 398 531 b; 891 t
+S 422.9
+L 231,480 9.~Strela gromosvetlaya|with a kryzh and a|podchashie . . . . . . .
+R 2
+C 540 976 Thrice-bright
+C 560 522 Dark agr.; 708 b; 976 agreement.
+S 585.4
+L 221,653 10.~Strela povodnaya with|an oblachko . . . . . .
+R 3
+D 661 855 961
+L 221,692 11.~Strela gromomrachnaya|with an oblachko.|Without a priznak . . .
+R 4
+D 710 501 742 855 961
+L 221,751 12.~Strela gromosvetlaya|with an oblachko . . .
+R 5
+D 759 501
+C 821 638 Bright; 880 Thrice-bright
+C 840 638 agreement.; 880 agreement.
+S 865.9
+L 221,923 13.~Strela gromosvetlaya|with a kryzh and an|oblachko . . . . . . . .
+R 6
+L 221,982 14.~Strela gromomrachnaya|with a kryzh and an|oblachko. Znamya|without a priznak . . .
+R 7
+D 1010 612 725 859
+C 1079 523 Dark; 754 Bright; 975 Thrice-bright
+C 1098 523 agreement.; 754 agreement.; 975 agreement.
+S 1123.8
+L 221,1191 15.~Strela povodnaya with|a podvertka . . . . . .
+R 8
+D 1199 851 967
+L 221,1240 16.~Bright strela with a|podvertka . . . . . . . .
+R 9
+D 1248 850 967
+L 221,1279 17.~Strela gromomrachnaya|with a podvertka.|Without a priznak . . .
+R 10
+D 1297 500 735 851 967
+L 221,1338 18.~Strela gromosvetlaya|with a podvertka . . . .
+R 11
+D 1346 497
+L 221,1397 19.~Strela poezdnaya#n[The strela poezdnaya is used in the _Krug_ and other books both with three dots and with two, according to the agreement.] . . .
+R 12
+D 1395 848 966
+
+@50 106 162 1390
+C 180 425 b; 838 b
+S 196.5 194.6
+L 106,259 20.~Strela gromnaya with|a podchashie. Znamya|without a priznak . . .
+R 0
+L 529,259 21.~Strela gromnaya|with a podvertka.|Without a priznak . . .
+R 1
+C 318 428 b; 837 d
+S 334.1 332.8
+L 106,416 22.~Strela gromnaya with a|sorochya nozhka and|a zevok. Znamya|without a priznak . . .
+R 2
+L 529,407 23.~Strela gromomrachnaya|with a kryzh and|a drawn-out oblachko.|Znamya without a|priznak . . . . . . . . .
+R 3
+O 475,526
+N 519,580 VII.
+H 519,620 Znamena of many degrees of the voice and of different chant.
+C 661 481 d
+S 677
+L 118,745 1.~Dva v chelnu with a|kachka . . . . . . . . .
+R 4
+S 789.5
+L 118,858 2.~Dva v chelnu with a|podchashie . . . . . . .
+R 5
+C 911 480 b
+S 931.3
+L 118,1000 3.~Dva v chelnu with a|kachka and a|zaderzhka . . . . . . .
+R 6
+S 1043.8
+L 118,1113 4.~Dva v chelnu with a|podvertka . . . . . . .
+R 7
+S 1156.3 1154.0
+L 118,1225 5.~Strela tryasoglasnaya.#n[It is used in the _Krug_ also an agreement lower, with the mark _slovo_, tone 8, fol.~283 verso, tone 4, fol.~53.]|Znamya without a|priznak . . . . . . . . .
+R 8
+L 543,1223 6.~Strela tryasoglasnaya|with a podvertka.|Without a priznak . . .
+R 9
+S 1297.6 1296.1
+L 118,1356 7.~Strela tryasopovodnaya.|Znamya without a|priznak . . . . . . . . .
+R 10
+L 543,1356 8.~Strela tryasostrelnaya.|Znamya without a|priznak . . . . . . . . .
+R 11
+
+@51 228 160 1470
+S 172.7 170.1
+L 238,242 9.~Strela mrachnotikhaya|with the tikhaya mark
+R 0
+L 653,250 10.~Strela kryzhevaya|with an otseka . . .
+R 1
+S 315.1 312.7
+T 537,304 or:
+L 230,404 11.~Strela kryzhevaya|with an ottyazhka
+R 2
+L 653,382 12.~Strela kryzhevaya|with an oblachko|and the tikhaya|mark . . . . . . .
+R 3
+S 462.8 460.6
+L 230,522 13.~Strela svetlo-|kryzhevaya with|the borzaya mark|and an oblachko . .
+R 4
+L 653,530 14.~Strela mrachno-|kryzhevaya with|the tikhaya mark
+R 5
+S 605.4 603.3
+L 230,690 15.~Duda. Znamya|without a priznak . .
+R 6 7
+T 534,698 or
+L 653,697 16.~Truba . . . . . . .
+R 8
+S 748.1 745.7
+L 232,826 17.~Nemka . . . . . .
+R 9
+L 656,815 18.~Truba with an|oblachko . . . . .
+R 10
+S 875.1 873
+L 232,954 19.~Mechik . . . . . .
+R 11
+L 656,952 20.~Osoka . . . . . .
+R 12
+S 998 996
+L 232,1068 21.~Slozhitya with a|zapyataya and the|borzaya mark . . . .
+R 13 14
+L 656,1065 22.~Slozhitya with a|zapyataya and the|tikhaya mark . . .
+R 15
+S 1140.7 1138.4
+L 232,1210 23.~Small slozhitya|with a chashka . . .
+R 16
+L 656,1208 24.~Slozhitya with a|zapyataya and a|chashka . . . . . .
+R 17
+S 1263.5 1261.4
+L 232,1333 25.~Slozhitya with a|zaderzhka . . . . .
+R 18
+L 656,1331 26.~Chashka (chant|downwards) . . . .
+R 19 20
+S 1386.3 1384.2
+L 232,1474 27.~Chashka polnaya . .
+R 21
+L 656,1453 28.~Chelyustka with a|palka preceding it|and a slozhitya . .
+R 22
+
+@52 115 166 1480
+C 190 423 d; 835 b
+S 211,318 211.3,732
+L 115,292 29.~Derbitsa . . . . . . . .
+R 0
+L 543,294 30.~Derbitsa . . . . . . .
+R 1
+S 337.7 337.9
+L 115,404 31.~Palka vozdernutaya . .
+R 2
+L 543,396 32.~Zmiytsa with a|slozhitya. Znamya|without a priznak . .
+R 3
+C 464 516 b
+S 484.3
+L 115,567 33.~Zmiytsa with a statya
+R 4
+S 610.7
+T 145,694 Other chants of it . . .
+R 5
+S 738.2 736.3
+L 122,805 34.~Middle polukulizma . . .
+R 6
+T 549,815 Another chant of it . .
+R 7
+S 859.5 857.8
+L 122,927 35.~Small polukulizma . . .
+R 8
+T 545,936 Another chant of it . .
+R 9
+S 980.5
+T 125,1040 Other chants of the
+T 144,1060 small polukulizma . . .
+R 10
+S 1102.2 1100.2
+L 126,1161 36.~Strela poezdnaya|with an oblachko and|a zaderzhka . . . . . .
+R 11
+L 555,1169 37.~Chashka with a lomka|(chant upwards) . . .
+R 12
+S 1228.9 1226.8
+L 129,1298 38.~Perevodka with a|lomka. Without a|priznak . . . . . . . .
+R 13
+L 553,1286 39.~Perevodka with a|podvertka, in three|degrees. Znamya|without a priznak . .
+R 14
+S 1369.8 1367.9
+L 132,1429 40.~Perevodka with a|podvertka and a|lomka. Znamya|without a priznak . . .
+R 15
+T 555,1446 Another chant. Znamya
+T 584,1466 without a priznak . .
+R 16
+
+@53 221 190 1405
+S 205.5 205.3
+C 183 945 Another outline of the kryuk,
+C 200 945 with a stroke downwards.
+L 221,263 41.~Stopitsa with an|ochko and a lomka.|Without a priznak . .
+R 0
+L 645,283 42.~Kryuk with a lomka . .
+R 1
+T 417,338 Skameitsa, its chant downwards.
+S 358.1 358
+L 221,435 43.~Skameitsa with|a lomka . . . . . . .
+R 2
+L 643,426 44.~Small golubchik|with a lomka. Znamya|without a priznak . .
+R 3
+C 500 574 After a palka in the 1st, 5th; 801 In the 2nd, 6th
+C 520 574 and 8th tone.; 801 and 8th tone.; 961 In the 4th, 8th tone.
+S 540.4
+L 221,616 45.~Khamila . . . . . . .
+R 4
+C 667 506 1st tone.; 645 2nd tone.; 789 4th tone and 6th.; 951 5th tone.#n[The same pauk is met with also in the 1st tone, according to the fitniki.]
+S 687.3
+L 221,763 46.~Pauk . . . . . . . . .
+R 5
+Y 6
+C 814 505 In the 2nd and 6th; 905 Great pauk, in the 2nd
+C 834 505 tone.; 688 In the 2nd tone.#n[The same pauk is met with in the 8th tone, e.g. in the _Krug_, fol.~640.]; 905 and 6th tone.
+S 854.2
+T 249,931 Pauk with a statya . .
+R 6
+Y 12
+C 981 591 In the 1st and 5th tone.; 891 In the 2nd and 6th tone, at the end.
+S 1001.2
+L 221,1058 47.~Middle kulizma with|a golubchik and a|palka preceding it .
+R 7
+Y 18
+C 1138 515 In the 3rd and 4th tone.; 693 In the 7th tone.; 905 In the 8th tone.
+S 1158.4
+R 8
+Y 24
+C 1286 518 In the 2nd and 6th tone; 737 In the 1st and 4th tone
+C 1305 518 in the middle.; 737 after a slozhitya.; 945 Or else thus:
+S 1325.4
+R 9

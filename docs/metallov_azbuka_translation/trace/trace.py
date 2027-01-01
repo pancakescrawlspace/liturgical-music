@@ -1,5 +1,3 @@
-# Traces the neumes from page images of the print (pg/p-NNN.jpg, 1145 x 1660 px, in the current directory):
-#   python3 trace.py SPEC OUTDIR
 """trace.py SPEC OUTDIR: SPEC lines: name page x0 y0 x1 y1 [black|red|auto] [thr]
 traces the ink in the rectangle to OUTDIR/name.svg: black parts black, grey (cinnabar) parts red.
 Writes OUTDIR/z.json: name -> [width, height, base], in px of the scan; base = baseline of the text line, from the top"""

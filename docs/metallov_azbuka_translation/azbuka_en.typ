@@ -10,3 +10,5 @@
 #include "part1.typ"
 #include "part1b.typ"
 #include "part1c.typ"
+#include "part1d.typ"
+#include "part2.typ"

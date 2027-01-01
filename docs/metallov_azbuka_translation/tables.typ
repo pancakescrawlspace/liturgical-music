@@ -5,7 +5,7 @@
 
 #let rows = json("img/rows.json")
 #let sans = "Oswald"
-#let tpage(y0, y1, body) = block(width: 100%, height: (y1 - y0) * px, above: 0pt, below: 0pt, body)
+#let tpage(y0, y1, body) = block(width: 100%, height: calc.min(y1 - y0, 1010) * px, above: 0pt, below: 0pt, body)
 // a page's own helpers, from its origin
 #let on(x0, y0) = {
   let at(x, y, body) = place(top + left, dx: (x - x0) * px, dy: (y - y0) * px, body)
@@ -23,6 +23,11 @@
       at(x, y, image("img/p" + id + ".svg", width: w * px, height: h0 * px))
       for (i, n) in names.split(" ").filter(t => t != "").enumerate() {
         if n == "-" { continue }
+        // a red line at absolute places: "line@x0,y,x1", a slanting one "sl@x0,y0,x1,y1"
+        if n.starts-with("line@") or n.starts-with("sl@") {
+          let c = n.split("@").at(1).split(",").map(float); let (x0, y0, x1, y1) = if c.len() == 3 { (c.at(0), c.at(1), c.at(2), c.at(1)) } else { c }
+          at(x0, y0, line(end: ((x1 - x0) * px, (y1 - y0) * px), stroke: .6pt + mark-red)); continue
+        }
         // "g@521,563": a mark that the tracing did not find, with its centre
         let (n, at-xy) = if "@" in n { let (k, c) = n.split("@"); (k, c.split(",").map(float)) } else { (n, none) }
         let p = if at-xy == none { places.at(i) } else { (0, 0, 0, 0) }
@@ -31,7 +36,7 @@
         else if n == "s" { at(cx, cy, place(top + left, dx: -1.9pt, dy: 1.5pt, text(fill: mark-red, style: "italic", size: 9.5pt, lang: "ru", bottom-edge: "baseline", top-edge: "baseline")[с])) }
         else {
           // "gn", "kgn": two and three signs of the font, side by side
-          let parts = if n == "gn" { (("g", -4.5), ("n", 3.5)) } else if n == "kgn" { (("kg", -11), ("n", 5)) } else if n == "k-n" { (("kn", -6.5),) } else { ((n, 0),) }
+          let parts = if n == "gn" { (("g", -4.5), ("n", 3.5)) } else if n == "kgn" { (("kg", -11), ("n", 5)) } else if n == "k-n" { (("kn", if at-xy == none { -6.5 } else { -5 }),) } else { ((n, 0),) }
           for (k, d) in parts {
             let (c, l, bo, r, t) = marks.at(k); let s = z-size.at(k, default: 17.5pt)
             at(cx + d, cy, place(top + left, dx: -(l + r) / 2000 * s, dy: (bo + t) / 2000 * s, text(font: neumes, size: s, bottom-edge: "baseline", top-edge: "baseline", str.from-unicode(c))))
@@ -39,26 +44,80 @@
         }
       }
     },
-    // a staff from xa to xb, its top line at y, its lines g pixels apart; bars: x …; notes: "384:G1 431:A1", x: the left edge of the head
-    staff: (xa, xb, y, notes, bars: (), clef: none, g: 10) => {
+    // a staff from xa to xb, its top line at y, its lines g pixels apart; bars: x …; open: "l", "r": no bar at that end; notes: "384:G1 431:A1", x: the left edge of the head
+    staff: (xa, xb, y, notes, bars: (), clef: none, g: 10, open: "") => {
       let G = g * px
       for i in range(5) { at(xa, y + i * g, line(length: (xb - xa) * px, stroke: .045 * G)) }
-      for x in (xa + .8, ..bars, xb - .8) { at(x, y - .05 * g, line(angle: 90deg, length: 4.1 * G, stroke: .2 * G)) }
-      if clef != none { at(clef, y, {
+      for x in (..if "l" not in open { (xa + .8,) }, ..bars, ..if "r" not in open { (xb - .8,) }) { at(x, y - .05 * g, line(angle: 90deg, length: 4.1 * G, stroke: .2 * G)) }
+      let cl(x) = at(x, y, {
         place(top + left, dy: 1.75 * G, rect(width: .72 * G, height: .5 * G, fill: black))
         place(top + left, dx: .62 * G, dy: 1.8 * G, line(angle: 90deg, length: 2.1 * G, stroke: .12 * G))
-        place(top + left, dx: .62 * G, dy: 3.9 * G, diamond(G, r: .27)) }) }
+        place(top + left, dx: .62 * G, dy: 3.9 * G, diamond(G, r: .27)) })
+      if clef != none { cl(clef) }
+      // "f2." a dotted half; "_b4" with a flat; "380:[a 400:g]" two notes joined at the foot; "800:e/c" two heads on one stem; "769:K" a second clef
+      let foot = none
       for t in notes.split(" ").filter(t => t != "") {
         let (x, q) = t.split(":"); let x = float(x)
+        if q == "K" { cl(x); continue }
+        let open = q.starts-with("["); let close = q.ends-with("]"); let q = q.trim("[").trim("]")
         let flat = q.starts-with("_"); let u = q.trim("_", at: start); let dot = u.ends-with("."); u = u.trim(".", at: end)
         let d = u.match(regex("[0-9]+$")); let v = if d == none { 4 } else { int(d.text) }
-        let p = pitches.at(u.replace(regex("[0-9]+$"), "")); let online = calc.rem(p, 2) == 0; let yy = y + (4 - p / 2) * g
+        let ps = u.replace(regex("[0-9]+$"), "").split("/").map(k => pitches.at(k))
+        let p = ps.at(0); let online = calc.rem(p, 2) == 0; let yy = y + (4 - p / 2) * g
         for l in range(10, calc.max(p, 9) + 1, step: 2) { at(x - .2 * g, y + (4 - l / 2) * g, line(length: 1.1 * G, stroke: .045 * G)) }
         if flat { at(x - 1.25 * g, yy - 1.05 * g, image("img/flat.svg", height: 1.65 * G)) }
-        at(x - if v == 1 { .03 * g } else { 0 }, yy, if v == 1 { whole(G) } else if v == 2 { half(G, online: online) } else { quarter(G, online: online) })
+        if ps.len() > 1 {
+          let y2 = y + (4 - ps.at(1) / 2) * g; let h = (y2 - yy) * px
+          at(x, yy, polygon(fill: black, (0 * G, -.2 * G), (.8 * G, -.32 * G), (.78 * G, h), (.44 * G, h), (.47 * G, .2 * G), (.04 * G, .36 * G)))
+          at(x + .44 * g, y2, quarter(G, online: calc.rem(ps.at(1), 2) == 0))
+        } else { at(x - if v == 1 { .03 * g } else { 0 }, yy, if v == 1 { whole(G) } else if v == 2 { half(G, online: online) } else { quarter(G, online: online) }) }
+        if open { foot = (x + .6 * g, yy + 2.1 * g) }
+        if close and foot != none {
+          let (x1, y1) = foot; let (x2, y2) = (x + .66 * g, yy + 2.1 * g)
+          at(x1, y1, polygon(fill: black, (-.08 * G, -.12 * G), ((x2 - x1) * px + .06 * G, (y2 - y1) * px - .12 * G), ((x2 - x1) * px + .06 * G, (y2 - y1) * px + .28 * G), (-.08 * G, .28 * G)))
+        }
         if dot { at(x + 1.4 * g, yy, diamond(G, r: .22)) }
       }
     },
   )
 }
 #let agr = ([Simple agreement.], [Dark agreement.], [Bright agreement.], [Thrice-bright agr.])
+
+// ---- in the line of the text (Part II) ---------------------------------------------------------------------
+// #zr("64.0"): a string of neumes of the scan's page 64 with its marks (img/strings.json has their names and places);
+// #sf("64.0"): a staff, its notes where they stand in the print (img/staves.json)
+#let strings = json("img/strings.json")
+#let staves = json("img/staves.json")
+#let zr(id, names: auto, dy: 0) = {
+  let names = if names == auto { strings.at(id) } else { names }
+  let (x, y) = rows.at("p" + id); let (w, h0, b, places, ink) = zmeta.at("p" + id)
+  let x0 = x + ink.at(0); let x1 = x + ink.at(2); let top = y + ink.at(1)
+  for n in names.split(" ").filter(t => "@" in t) {
+    let (k, c) = n.split("@"); let c = c.split(",").map(float)
+    let half = if k == "line" { 0 } else if k in ("s", "r") { 6 } else if k in ("kg", "kn") { 12 } else if k in ("m", "mt", "b") { 12 } else { 8 }
+    x0 = calc.min(x0, c.at(0) - half); x1 = calc.max(x1, if k == "line" { c.at(2) } else { c.at(0) + half }); top = calc.min(top, c.at(1) - 5)
+  }
+  let base = y + ink.at(3) - 9 + dy // the feet stand a little below the line, as in the print
+  x1 += 3
+  // its height counts for the line, but for the topmost pixels
+  let h = calc.max(0, base - top - 4)
+  box(width: (x1 - x0) * px, height: h * px, place(std.top + left, dy: h * px, (on(x0, base).row)(id, names)))
+}
+// the same as a block, with its full height
+#let zrb(id) = { let (w, h0, b, places, ink) = zmeta.at("p" + id); box(height: (ink.at(3) - ink.at(1) + 14) * px, baseline: 9 * px, align(bottom, pad(bottom: 9 * px, zr(id)))) }
+// up, down: room above and below, in pixels; above: words over the staff, (x, [words])
+#let sf(id, dy: 0, up: 0, down: 0, above: ()) = {
+  let (x0, x1, y, g, clef, bars, notes, open) = staves.at(id)
+  box(width: (x1 - x0) * px, height: (41 + up + down) * px, baseline: (9 + down) * px, place(top + left, dy: up * px, {
+    for (x, t) in above { (on(x0, y - 2 + dy).txt)(x, y - 14, size: 7pt, t) }
+    (on(x0, y - 2 + dy).staff)(x0, x1, y, notes, bars: bars, clef: clef, g: g, open: open)
+  }))
+}
+// the left edge of the text on the scan's pages whose staves do not begin there
+#let lefts = ("76": 134)
+// a staff on a line of its own, where it stands in the print; the words that follow it, without an indent
+#let sfl(id, up: 4, down: 3, above: ()) = {
+  let (x0, x1) = (staves.at(id).at(0), staves.at(id).at(1)); let left-edge = lefts.at(id.split(".").at(0), default: x0)
+  block(above: 6pt, below: 7pt, breakable: false, sticky: false, { set par(first-line-indent: 0pt, leading: 0pt); h((x0 - left-edge) * px); sf(id, up: up, down: down, above: above) })
+}
+#let noindent(body) = par(first-line-indent: 0pt, body)

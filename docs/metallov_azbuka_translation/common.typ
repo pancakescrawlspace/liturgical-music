@@ -58,7 +58,7 @@
 )
 #let msize = 21pt
 #let mark-red = rgb("#ff0000") // the red built into the font
-#let z-size = (b: 21.5pt, u: 19pt, z: 25pt, ka: 27pt, lo: 24pt)
+#let z-size = (b: 21.5pt, u: 19pt, z: 25pt, ka: 27pt, lo: 18pt)
 // one mark, its foot (400) on the line, raised by up
 #let mk(k, up: 0pt, size: msize) = if k == "s" or k == "ve" {
   box(height: 0pt, move(dy: -up, text(fill: mark-red, style: "italic", size: size * 0.47, lang: "ru", bottom-edge: "baseline", top-edge: "baseline", if k == "s" [с] else [в])))

@@ -1,0 +1,11 @@
+# sfcmp.py OUT ID-PAGES…: each staff of the text pages, print above, drawn below
+import sys,json,os,subprocess
+D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); T=json.load(open(D+'/img/staves.json')); c=''
+for i,t in T.items():
+    p=i.split('.')[0]
+    if p not in sys.argv[2:]: continue
+    x0,x1,y=t[:3]; X,Y=int(x0)-6,int(y)-24; w,h=int(x1-x0)+12+20,74
+    subprocess.run(['magick',f'pg/p-{int(p):03d}.jpg','-crop',f'{w}x{h}+{X}+{Y}','+repage','-resize','300%',f'cmpi/f{i}.png'])
+    c+=f'box(width:{w}*px,stack(text(5pt,fill:blue)[{i}],image("/{os.getcwd()}/cmpi/f{i}.png",width:{w}*px),block(width:{w}*px,height:{h-6}*px,{{let (x0,x1,y,g,clef,bars,notes,open)=staves.at("{i}");let (staff,)=(on({X},{Y}).staff,);staff(x0,x1,y,notes,bars:bars,clef:clef,g:g,open:open)}}))),\n'
+open('sf.typ','w').write(f'#import "{D}/tables.typ": *\n#set page(width:880*px,height:auto,margin:3pt)\n#set text(font:modern,size:12pt)\n#set par(leading:3pt)\n#({c}).join(h(6pt))')
+r=subprocess.run(['typst','compile','--root','/','--font-path',D+'/fonts','sf.typ',sys.argv[1],'--ppi','420'],capture_output=True,text=True); print(r.stderr[-800:])

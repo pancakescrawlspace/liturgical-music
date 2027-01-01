@@ -1,6 +1,6 @@
 # cmp.py PAGES...: contact sheet, print above, typeset below
 import sys,re,json,glob,os,subprocess
-D=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); M=json.load(open('tr2/z.json')); W=set(sys.argv[1:]); seen=[]
+D=os.path.expanduser('~/dev/liturgical-music/docs/metallov_azbuka_translation'); M=json.load(open('tr2/z.json')); W=set(sys.argv[1:]); seen=[]
 for f in sorted(glob.glob(D+'/*.typ')):
     for i,n in re.findall(r'zz\("([0-9]+\.[0-9]+[a-z]?)", *"([^"]*)"',open(f).read()):
         if i.split('.')[0] in W and (i,n) not in seen: seen.append((i,n))
