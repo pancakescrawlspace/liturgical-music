@@ -47,6 +47,31 @@
 ]
 #pagebreak()
 
+#nohead
+#[
+  #set text(size: 9.1pt)
+  #set par(leading: lead(9.1pt, 11pt), spacing: lead(9.1pt, 11pt))
+  #place(hide(heading(level: 1, outlined: true)[Note on this translation]))
+  #align(center, text(font: modern, weight: "bold", size: 11pt)[Note on this translation])
+  #v(3mm)
+  Fr.~Vasily Metallov (1862–1926), the author of the _Outline of the History of Orthodox Church Singing in Russia_, wrote this book for the first class of the theological seminaries. Its thought is simple: a tone of Znamenny chant is known by its popevki, the short melodic figures out of which its hymns are put together, and whoever has these in the ear knows the tone. The text goes through them tone by tone, and says where in a hymn each has its place and how it changes there; two hymns are then taken apart into their popevki; and the tables give the music, over five hundred numbers in all, with the fity after them. Tables and text are meant to be used together, and sung.
+
+  _Its age._ In §§~1–3 Metallov writes against those who explained the Russian tones by the modes of ancient Greek theory. What he says there of the Greek tones, and of the way they came to Russia, is that of his time. The popevki themselves he took from the chant books, chiefly of the 17th century.
+
+  _Terms._ #ru[_Роспѣвъ_] is "chant"; #ru[_напѣвъ_], the particular way in which a hymn or tone is sung, is kept as _napev_, plural _napevy_. _Popevka_ and _fita_ (plural _popevki, fity_) are kept too, and so are the names of the popevki, of which many are old words whose sense is no longer sure; where the sense is fairly clear, it is given in square brackets at the first place. Only the plain words in the names are translated: small, lesser, middle, great, grand (#ru[великій]), full, lower, high, bright, dark, closed, final, last; and "with a stroke" (#ru[съ ударкой]), "a sway" (#ru[съ качкой]), "a break" (#ru[съ ломкой]), "a shake" (#ru[съ тряскою]), "a support" (#ru[съ поддержкой]).
+
+  _The tables._ The staves are taken from the print. The sign at the beginning is the C clef: #it[do] is on the middle line. Over each staff stand the name as it is printed, with its abbreviations, and under it the English. A Roman figure in the index is the tone, an Arabic one the number of the popevka in the list and the table of that tone; in the PDF a click on the number leads to the music.
+
+  _Layout._ It follows the print, and the numbers in the outer margin are its pages. The tables take more pages here than there, since the English needs a line of its own. Metallov's own notes have his marks, \*), \*\*), beginning again on each page; the notes lettered a, b, c are the translation's, and so is everything in square brackets.
+
+  _Quotations_ keep the original too, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note or above its English.
+
+  _Corrections._ The lists, the tables and the index have been set against each other. Small misprints are corrected silently; where a name or a number differs from one place to another, a note says so. The copy reproduced has some corrections by an unknown hand, in the names and in the music; these are left, and a note points them out.
+]
+#pagebreak()
+#nohead
+#pagebreak()
+
 #counter(page).update(1)
 #nohead
 #[

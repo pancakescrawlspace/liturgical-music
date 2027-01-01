@@ -29,7 +29,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
   - [ ] [Part II, Bulgarian chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-2/), Kiev 1891, 96 pp.
   - [ ] [Part III, Greek chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/), Kiev 1893, 115 pp.
   - [ ] Part IV, *Образцы осмогласия* (music examples to parts I–III), Riga 1893, 197 pp. (**G**). To find.
-- [ ] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of the Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes.
+- [x] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes: [done](metallov_osmoglasie_translation/osmoglasie_en.pdf).
 - [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. To find.
 - [ ] Arnold, [Гармонизация древнерусского церковного пения](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/garmonizatsija-drevnerusskogo-tserkovnogo-penija-po-ellinskoj-i-vizantijskoj-teorii-i-akusticheskomu-analizu/) (*The Harmonisation of Old Russian Church Singing*), Moscow 1886, about 270 pp. Very theoretical.
 
