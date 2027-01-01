@@ -17,9 +17,9 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ## Znamenny chant: the plan
 
-Chosen 2027-01-01. In the suggested order:
-
 On the size of these jobs: count the staves, neumes and tables, not only the pages. The *Azbuka*, 144 pages, was a far larger job than its length suggests, because nearly all of its music and signs had to be traced, set and checked one by one.
+
+Chosen 2027-01-01. In the suggested order:
 
 - [x] Metallov, [Азбука крюкового пения](https://azbyka.ru/otechnik/Vasili_Metallov/azbuka-kryukovogo-penija-opyt-sistematicheskogo-rukovodstva-k-chteniyu-kryukovoj-semiografii-pesnopenij-znamennogo-rospeva-perioda-kinovarnyh-pomet/) (*Azbuka of Kryuk Singing*), Moscow 1899, 144 pp. The practical way in: the neumes group by group with their melodies in square notes, the popevki and litsa of each tone, and reading exercises. The companion of his *Eight Tones of Znamenny Chant*: [done](metallov_azbuka_translation/azbuka_en.pdf).
 - [ ] 1. Gardner, [Проблема построения т. н. «церковного звукоряда» (гаммы) знаменного роспева](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/problema-postroenija-t-n-tserkovnogo-zvukorjada-gammy-znamennogo-rospeva/) (*The Church Scale of the Znamenny Chant*), 1968; short. Why a popevka belongs to a particular trichord, and how the neumes came to be matched with staff notes. In copyright (not for this repository).
