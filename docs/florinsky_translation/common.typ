@@ -131,6 +131,8 @@
   linebreak()
   text(size: 9.2pt, fill: luma(75), style: "italic", en)
 }))
+// «Кондакъ 1-й:» over the parts of the Akathist, letterspaced
+#let ak(orig, en) = piece(text(tracking: 0.14em, orig), en)
 // the same two inside a note: a title, and a hymn with its English
 #let n-piece(orig, en) = block(width: 100%, above: 6pt, below: 3pt, sticky: true, align(center, {
   set par(justify: false)
