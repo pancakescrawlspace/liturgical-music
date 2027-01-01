@@ -48,6 +48,10 @@ Chosen 2027-01-01. In the suggested order:
 - [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. To find.
 - [ ] Arnold, [Гармонизация древнерусского церковного пения](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/garmonizatsija-drevnerusskogo-tserkovnogo-penija-po-ellinskoj-i-vizantijskoj-teorii-i-akusticheskomu-analizu/) (*The Harmonisation of Old Russian Church Singing*), Moscow 1886, about 270 pp. Very theoretical.
 
+### Chant books
+
+- [ ] [«Спутник псаломщика»](http://quadratum.glagol-verbum.com/biblioteka/Спутник%20псаломщика.pdf) (*The Psalm-reader's Companion*), 2nd ed., St Petersburg 1914, and [3rd ed.](https://minei.ru/djvu/sputnik_ps.djvu), Petrograd 1916, 656 pp., nearly all music in square notes. To transcribe, preferably from the third, with the music as cropped images: [contents and plan](sputnik_psalomshchika_1914.md).
+
 ### The neumes
 
 - [ ] Smolensky, *О древнерусских певческих нотациях* (*On the Old Russian Singing Notations*), 1901, 120 pp. **G**: a survey of the various systems, staffless and on the staff. To find.

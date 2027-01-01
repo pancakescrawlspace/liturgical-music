@@ -130,6 +130,9 @@ curl -sSL -o $d/krug_ch4_liturgiya_1915.pdf $G/moscow_lit.pdf
 # «Спутник псаломщика» (1914): the moleben, irmoi of the supplicatory canon (docs/moleben_kanon_bogoroditse_sources.md)
 d=references/sputnik_1914; mkdir -p $d
 curl -sSL -o $d/sputnik_psalomshchika_1914.pdf "$G/%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%20%D0%BF%D1%81%D0%B0%D0%BB%D0%BE%D0%BC%D1%89%D0%B8%D0%BA%D0%B0.pdf"
+# the third edition (the 1914 scan lacks p. 18): docs/sputnik_psalomshchika_1914.md
+d=references/sputnik_3rd_ed; mkdir -p $d
+curl -sSL -o $d/sputnik_psalomshchika_3rd_ed.djvu "https://minei.ru/djvu/sputnik_ps.djvu"
 # The supplicatory canon elsewhere: Mosyagina's edition (excerpt), and the Greek Small Paraklesis in Byzantine chant
 d=references/troparen; mkdir -p $d/oca $d/pages
 for f in Tone2/t2-res-tropar-obikhod-tt Tone3/t3-res-tropar-obikhod Tone4/t4-res-tropar-obikhod-tt \
