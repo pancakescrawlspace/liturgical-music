@@ -52,5 +52,25 @@
   #align(right, block(width: 74mm, { set align(left); set text(size: small-size); set par(leading: lead(small-size, small-pitch), first-line-indent: 0pt); [(From the _Epistle of the Patriarchs of the Eastern Catholic Church on the Orthodox Faith_.)#tr-fn[The confession of Patriarch Dositheus of Jerusalem (1672), sent by the Eastern patriarchs to the Russian Synod in 1723.]] }))
 ]
 #pagebreak()
+
 #nohead
+#[
+  #set text(size: 9.1pt)
+  #set par(leading: lead(9.1pt, 10.9pt), spacing: lead(9.1pt, 10.9pt))
+  #place(hide(heading(level: 1, outlined: true)[Note on this translation]))
+  #v(-12mm)
+  #align(center, text(weight: "bold", size: 11pt)[Note on this translation])
+  #v(2mm)
+  This book goes through the hymns of the Orthodox Church in the order in which they came into being, from the hymn that the Lord sang with His disciples after the Last Supper to the songs of St~Gregory the Sinaite in the 14th century. It is a book about words, not about chant: who made the stichera, kontakia and canons that are still sung, in what troubles of the Church they were made, and what they teach. Fr.~Nikolai Florinsky writes for believers who know the services, and lets the hymns speak at length. The translation follows the second edition (Kiev 1881).
+
+  _Its age._ The lives of the hymnographers are told as the Chetii-Minei and the Church histories of the time told them, and many hymns are ascribed here with more certainty than is possible now. Notes point out the cases that matter most; they give what is now generally held, without going into the scholarship. Where no note stands, a date or an ascription may still be out of date.
+
+  _Terms._ #ru[_Пѣснь_] is “song”, but as a part of a canon “ode”; #ru[_пѣснопѣніе_], “hymn” or “hymnody”; #ru[_трипѣснецъ_], “three-ode canon”; #ru[_гласъ_], “tone”. #ru[_Напѣвъ_], the particular way in which a hymn is sung, is kept as _napev_, plural _napevy_.
+
+  _Quotations_ keep the original, in the spelling of the print. A short one follows the English in parentheses, a longer one stands in a lettered note; hymns and long passages are set off, with the English beneath in grey. The English is made from Florinsky’s text, which is sometimes the Church Slavonic of the service books and sometimes a Russian version. It is meant as a help in reading the original, not for singing.
+
+  _Notes._ Those with a number in parentheses are Florinsky’s. Those lettered a, b, c are the translation’s, and so is everything in square brackets.
+
+  _Layout._ It follows the print, and the numbers in the outer margin are its pages. Where Florinsky refers to a page of his own book (“see above, p.~…”), that number is meant. The contents, with his summaries, stand at the end, as in the print. Small misprints are corrected silently, others with a note; the accents of the Greek have been put right.
+]
 #pagebreak()

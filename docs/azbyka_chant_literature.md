@@ -259,7 +259,7 @@ A series of source volumes: memoirs, letters, articles and documents. They are f
 
   A 64-page bibliography of books, pamphlets, articles and manuscripts on church singing. Compared: the finding aid for the 19th-century literature; Gardner's vol. I, ch. 2 is the modern, annotated equivalent.
 
-- Флоринский Н. И., прот. [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/). 2nd ed., Kiev 1881.
+- Флоринский Н. И., прот. [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/). 2nd ed., Kiev 1881. English translation: [PDF](florinsky_translation/florinsky_en.pdf).
 
   A short history of the hymns of the Eastern Church by period: the 1st–3rd, the 4th–7th and the 8th–9th centuries, and later. Compared: concise; Filaret covers the same authors much more fully.
 

@@ -59,6 +59,9 @@ of a score video.
   - an English translation of Fr. V. Metallov, *The Eight Tones of Znamenny
     Chant* (1899), with its tables of popevki, in
     `docs/metallov_osmoglasie_translation/`;
+  - an English translation of Archpriest N. Florinsky, *History of the
+    Liturgical Hymns of the Orthodox, Catholic Eastern Church* (1881), in
+    `docs/florinsky_translation/`;
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for

@@ -13,7 +13,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 - [x] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant*), 2nd ed., Riga 1890, 229 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout: [done](voznesensky_znamenny_translation/znamenny_en.pdf), except p. 129.
 - [ ] Find p. 129 of the same book, which is missing from the scan on azbyka.ru (p. 132 stands in its place), and its musical appendices (the lines of each tone, the fitnik), probably a separate volume, Riga 1889.
-- [ ] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), Kiev 1881. Concise. Chosen as the next book, 2027-01-01.
+- [x] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), 2nd ed., Kiev 1881, 208 pp. The hymnographers and their hymns, century by century, with long quotations: [done](florinsky_translation/florinsky_en.pdf).
 
 ## Public domain
 
