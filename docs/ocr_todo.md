@@ -13,6 +13,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 - [x] Voznesensky, [О церковном пении Православной Греко-Российской Церкви. Большой и малый знаменный роспев](https://azbyka.ru/otechnik/Ioann_Voznesenskij/o-tserkovnom-penii-pravoslavnoj-greko-rossijskoj-tserkvi/) (*On Church Singing in the Orthodox Graeco-Russian Church: Great and Lesser Znamenny Chant*), 2nd ed., Riga 1890, 229 pp. The basis of his system; the *Eight-Tone Chants* refer back to it throughout: [done](voznesensky_znamenny_translation/znamenny_en.pdf), except p. 129.
 - [ ] Find p. 129 of the same book, which is missing from the scan on azbyka.ru (p. 132 stands in its place), and its musical appendices (the lines of each tone, the fitnik), probably a separate volume, Riga 1889.
+- [ ] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), Kiev 1881. Concise. Chosen as the next book, 2027-01-01.
 
 ## Public domain
 
@@ -47,7 +48,6 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 
 ### The hymns and their authors
 
-- [ ] Florinsky, [История богослужебных песнопений православной восточной церкви](https://azbyka.ru/otechnik/Nikolaj_Florinskij/istorija-bogosluzhebnyh-pesnopenij-pravoslavnoj-kafolicheskoj-vostochnoj-tserkvi/) (*History of the Liturgical Hymns of the Orthodox Eastern Church*), Kiev 1881. Concise.
 - [ ] Filaret (Gumilevsky), [Исторический обзор песнопевцев и песнопения греческой Церкви](https://azbyka.ru/otechnik/Filaret_Chernigovskij/istoricheskij-obzor-pesnopevtsev-i-pesnopenija-grecheskoj-tserkvi/) (*Historical Survey of the Hymnographers and Hymnody of the Greek Church*), St Petersburg 1902. The classic reference.
 
 ## In copyright (not for this repository)
@@ -57,4 +57,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 - [ ] Gardner's essays:
   - [ ] [the church scale of the Znamenny chant](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/problema-postroenija-t-n-tserkovnogo-zvukorjada-gammy-znamennogo-rospeva/) (1968)
   - [ ] [the sung performance of the kathismata](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/pevcheskoe-ispolnenie-kafizm-v-drevne-russkoj-bogosluzhebnoj-praktike/) (1966)
+  - [ ] [ekphonetics](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/stranitsy-liturgicheskogo-muzykovedenija-ekfonetika-uchenie-o-vozglasah/): the intonation of readings and exclamations (1969)
   - [ ] «Забытое богатство» (*A Forgotten Treasure*, 1930), on singing to a podoben, printed in [Подобны](https://azbyka.ru/wp-content/uploads/2015/09/Podobny_Gardner.pdf), ed. Vovchuk
+- [ ] [Подобны](https://azbyka.ru/wp-content/uploads/2015/09/Podobny_Gardner.pdf) (*Podobny*), ed. Vovchuk, Kiev 2004. The model melodies themselves, in notation: Kiev-Pechersk, Bulgarian and monastic chants.
+- [ ] Mother Ignatia (Puzik), [Церковные песнотворцы](https://azbyka.ru/otechnik/Ignatiya_Puzik/tserkovnye-pesnotvortsy/) (*Church Hymnographers*), Moscow 2005. John of Damascus, Andrew of Crete, Kassia and others: their lives, and the imagery and theology of their canons and stichera.
