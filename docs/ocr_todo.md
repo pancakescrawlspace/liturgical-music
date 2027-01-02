@@ -50,6 +50,8 @@ Chosen 2027-01-01. In the suggested order:
 
 ### Chant books
 
+Separate pieces and sections to transcribe, by service, with the books in order of importance: [chant books to transcribe](transcription_todo.md).
+
 - [ ] [«Спутник псаломщика»](http://quadratum.glagol-verbum.com/biblioteka/Спутник%20псаломщика.pdf) (*The Psalm-reader's Companion*), 2nd ed., St Petersburg 1914, and [3rd ed.](https://minei.ru/djvu/sputnik_ps.djvu), Petrograd 1916, 656 pp., nearly all music in square notes. To transcribe, preferably from the third, with the music as cropped images: [contents and plan](sputnik_psalomshchika_1914.md).
 
 ### The neumes

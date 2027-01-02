@@ -42,6 +42,8 @@ of a score video.
   - the editions behind the Moscow obikhod tones, and a summary of
     Kustovsky & Potemkina's handbook of them;
   - how to read square notation;
+  - which chant books and pieces to transcribe next
+    ([to do](docs/transcription_todo.md));
   - the dates of Easter, 2027–2126 (`docs/easter_dates/`).
 - **`translations/`**: English translations of older Russian books on church
   singing, laid out like the printed originals (Typst and PDF):
