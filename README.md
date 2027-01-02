@@ -75,7 +75,10 @@ of a score video.
     Znamenny neumes, in `translations/metallov_azbuka_translation/`;
   - *Azbuka of Znamenny Singing by the Elder Alexander Mezenets* (1668), the
     primer in Church Slavonic and English, with S. V. Smolensky's notes and
-    comparative tables (1888), in `translations/smolensky_azbuka_translation/`.
+    comparative tables (1888), in `translations/smolensky_azbuka_translation/`;
+  - V. Undolsky, *Notes for the History of Church Singing in Russia* (1846),
+    with its documents of the 17th century in Russian and English, in
+    `translations/undolsky_translation/`.
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
   scans).
