@@ -2,10 +2,12 @@
 writes their places to ../img/pieces.json: NAME -> [x, y, width, height, baseline], in pixels of the page.
 pieces.txt: name page x0 y0 x1 y1 [b=BASELINE] [k=THRESHOLD] [e=x0,y0,x1,y1] [m=AREA] [l=X,Y] [red] [soft]
             name page x0 y0 x1 @FILE [e=…]
+  fine: from the finer scan (layers.py); the cinnabar is traced then, also with soft.
   @FILE: a strip of neumes over a staff; the staff that follows put("NAME") in ../FILE tells where the strip ends, and which
   of its notes stand out above the top line and are to be kept out of the strip.
   f=X0,X1: a fold or the shadow of the gutter between X0 and X1: each column of pixels is taken by its own tone.
   g=X0,X1: the same, and the ink, pale in the shadow, made as dark as elsewhere.
+  w=X0,X1: a fold, between X0 and X1, with no cinnabar in it.
   c=x0,y0,x1,y1: what lies there is cinnabar (pages 1120 and 1121, from a grey scan).
   red: the cinnabar alone; black: the black alone; ink: all of it black (where there is no cinnabar); soft: the cinnabar not traced, but kept in its soft tones as NAME-r.png
   (the tables, where the marks are too small to trace). Pages 143-170, the tables, are measured from the corner of the picture."""
@@ -14,12 +16,14 @@ from layers import *
 here=os.path.dirname(os.path.abspath(__file__)); out=here+'/../img'; J=out+'/pieces.json'
 meta=json.load(open(J)) if os.path.exists(J) else {}
 def fold(im,x0,x1,gain=False):
-    a=np.array(im).astype(float); q=a[:,x0:x1]
-    for c in range(3): q[...,c]*=230/np.maximum(nd.gaussian_filter1d(nd.percentile_filter(q[...,c],72,size=(71,1)),8,axis=0),20)
+    f=size(im); a=np.array(im).astype(float); q=a[:,x0*f:x1*f]; was=q.copy()
+    for c in range(3): q[...,c]*=230/np.maximum(nd.gaussian_filter1d(nd.percentile_filter(q[...,c],72,size=(71*f,1)),8*f,axis=0),20)
     if gain:   # the ink in the shadow is pale as well: as dark there as on the open page
-        g=q.mean(axis=2); lo=nd.gaussian_filter1d(nd.minimum_filter1d(np.percentile(g[471:1290],1.5,axis=0),9),2); k=np.clip(165/np.maximum(230-lo,1),1,2.6)
+        g=q.mean(axis=2); lo=nd.gaussian_filter1d(nd.minimum_filter1d(np.percentile(g[471*f:1290*f],1.5,axis=0),9*f),2*f); k=np.clip(165/np.maximum(230-lo,1),1,2.6)
         q[:]=230+(q-230)*k[None,:,None]
-    a[:,x0:x1]=np.clip(q,0,255); return Image.fromarray(a.astype('uint8'))
+    if f>1:   # passing gradually into what lies beside it
+        n=x1*f-x0*f; r=np.clip((np.arange(n)+.5)/(5*f),0,1); r=r if x1>1180 else np.minimum(r,r[::-1]); q[:]=r[None,:,None]*q*1.0+(1-r)[None,:,None]*was*(230/np.maximum(np.percentile(was,72,axis=(0,1)),20))
+    a[:,x0*f:x1*f]=np.clip(q,0,255); return Image.fromarray(a.astype('uint8'))
 def soft(im,box,bk,er=()):
     # the scan keeps colour more coarsely than brightness: the shape of a mark from the brightness, that it is red from the colour
     F=4; P=10; W,H=box[2]-box[0],box[3]-box[1]
@@ -51,10 +55,10 @@ for l in open(here+'/pieces.txt'):
     if not l or (sys.argv[1:] and l[0] not in sys.argv[1:]): continue
     name,p=l[0],int(l[1]); at=[x[1:] for x in l if x[0]=='@']; l=[x for x in l if x[0]!='@']; ov=[]
     if at: y1,ov=notes_over(at[0],name,None); l.insert(5,str(y1))
-    b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0] not in 'efgc'); fl=[x for x in l[6:] if '=' not in x]
+    b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0] not in 'efgcw'); fl=[x for x in l[6:] if '=' not in x]
     er=[tuple(map(float,x[2:].split(','))) for x in l[6:] if x.startswith('e=')]+ov
     dx,dy=(10,471) if 143<=p<1000 else (0,0); B=[b[0]+dx,b[1]+dy,b[2]+dx,b[3]+dy]; er=[(e[0]+dx,e[1]+dy,e[2]+dx,e[3]+dy) for e in er]
-    im=page(p)
+    hi='fine' in fl; im=fine(p) if hi else page(p)
     for q in l[6:]:
         if q[:2] in ('f=','g='): im=fold(im,*[int(float(v))+dx for v in q[2:].split(',')],gain=q[0]=='g')
     bk,rd=layers(im,B,float(o.get('k',.66)),er)
@@ -79,11 +83,22 @@ for l in open(here+'/pieces.txt'):
             bk&=~np.isin(lab,1+np.where(bad)[0])
     if 'ink' in fl: bk|=rd; rd[:]=False
     if 'red' in fl: bk[:]=False
-    if 'black' in fl or 'soft' in fl: rd[:]=False
+    if hi:   # a long thin streak of red, by itself, is the shadow of a fold
+        lab,n=nd.label(rd)
+        for i,s in enumerate(nd.find_objects(lab)):
+            h,w_=s[0].stop-s[0].start,s[1].stop-s[1].start
+            if h>24*K and h>4.5*w_:
+                q=tuple(slice(max(0,v.start-4*K),v.stop+4*K) for v in s); c=lab[q]==i+1
+                if ((bk[q]|rd[q])&~c).mean()<.04: rd[q][c]=False
+    for q in l[6:]:   # no cinnabar between X0 and X1, only the colour of a fold
+        if q[:2]=='w=': u,v=(int((float(v)-b[0])*K) for v in q[2:].split(',')); rd[:,max(0,u):v]=False
+    if 'black' in fl or 'soft' in fl and not hi: rd[:]=False
     if 'soft' in fl:
-        soft(im,B,bk,er).save(f'{out}/{name}-r.png',optimize=True); y0=x0=0; y1,x1=bk.shape
+        if not hi: soft(im,B,bk,er).save(f'{out}/{name}-r.png',optimize=True)
+        y0=x0=0; y1,x1=bk.shape
     else:
         ys,xs=np.where(bk|rd); x0,x1,y0,y1=max(0,xs.min()-4),xs.max()+5,max(0,ys.min()-4),ys.max()+5
     save(f'{out}/{name}.svg',[bk[y0:y1,x0:x1],rd[y0:y1,x0:x1]])
+    meta['fine']=sorted(set(meta.get('fine',[]))-{name}|({name} if hi else set()))
     meta[name]=[round(float(v),2) for v in (b[0]+x0/K,b[1]+y0/K,(x1-x0)/K,(y1-y0)/K,float(o.get('b',b[1]+y1/K)))]; print(name,meta[name],flush=True)
 json.dump(meta,open(J,'w'),indent=0,sort_keys=True)

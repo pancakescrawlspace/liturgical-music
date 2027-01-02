@@ -8,7 +8,7 @@
   nohead
   set par(first-line-indent: 0pt, justify: false)
   let at(x, y, c) = place(top + left, dx: x * u, dy: y * u, c)
-  let put(name) = { let (x, y, w, h, b) = P.at(name); at(x, y, image("img/" + name + "-r.png", width: w * u, height: h * u)); at(x, y, image("img/" + name + ".svg", width: w * u, height: h * u)) }
+  let put(name) = { let (x, y, w, h, b) = P.at(name); if name not in P.fine { at(x, y, image("img/" + name + "-r.png", width: w * u, height: h * u)) }; at(x, y, image("img/" + name + ".svg", width: w * u, height: h * u)) }
   body(at, put)
 })
 #let vr(at, x, y0, y1) = at(x, y0, line(angle: 90deg, length: (y1 - y0) * u, stroke: .7pt))
