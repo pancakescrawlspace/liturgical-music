@@ -48,8 +48,8 @@
 })
 #words-page("X",
   ("59", [Irmos of Ode 1, Tone 6.],
-    ([12th–13th c.], [бъівъши прошьствиѥ · и вьсеѡрѹжьнъіимъ гробъ · пѣснь же богоукрасьнаꙗ въспѣваашесѧ], "… became a path, and to the men in full armor a tomb; and the song, adorned by God, was sung"),
-    ([Mezenets], [бывши проходима и всеѡрꙋжнымъ гробъ · пѣснь же богокраснаѧ воспѣвашесѧ], "… became passable, and to the men in full armor a tomb; and the song, made fair by God, was sung")),
+    ([12th–13th c.], [бъівъши прошьствиѥ · и вьсеѡрѹжьнъіимъ гробъ · пѣснь же богоукрасьнаꙗ въспѣваашесѧ], "… became a path, and to the men in full armour a tomb; and the song, adorned by God, was sung"),
+    ([Mezenets], [бывши проходима и всеѡрꙋжнымъ гробъ · пѣснь же богокраснаѧ воспѣвашесѧ], "… became passable, and to the men in full armour a tomb; and the song, made fair by God, was sung")),
   ("60", [At the end of the same irmos.],
     ([12th–13th c.], [Христосъ богъ нашь], "Christ our God"),
     ([Mezenets], [Христосъ богъ нашъ], [(the same), with a second rozvod of the word #sl(size: 11pt)[богъ], that of Christianin (#sl(size: 11pt)[хрї])])),

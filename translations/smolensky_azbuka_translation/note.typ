@@ -15,9 +15,9 @@
 
   _The tables_ are folding sheets in the print. Each stands here on two turned pages: on the first the older manuscripts, on the second Mezenets's _litsa_ and _rozvody_, their translation into notes, and the Synodal Irmologion. At the right-hand edge of the first page some lines of the Joseph text lack a letter or a sign, for there the sheets run into the binding of the copy that was scanned. The staves have been drawn anew, from a reading of the lithograph by eye\; the whole note, which the print writes as two heads one above the other, is kept in that form. The page "The lines of Table …", which follows each table, is the translation's own: it gives the words of the lines and their meaning, and is not in the print.
 
-  _Missing pages._ The copy translated here lacks pp.~120–121, with the end of the note to line No.~56, the notes to Nos.~57–62 and the beginning of that to No.~63. The place is marked.
+  _Two copies._ The copy translated here lacks pp.~120–121 (the end of the note to line No.~56, the notes to Nos.~57–62 and the beginning of that to No.~63). They have been supplied from another scan, a coarser one and without colour, in which the cinnabar marks are told from the black signs only by their paler tone.
 
   _Terms._ The names of the signs, marks and melodic figures are kept in transliteration, with their meaning in a note at their first appearance. #ru[_Знамя_] is "znamya", plural "znamena"\; #ru[_напѣвъ_], "napev"\; #ru[_роспѣвъ_], "rospev"\; #ru[_согласіе_], "concord", but "soglasie" in the notes to the lines and in the tables\; #ru[_степень_], "degree"\; #ru[_лицо_], "litso", the short form of a figure as it is written\; #ru[_розводъ_], "rozvod", the same figure written out in simple signs.
 
-  _Quotations_ keep the original, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note. The notes with letters are the translation's, the numbered ones Smolensky's. The numbers in the outer margin are the pages of the print.
+  _Quotations_ keep the original, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note. The notes with letters are the translation's, the numbered ones Smolensky's. The numbers at the head of the pages are those of the print.
 ]

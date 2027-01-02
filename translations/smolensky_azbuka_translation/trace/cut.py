@@ -6,6 +6,7 @@ pieces.txt: name page x0 y0 x1 y1 [b=BASELINE] [k=THRESHOLD] [e=x0,y0,x1,y1] [m=
   of its notes stand out above the top line and are to be kept out of the strip.
   f=X0,X1: a fold or the shadow of the gutter between X0 and X1: each column of pixels is taken by its own tone.
   g=X0,X1: the same, and the ink, pale in the shadow, made as dark as elsewhere.
+  c=x0,y0,x1,y1: what lies there is cinnabar (pages 1120 and 1121, from a grey scan).
   red: the cinnabar alone; black: the black alone; ink: all of it black (where there is no cinnabar); soft: the cinnabar not traced, but kept in its soft tones as NAME-r.png
   (the tables, where the marks are too small to trace). Pages 143-170, the tables, are measured from the corner of the picture."""
 import sys, json, os, re; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -50,13 +51,18 @@ for l in open(here+'/pieces.txt'):
     if not l or (sys.argv[1:] and l[0] not in sys.argv[1:]): continue
     name,p=l[0],int(l[1]); at=[x[1:] for x in l if x[0]=='@']; l=[x for x in l if x[0]!='@']; ov=[]
     if at: y1,ov=notes_over(at[0],name,None); l.insert(5,str(y1))
-    b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0] not in 'efg'); fl=[x for x in l[6:] if '=' not in x]
+    b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0] not in 'efgc'); fl=[x for x in l[6:] if '=' not in x]
     er=[tuple(map(float,x[2:].split(','))) for x in l[6:] if x.startswith('e=')]+ov
-    dx,dy=(10,471) if p>=143 else (0,0); B=[b[0]+dx,b[1]+dy,b[2]+dx,b[3]+dy]; er=[(e[0]+dx,e[1]+dy,e[2]+dx,e[3]+dy) for e in er]
+    dx,dy=(10,471) if 143<=p<1000 else (0,0); B=[b[0]+dx,b[1]+dy,b[2]+dx,b[3]+dy]; er=[(e[0]+dx,e[1]+dy,e[2]+dx,e[3]+dy) for e in er]
     im=page(p)
     for q in l[6:]:
         if q[:2] in ('f=','g='): im=fold(im,*[int(float(v))+dx for v in q[2:].split(',')],gain=q[0]=='g')
     bk,rd=layers(im,B,float(o.get('k',.66)),er)
+    cin=[tuple(float(v) for v in x[2:].split(',')) for x in l[6:] if x.startswith('c=')]
+    if cin:
+        pale=layers(im,B,.86,er)[0]
+        for e in cin:
+            s=np.s_[max(0,int((e[1]-b[1])*K)):int((e[3]-b[1])*K),max(0,int((e[0]-b[0])*K)):int((e[2]-b[0])*K)]; rd[s]=pale[s]; bk[s]=False
     if 'l' in o:   # the names at the left of the staves: the black out, left of X and below Y
         lx,ly=map(float,o['l'].split(',')); bk[max(0,int((ly-b[1])*K)):,:max(0,int((lx-b[0])*K))]=False
     if 'm' in o or 'soft' in fl:   # specks: smaller than m pixels, or the tops and tails of letters cut by the edge of a strip

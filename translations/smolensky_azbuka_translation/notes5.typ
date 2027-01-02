@@ -650,11 +650,73 @@ The exposition of the Usolye rozvod is like the one indicated here. Comparing ou
 #canvas(38, 1116, 855, 58, (at, put) => { put("n119-2") })
 #par(first-line-indent: 0pt)[is not in Mezenets's exposition, but there are only two interpretations of it, expressed by rozvody.]
 
-#v(2mm)
-#align(center, block(width: 88%, stroke: (y: .4pt), inset: (y: 2mm), { set text(size: 9.4pt); set par(first-line-indent: 0pt, leading: lead(9.4pt, 11pt)); set align(left); [[Pages 120–121 of the print, with the end of this note, the notes to lines Nos.~57–62 and the beginning of the note to line No.~63, are missing from the copy of the book translated here. The lines themselves are in the tables.]] }))
-#v(1mm)
+#print-page(120)It is worthy of attention that the last middle polukulizma is replaced in the khomovye expositions by a zmiitsa with a statiya. In the #ru[«Кругъ»] (f.~578 verso) this litso is left out altogether, and replaced thus:#tr-fn[#sl[Оутвержеи], "Thou who madest firm".]
+#canvas(38, 150, 855, 102, (at, put) => {
+  put("n120-1"); lbl(at, 472, 194.6, [or:])
+  syl(at, 240.5, "Оу@202 -@233 твер@247 -@300 же@321 -@373 и@407")
+  st(at, 531, 165.2, 177, 11.98, "f2@578 e4@608 f4@623 g1@655 f1@685")
+  syl(at, 240.5, "Оу@568 -@593 твер@600 -@640 же@647 -@672 и@680")
+})
+#par(first-line-indent: 0pt)[Such a napev, and likewise the one indicated from the Irmologion with Notes, have no foundation in the preceding expositions. See also the peculiar exposition of this line in the #ru[«Знам.~осм.~п.»], f.~18 verso. In the rozvody added here to the Joseph text one can see the exposition of Christianin's and of the Usolye rospevs.]
 
-#print-page(122)#par(first-line-indent: 0pt)[… znamena, the strela gromnaya (kept in the khomovye expositions and even in the exposition of the 12th century) is accompanied by the mark "kachka", and in the litso indicated also by a cinnabar podvertka (cf.~the podvertki at the paraklity in the beginnings of lines Nos.~24 and 43; cf.~the same podvertki at the palki; see the interpretation of the strela gromnaya with a podvertka in Raz., #ru[«Церк.~п.~въ~Р.»], p.~277, at the foot).]
+#no(57) This irmos is not met with in the ancient Znamenny manuscripts. In this line there deserve attention the slowed rospev of the slozhitiya with a zapyataya and with the quiet mark, and the rozvod of the litso "dolinka srednyaya" in the words #ru[«Повелѣ#emph[ній твоихъ]»], "of Thy commandments" (cf.~above #ru[«людіе»], "people", in line No.~52), with a pauk at the end. The exposition of the Irmologion with Notes is evidently incorrect.
+
+#no(58) The "fotiza" (that is, #g("n120-a", s: .7)\) was indicated in the note to line No.~22 and in that to article~4 (see above, "Another account"). The difference of this line consists in this, that before the fotiza in Tone~6 there stand no golubchik borzy and palka. The rozvod of the Usolye and of Christianin's rospev is here the same as the one indicated in line No.~22. It is worthy of attention that in the litsa of both the lines under examination there stand palki in the khomovye expositions.
+
+#no(59) The napev in the words #ru[«бывши прошествіе»], "having become a way through" (see the Jos.~t.), is ordinarily set out thus:
+#canvas(38, 688, 855, 55, (at, put) => {
+  put("n120-2"); lbl(at, 592, 723.5, [(cf. #ru[«Кругъ»], f.~592 verso)])
+})
+#par(first-line-indent: 0pt)[and, being a separate popevka, is called "merezha dvoechelnaya s podderzhkoi"#orig[мережа двоечельная съ поддержкой], "the two-boat net with a support".#tr-fn[Named after the sign "dva v chelnu", "two in a boat", which is found in it.]]
+
+In the Jos.~text the dva v chelnu is set out by a rozvod, while in Mezenets a golubchik borzy is inserted (#ru[«быв#emph[ши]»]). In the performance of this litso in Tone~6 too (see above the notes to lines Nos.~14, 21 and 23) the chashka is sung on two degrees, and the skameitsa on one. This litso has been very well preserved in the khomovye expositions\; but the napev in the Irmologion with Notes, on the syllables #ru[«#emph[бывши про]ходима»], "having become passable", is not confirmed by the Znamenny exposition.
+
+The napev in the words #ru[«и всеоружнымъ гробъ»], "and to the men in full armour a tomb", is also a separate litso, similar to the preceding one, the so-called "merezha s paukom"#orig[мережа съ паукомъ], "the net with a spider" (see also the khomovye expositions of lines Nos.~29 and 38). The rospev of the "great" pauk is the same as in Tone~2 (see Mezenets's indication at line No.~38). In this litso the chashka is performed with a lomka upwards (cf.~line No.~14), and the skameitsa on one degree. The last two znamena are evidently wrongly replaced in the Jos.~text by a skameitsa and a palka with a podvertka\; here the leading of the voice does remain the same, but the litso is no longer kept up (cf.~the khomovye expositions).
+
+The further exposition differs in the division of the singing lines, because of the change of the text in the syllables #ru[«богу красная»] and #ru[«богокрасная»].#tr-fn[#ru[«Пѣснь же Богу красная воспѣвашеся»], "and to God a fair song was sung"\; #ru[«Пѣснь же богокрасная воспѣвашеся»], "and a song made fair by God was sung".] The Jos.~text reads thus:
+#print-page(121)
+#canvas(38, 50, 855, 112, (at, put) => {
+  lbl(at, 70, 105.8, [Jos. t.])
+  st(at, 147, 75.8, 689, 11.98, "d4@212 e4@227 d4@258 c4@272 d2@345 e4@378 f4@393 g1@423 f4@526 g4@541 a2@556 g2@602 g4@631 f4@646 e4@675 f4@690 g2@722 f2@751 e2@766 d1@797 c1@828")
+  syl(at, 157.2, "пѣснь@195 же@251 Бо@327 —@374 гꙋ@411 крас@508 -@562 на@588 -@612 ѧ@624 вос@668 -@695 пѣ@706 -@736 ва@746 -@769 ше@781 -@807 сѧ@814")
+})
+#par(first-line-indent: 8mm)[This same napev is applied to the new text in the following way:]
+#canvas(38, 199, 855, 108, (at, put) => {
+  lbl(at, 187, 252.0, [Mezen.])
+  st(at, 269, 222.6, 566, 11.98, "d2@342 e4@373 f4@388 g1@421 g4@464 e4@480 f4@524 g4@539 a2@568 g2@599 g4@631 f4@646 e4@675 f4@692 g2@722 f2@750 e2@766 d1@797 c1@828")
+  syl(at, 302.9, "пѣснь@331 же@407 Бо@457 -@501 го@519 -@546 красна@557 -@612 ѧ@624 вос@668 -@695 пѣ@706 -@736 ва@746 -@769 ше@781 -@807 сѧ@814")
+})
+
+From this it is seen that the alteration of the end of the rospev, #ru[«воспѣвашеся»], "was sung", in the Irmologion with Notes is not confirmed in any case, all the more because this popevka is the usual rozvod of the middle kulizma _in the middle_ of the hymns of Tones 2 and 6 (cf.~the khomovye expositions\; cf.~No.~22\; cf.~the kulizma in the word #ru[«избавивъ»], "having delivered").
+
+#no(60) This line is the interpretation of the same middle kulizma _at the end_ of the hymns of Tones 2 and 6 (cf.~No.~68). The kulizma in this line begins from the second syllable: #ru[«Хри#emph[стосъ]»], "Christ". The other translation into notes is indicated as Christianin's rospev.
+
+#no(61) The strela gromomrachnaya indicated here by Mezenets stands over the syllable #ru[«зем#emph[лею]»], "the earth", and is sung here with its own rozvod. The ending of this line is the so-called "svyazni": #g("n121-a", s: .9) (cf.~Raz., #ru[«Церк.~п.~въ~Р.»], p.~291, the 2nd litso from the top\; cf.~the other expositions and the note to line No.~22).
+
+#no(62) This line, with the rozvod of the strela gromnaya on 4~degrees (#ru[«про#emph[сла]вися»], "is glorified"), is a separate popevka, the so-called "khrabritsa"#orig[храбри́ца], "the brave one" (cf.~line No.~36\; cf.~the Jos.~t.~and the khomovye expositions\; cf.~Raz., #ru[«Церк.~п.~въ~Р.»], p.~293, the 3rd litso from the top).
+
+#no(63) The Jos.~text of this line reads as follows:#tr-fn[#ru[«И воспою Христа»], "and I will hymn Christ".]
+#canvas(38, 744, 855, 101, (at, put) => {
+  put("n121-1")
+  syl(at, 832.3, "и@147 воспо@204 -@265 ю@272 Христа@351")
+  st(at, 491, 752.5, 319, 11.98, "c2@559 d4@589 B4@604 c4@635 d4@650 e4@681 d4@695 e2@710 d2@740 f2@755 e2@785 d2@800")
+  syl(at, 832.3, "и@559 вос@582 -@614 по@629 —@653 ю@676 хри@734 -@766 ста@781")
+})
+#par(first-line-indent: 8mm)[In the #ru[«Кругъ»], however (f.~594), the napev over this text is set out thus:]
+#canvas(38, 884, 855, 94, (at, put) => {
+  put("n121-2")
+  syl(at, 962.1, "и@124 вос@155 -@192 по@208 —@232 ю@258 хри@328 -@359 ста@366")
+  st(at, 485, 887.7, 330, 11.98, "c2@553 c4@581 B4@596 c4@626 d4@641 e4@671 d4@687 c4@717 d4@732 e2@763 d1@792")
+  syl(at, 970.6, "и@553 вос@583 -@616 по@626 —@650 ю@673 хри@741 -@770 ста@777")
+})
+#par(first-line-indent: 0pt)[In neither exposition is the strela gromnaya kept up, the most characteristic part of this popevka, the so-called "kachalki"#orig[качалки], "the swings", which is adduced in the collections of litsa in the following form:#tr-fn[#ru[«И прославлю Его»], "and I will glorify Him"\; the irmos begins: "A helper and protector".]]
+#canvas(38, 1068, 855, 80, (at, put) => {
+  put("n121-3")
+  syl(at, 1140.2, "и@254 про@293 -@326 слав@335 —@375 лю@404 е@457 -@476 го@492")
+  para(at, 582, 1075.3, 300, size: 8.6pt, p: 9.7pt, [(From Ode~1 of the Great Canon, Tone~6: #ru[«Помощникъ и покровитель»]\; cf.~No.~5 in the Syn.~Irm.)])
+})
+
+In this litso, which is adduced in Mezenets with another text but with the same #print-page(122)znamena, the strela gromnaya (kept in the khomovye expositions and even in the exposition of the 12th century) is accompanied by the mark "kachka", and in the litso indicated also by a cinnabar podvertka (cf.~the podvertki at the paraklity in the beginnings of lines Nos.~24 and 43; cf.~the same podvertki at the palki; see the interpretation of the strela gromnaya with a podvertka in Raz., #ru[«Церк.~п.~въ~Р.»], p.~277, at the foot).
 
 In the exposition of the Syn.~Irmologion the two eighths ought evidently to be replaced by two quarters on the same degrees. Cf.~the exposition of this line in the #ru[«Знам.~осм.~п.»], ff.~13 verso and 14.
 

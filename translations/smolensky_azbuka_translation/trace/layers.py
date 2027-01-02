@@ -8,10 +8,16 @@ from PIL import Image
 from scipy import ndimage as nd
 K=8
 PDF=os.environ.get('SMO_PDF','scan.pdf')   # the scan of the book, from the page named in smolensky_en.typ
+PDF2=os.environ.get('SMO_PDF2','scan2.pdf')   # another scan, of 75 dpi and grey, for pp. 120-121, which the first lacks: "pages" 1120, 1121
 CACHE=os.environ.get('SMO_CACHE',tempfile.gettempdir())
 def page(p):
     f=f'{CACHE}/smo{p:03d}.png'
-    if not os.path.exists(f):
+    if not os.path.exists(f) and p>1000:   # brought to the size of the first scan
+        g=f'{CACHE}/two{p}'; subprocess.run(['pdftoppm','-r','300','-gray','-f',str(p-1000+11),'-l',str(p-1000+11),'-png','-singlefile',PDF2,g],check=True)
+        im=Image.open(g+'.png').convert('L'); b=Image.eval(im,lambda v:255-v).getbbox(); im=im.crop((b[0]-20,b[1]-20,b[2]+20,b[3]+20))
+        im=im.resize((round(im.width*.499),round(im.height*.499)),Image.LANCZOS); o=Image.new('L',(951,1345),255); o.paste(im,(18,0))
+        Image.fromarray(nd.gaussian_filter(np.array(o).astype(float),.6).clip(0,255).astype('uint8')).save(f)
+    elif not os.path.exists(f):
         l=subprocess.run(['pdfimages','-f',str(p),'-l',str(p),'-list',PDF],capture_output=True,text=True).stdout.splitlines()[2].split()
         subprocess.run(['pdftoppm','-r',l[12],'-f',str(p),'-l',str(p),'-png','-singlefile',PDF,f[:-4]],check=True)
     return Image.open(f).convert('RGB')
