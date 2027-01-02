@@ -7,6 +7,8 @@ thirteen). The Nativity of Christ, the first of them, is in the section
 in [sunday_propers_sources.md](sunday_propers_sources.md). Where the
 prokeimena and alleluias are printed with music is in
 [prokimen_alleluia_music_sources.md](prokimen_alleluia_music_sources.md).
+The third antiphon, before them, with its entrance verse, troparion and kontakion, is in
+[third_antiphon_feasts_sources.md](third_antiphon_feasts_sources.md).
 
 Questions: what are the prokeimenon and the alleluia at the Liturgy of each
 great feast and of Pascha, in which tone, and in which service books do
