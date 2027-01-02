@@ -408,7 +408,7 @@ The same kulizma, without the "very brisk"#orig[вельми борзаго] ros
 #set par(leading: lead(body-size, 13.6pt), spacing: lead(body-size, 13.6pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[з҃і]], [Note to article 17], f: [f.~16]) The exceptions from the ordinary rospev of the middle polukulizma are found in lines Nos.~47 and 49. The ordinary rospev of the small polukulizma is the opposite of the middle one in its leading of the voice. The other expositions of the small polukulizma indicated in the lines may be found: in place of a strela svetlaya #g("n92-e"), in No.~43; in place of a strela kryzhevaya with an oblachko #g("n92-f"), in Nos.~18, 44 (#ru[«непри#emph[ча]стны»]) and No.~75 (#ru[«воспѣ#emph[ва]шеся»], "was sung"); the exposition which follows ("at first the voice is taken up", #ru[«напреди же вземлется»], and so on), in No.~57; in place of two quick podchashiya #g("n92-g"), in No.~4; in place of a slozhitiya with a podchashie, in No.~16; see another rospev in line No.~17.
 ]
-#print-page(93)In the #ru[«Знаменія осмогл.~пѣнія»] (f.~18 and verso) almost all the lines indicated by Mezenets are adduced, but for the middle polukulizma and not for the small one. Here are the most interesting of these indications:#tr-fn[Tone~1, #ru[«Яко горнею глубиною»], "as with a lofty depth"; #ru[«Егоже»], "Whom"; 2, #ru[«Крещаема Зиждителя»], "the Maker being baptized"; 3, #ru[«Страстію Твоею, Христе»], "by Thy Passion, O Christ"; 4, #ru[«Вонми, небо»], "Hearken, O heaven"; 5, #ru[«Водрузивый»], "Thou who didst set firm".]
+#print-page(93)In the #ru[«Знаменія осмогл.~пѣнія»] (f.~18 and verso) almost all the lines indicated by Mezenets are adduced, but for the middle polukulizma and not for the small one. Here are the most interesting of these indications:#tr-fn[Tone~1, #ru[«Яко горнею глубиною»], "as with a lofty depth"; #ru[«Егоже»], "Whom"; 2, #ru[«Крещаема Зиждителя»], "the Maker being baptized"; 3, #ru[«Страстію Твоею, Христе»], "by Thy Passion, O Christ"; 4, #ru[«Вонми, небо»], "Attend, O heaven"; 5, #ru[«Водрузивый»], "Thou who didst set firm".]
 #canvas(38, 212, 855, 438, (at, put) => {
   at(60, 560, place[#marked("93a")[Cf.~line No.~16.]])
   at(60, 570, place[#marked("93b")[Cf.~line No.~17.]])
@@ -477,7 +477,7 @@ But this performance, especially in Tone~8, is not always kept.#tr-fn[In the fir
 
 #[
 #set par(leading: lead(body-size, 13.8pt), spacing: lead(body-size, 13.8pt))
-#art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃а]], [Note to article 21], f: [f.~17]) In the ancient Znamenny writing the chashki were far more in use and more varied. This znamya is met with, for example, in the Voskresensky Irmologion in the following forms: #g("n95-c1"), #g("n95-c2"), #g("n95-c3"), #g("n95-c4")\; #g("n95-c5"), #g("n95-c6"). Of these forms there have remained only the simple (or small) chashka and the full chashka. The simple chashka is sung downwards on two degrees, and is set most often at the so-called "merezhi"#orig[мережи], "nets".
+#art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃а]], [Note to article 21], f: [f.~17]) In the ancient Znamenny writing the chashki were far more in use and more varied. This znamya is met with, for example, in the Resurrection Irmologion in the following forms: #g("n95-c1"), #g("n95-c2"), #g("n95-c3"), #g("n95-c4")\; #g("n95-c5"), #g("n95-c6"). Of these forms there have remained only the simple (or small) chashka and the full chashka. The simple chashka is sung downwards on two degrees, and is set most often at the so-called "merezhi"#orig[мережи], "nets".
 
 For example the "merezha polnaya"#orig[мережа полная], "the full net", common to all the tones (see lines Nos.~14, the end of 20, 21, 28, 59, 83): #g("n95-m1") or: #g("n95-m2").
 
@@ -612,7 +612,7 @@ An excellent collection of fity and litsa, brought into a system (112 fity with 
 
 For a greater fullness, and for the agreement of this part with the explanations of the lines, I adduce the irmos #ru[«Христосъ раждается»] in the same ancient expositions that are indicated in the 14 tables appended.
 
-#align(center, block(above: 4mm, below: 2mm)[Exposition of the 12th–13th c., in the Voskresensky Irmologion:#tr-fn[In all three expositions: "Christ is born, glorify Him. Christ from heaven, go to meet Him. Christ on earth, be ye lifted up. Sing to the Lord, all the earth, and with gladness sing praises, ye people, for He is glorified." This one reads: #sl[Христосъ ражаѥтьсѧ, славить. Христосъ съ небесе, съращеть. Христосъ на земли, възнесетьсѧ. Поите Господеви вьсѧ землѧ, и веселиѥмь въспоите людиѥ, ꙗко прослависѧ.]]])
+#align(center, block(above: 4mm, below: 2mm)[Exposition of the 12th–13th c., in the Resurrection Irmologion:#tr-fn[In all three expositions: "Christ is born, glorify Him. Christ from heaven, go to meet Him. Christ on earth, be ye lifted up. Sing to the Lord, all the earth, and with gladness sing praises, ye people, for He is glorified." This one reads: #sl[Христосъ ражаѥтьсѧ, славить. Христосъ съ небесе, съращеть. Христосъ на земли, възнесетьсѧ. Поите Господеви вьсѧ землѧ, и веселиѥмь въспоите людиѥ, ꙗко прослависѧ.]]])
 #canvas(80, 896, 855, 380, (at, put) => { put("n965-1") }, above: 0mm)
 #print-page("96⁶")
 #canvas(80, 122, 855, 222, (at, put) => { put("n966-1") })
