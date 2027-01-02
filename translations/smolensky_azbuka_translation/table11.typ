@@ -62,7 +62,7 @@
     ([12th–13th c.], [Въꙁъпихъ], "I cried"),
     ([Mezenets], [Воꙁопихъ], [(the same), in the exposition of Usolye (#sl(size: 11pt)[ѹсо]) and of Christianin (#sl(size: 11pt)[хрї])])),
   ("72", [Irmos of Ode 9, Tone 6.],
-    ([12th–13th c.], [Чьстьнѣишюю херовимъ], "more honorable than the cherubim"),
+    ([12th–13th c.], [Чьстьнѣишюю херовимъ], "more honourable than the cherubim"),
     ([Mezenets], [Честнѣйшꙋю херꙋвимъ], "(the same)")),
   ("73", [Irmos in Tone 6; not in the older manuscripts.],
     ([Mezenets], [Слыши дщи и виждь], "Hearken, O daughter, and see")),

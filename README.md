@@ -67,7 +67,10 @@ of a score video.
     Hymnographers and of the Hymnody of the Greek Church* (1902), in
     `translations/filaret_translation/`;
   - Fr. V. Metallov, *Azbuka of Kryuk Singing* (1899), a course in reading the
-    Znamenny neumes, in `translations/metallov_azbuka_translation/`.
+    Znamenny neumes, in `translations/metallov_azbuka_translation/`;
+  - *Azbuka of Znamenny Singing by the Elder Alexander Mezenets* (1668), the
+    primer in Church Slavonic and English, with S. V. Smolensky's notes and
+    comparative tables (1888), in `translations/smolensky_azbuka_translation/`.
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
   scans).

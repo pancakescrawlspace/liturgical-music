@@ -85,3 +85,4 @@
 #include "table12.typ"
 #include "table13.typ"
 #include "table14.typ"
+#include "note.typ"

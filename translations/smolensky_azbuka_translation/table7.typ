@@ -5,7 +5,7 @@
 #left-half("VII", (45, 390, 720, 967), ("t7-a", "t7-b", "t7-c", "t7-d"), "281,209,81v 287,373,86v 322,768,88v 635,162,47 505,368,50 617,667,51 868,162,53 815,340,56–56v 902,616,57", y0: 38)
 #right-half((146, 412, 683, 932, 1185), ("t7-e", "t7-f"), (
     (206, [See the difference in the tryasoglasnaya.]),
-    (322, [See: here the tryasoglasnaya with its own rozvod; a polukulizma for a strela svetlaya, and a gromnaya for a "two in a canoe".]), (502, [Art. 26: on the pauki.]),
+    (322, [See: here the tryasoglasnaya with its own rozvod; a polukulizma for a strela svetlaya, and a gromnaya for a dva v chelnu.]), (502, [Art. 26: on the pauki.]),
     (650, [See the slozhitiya on 3 degrees; see the middle kulizma.])),
   y0: 41, (s, n, h) => {
   n(746, 92, [No. 42.]); h(942, 68, [No. 62.])

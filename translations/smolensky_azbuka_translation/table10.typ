@@ -6,7 +6,7 @@
 #right-half((150, 417, 698, 937, 1188), ("t10-e", "t10-f"), (
     (84, [Art. 5: on the quiet skameitsa.]), (162, [Art. 26: on the pauki.]), (226, [See: thus is the kulizma sung at the endings in Tone 6.]), (300, [See: Christianin's rozvod of the litso.]),
     (376, [See: here the strela gromnaya with its own rozvod.]), (433, [See: in this litso the strela gromnaya is sung on four degrees.]), (507, [See: here a gromnaya for two quick podchashiya.]),
-    (564, [See: a gromnaya for a "two in a canoe", and a stopitsa for a podchashie.]), (670, [Art. 22: on the klyuch.]), (736, [Art. 29: on the truba.])),
+    (564, [See: a gromnaya for a dva v chelnu, and a stopitsa for a podchashie.]), (670, [Art. 22: on the klyuch.]), (736, [Art. 29: on the truba.])),
   y0: 33, (s, n, h) => {
   n(740, 62, [No. 59.], s: 6pt)
   s(742, 49.3, 937, "e4@763 d4@771 e2@781 d4@801 e4@809 f2@820 d4@837 c4@845 d2@860 c4@873 c4@887 d4@894 e4@902 d1@915", "Быв—@760 ши@796 про–хо@809 ди—@854 ма@911", b: true)
@@ -68,4 +68,4 @@
   ("65", [Irmos in Tone 6; not in the older manuscripts.],
     ([Mezenets], [Во еже пѣти пречистое твое смотренїе], "that it may sing of Thy most pure dispensation")),
   ("66", [Irmos in Tone 6; not in the older manuscripts.],
-    ([Mezenets], [Господи спасе мой и ꙁиждителю боже всѣхъ], "O Lord, my Savior and Maker, God of all")))
+    ([Mezenets], [Господи спасе мой и ꙁиждителю боже всѣхъ], "O Lord, my Saviour and Maker, God of all")))

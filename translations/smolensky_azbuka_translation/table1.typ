@@ -5,7 +5,7 @@
 #right-half((137, 380, 642, 902, 1163), ("t1-e", "t1-f"), (
     (108, [In article 9, at the back. \ In article 4, on the closed ones.]),
     (232, [Art. 16, on the kulizmy.]), (280, [In article 2.]), (372, [In articles 5 and 7.]),
-    (462, [On the polukulizma: in article 17. See: a golubchik for a skameytsa, a strela gromnaya for a statiya.]),
+    (462, [On the polukulizma: in article 17. See: a golubchik for a skameitsa, a strela gromnaya for a statiya.]),
     (645, [Art. 5: see the perevodka on three degrees.]), (722, [See: the strela svetlotikhaya, at the back, in article 7.])),
   parts: ([Part 1: in this part the _litsa_.], [Part 2: in this one the _rozvody_.]),
   (s, n, h) => {

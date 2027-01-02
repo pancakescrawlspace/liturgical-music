@@ -6,7 +6,7 @@
 // erase a:66,48,397,442 a:66,728,101,777 b:410,48,722,490 b:410,722,722,777 b:500,702,595,777 c:728,48,962,505 c:728,706,962,777 c:815,686,962,777 d:972,138,1221,505 d:972,765,1221,777
 #left-half("XIII", (65, 406, 725, 969), ("t13-a", "t13-b", "t13-c", "t13-d"), "518,714,106v 828,699,119", y0: 42)
 #right-half((142, 407, 690, 944, 1191), ("t13-e", "t13-f"), (
-    (78, [See: the slozhitiya on 4~degrees.]), (132, [Here the slozhitiya with its own rozvod, in quick singing.]), (224, [In this litso the strela gromnaya for a "two in a canoe".]),
+    (78, [See: the slozhitiya on 4~degrees.]), (132, [Here the slozhitiya with its own rozvod, in quick singing.]), (224, [In this litso the strela gromnaya for a dva v chelnu.]),
     (318, [See: the khamila on 4~degrees.]), (364, [Art. 3, see: the strela prostaya for a kryzhevaya with an oblachko.]), (448, [See: the khamila.]), (686, [See: here the khamila with a different soglasie and rozvod.])),
   y0: 47, (s, n, h) => {
   s(690, 75, 944, "d1@720 d4@747 e4@755 f2@763 e8@781 d8@791 e4@800 d2@810 e4@833 f4@841 |@854 |@857 d4@869 e4@877 f2@885 e4@901 c4@909 d4@918 e4@927 f2@936", "–имъ@708 слав—@742 но@783 бо@835 слав–@866 но@900")

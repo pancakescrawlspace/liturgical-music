@@ -119,7 +119,7 @@ A suggested reading order for the theory behind the eight-tone system and the hi
 
 ## Notation, theory, the eight tones
 
-- Смоленский С. В. [Азбука знаменного пения старца Александра Мезенца](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/azbuka-znamennogo-penija-startsa-aleksandra-mezentsa/). Kazan 1888. **scan**
+- Смоленский С. В. [Азбука знаменного пения старца Александра Мезенца](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/azbuka-znamennogo-penija-startsa-aleksandra-mezentsa/). Kazan 1888. **scan** English translation: [PDF](../translations/smolensky_azbuka_translation/smolensky_en.pdf).
 
   Three layers (171 pp.). Mezenets's treatise of 1668 («Извещение о согласнейших пометах»), lithographed in Church Slavonic: the neumes, the registers or "soglasiya" (простое, мрачное, светлое, тресветлое) and the cinnabar and ink marks that fix pitch. Smolensky's commentary: what is known of Mezenets and the second commission, the stages of neumatic handwriting century by century, the system of soglasiya, the "osmoglasniki" (one hymn sung through all eight tones). And tables that set each of Mezenets's 83 example lines (mostly from irmoi) side by side in neumatic versions of the 11th–13th centuries, the end of the 15th century, the time of Patriarch Filaret and of Patriarch Joseph, in Mezenets's notation and its transcription, and in the Synodal Irmologion (1862), with notes on each line. Compared: the primary source, and the tables Voznesensky used to compare the South-Western Irmologia with the old neumatic books (vol. I, pp. 53–58); Metallov's *Азбука* turns the same material into a textbook. Heavy going without some knowledge of the neumes.
 
