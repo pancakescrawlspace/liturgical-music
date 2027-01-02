@@ -45,7 +45,7 @@
 
 // ---- square notes -----------------------------------------------------------------------------------
 // degree 0 is the lowest line (F); the C clef stands on the middle line. a: the distance of two lines
-#let deg = ("F": 0, "G": 1, "A": 2, "B": 3, "c": 4, "d": 5, "e": 6, "f": 7, "g": 8, "a": 9, "b": 10)
+#let deg = ("C,": -3, "D,": -2, "E,": -1, "F": 0, "G": 1, "A": 2, "B": 3, "c": 4, "d": 5, "e": 6, "f": 7, "g": 8, "a": 9, "b": 10, "C": 11, "D": 12)
 #let clef(a) = {
   place(dx: 0pt, dy: 1.72 * a, rect(width: .78 * a, height: .52 * a, fill: black))
   place(dx: .78 * a, dy: 1.78 * a, line(angle: 90deg, length: 2.1 * a, stroke: .13 * a))
@@ -66,19 +66,56 @@
     place(top + left, dx: x + .34 * a, dy: y + s * a, line(angle: 90deg, length: (e - s) * a, stroke: .15 * a))
   }
 }
-// notes: ("e4", x), "b" with flat: ("-b2", x), "G4^" stem upwards; x in units u from the staff's left end
-#let staff(w, a, u, notes, end: false, bar: true) = {
+// a note: "e4" (a quarter; 2 a half, 1 a whole), "d." an augmentation dot, "-b2" with the flat, "G4^" the stem upwards,
+// "flat" the sign alone, "|" a bar line; x in points from the left end
+#let note(t, x, a) = {
+  if t == "|" { place(top + left, dx: x, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .26 * a)); return }
+  if t == "flat" { place(top + left, dx: x - .1 * a, dy: -a, flat-sign(a)); return }
+  let up = t.ends-with("^"); let t = t.trim("^"); let fl = t.starts-with("-"); let t = t.trim("-")
+  let d = deg.at(t.slice(0, -1)); let v = t.last(); let y = (4 - d / 2) * a
+  for k in range(10, d + 1, step: 2) { place(top + left, dx: x - .75 * a, dy: (4 - k / 2) * a, line(length: 1.5 * a, stroke: .07 * a)) }
+  for k in range(2, -d + 1, step: 2) { place(top + left, dx: x - .75 * a, dy: (4 + k / 2) * a, line(length: 1.5 * a, stroke: .07 * a)) }
+  if fl { place(top + left, dx: x - 1.5 * a, dy: y, flat-sign(a)) }
+  if v == "." { place(top + left, dx: x, dy: y, polygon(fill: black, (-.4 * a, 0pt), (0pt, -.32 * a), (.4 * a, 0pt), (0pt, .32 * a))) }
+  else if v == "8" { sq(x, y, 4, a) }
+  else { sq(x, y, int(v), a, up: up) }
+}
+#let staff-lines(w, a, bar: true, end: false, cl: true) = {
   for i in range(5) { place(top + left, dy: i * a, line(length: w, stroke: .07 * a)) }
   if bar { place(top + left, dx: .1 * a, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .28 * a)) }
-  if end { place(top + left, dx: w, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .16 * a)) }
-  place(top + left, dx: .75 * a, clef(a))
-  for (t, x) in notes {
-    let up = t.ends-with("^"); let t = t.trim("^"); let fl = t.starts-with("-"); let t = t.trim("-")
-    let y = (4 - deg.at(t.first()) / 2) * a
-    if deg.at(t.first()) >= 10 { place(top + left, dx: x * u - .8 * a, dy: -a, line(length: 1.6 * a, stroke: .07 * a)) }
-    if fl { place(top + left, dx: x * u - 1.8 * a, dy: y, flat-sign(a)) }
-    sq(x * u, y, int(t.last()), a, up: up)
+  if end { place(top + left, dx: w - .05 * a, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .22 * a)) }
+  if cl { place(top + left, dx: .75 * a, clef(a)) }
+}
+// notes: ("e4", x), …; x in units u from the staff's left end
+#let staff(w, a, u, notes, end: false, bar: true) = {
+  staff-lines(w, a, bar: bar, end: end)
+  for (t, x) in notes { note(t, x * u, a) }
+}
+// a list of "what@x" (x in pixels of the page; _ stands for a space within an item)
+#let items(s) = s.split(regex("\\s+")).filter(t => t != "").map(t => { let k = t.split("@"); (k.at(0), float(k.at(1))) })
+// a staff on a canvas, as trace/staves.py reads it: x y the left end of the top line, w the length, a the distance of two
+// lines, all in pixels of the page
+#let st(at, x, y, w, a, notes, beam: 1.9, ..o) = at(x, y, {
+  staff-lines(w * px, a * px, ..o)
+  let l = items(notes)
+  for (t, nx) in l { note(t, (nx - x) * px, a * px) }
+  // eighths come in pairs, joined by a stroke
+  let e = l.filter(q => q.at(0).ends-with("8"))
+  for k in range(0, e.len() - 1, step: 2) {
+    let (p, q) = (e.at(k), e.at(k + 1)); let d = calc.min(..(p, q).map(r => deg.at(r.at(0).slice(0, -1)))) - beam
+    place(top + left, dx: (p.at(1) - x + .3 * a) * px, dy: (4 - d / 2) * a * px, line(length: (q.at(1) - p.at(1)) * px, stroke: .55 * a * px))
   }
+})
+// syllables, or labels, beginning at x, their foot at y
+#let syl(at, y, s, size: 9.7pt) = for (t, x) in items(s) { at(x, y, left-on(sl(size: size, t.replace("_", " ")))) }
+#let lab(c, size: 8.4pt) = text(size: size, tracking: .02em, c)
+#let labs(at, y, size: 8.4pt, ..l) = for (x, c) in l.pos() { at(x, y, place(center + top, box({ set par(leading: .45em, first-line-indent: 0pt, justify: false); set align(center); lab(c, size: size) }))) }
+#let labl(at, y, size: 8.4pt, ..l) = for (x, c) in l.pos() { at(x, y, place(left + top, box({ set par(leading: .45em, first-line-indent: 0pt, justify: false); lab(c, size: size) }))) }
+// a bracket over the notes from x0 to x1, with its number
+#let brk(at, y, ..l) = for (x0, x1, c) in l.pos() {
+  let w = (x1 - x0) * px; let h = 1.1mm
+  at(x0, y, { place(top + left, curve(stroke: .7pt, curve.move((0pt, h)), curve.quad((.2mm, 0pt), (1.3mm, 0pt)), curve.line((w - 1.3mm, 0pt)), curve.quad((w - .2mm, 0pt), (w, h))))
+    if c != none { place(top + left, dx: w / 2, dy: -1mm, centred(lab(c))) } })
 }
 
 // ---- notes at the foot of the page ------------------------------------------------------------------
@@ -86,6 +123,9 @@
 #let fn-count(loc, lbl) = query(selector(lbl).before(loc)).filter(m => m.location().page() == loc.page()).len()
 #let raised(body) = box(height: 0pt, text(size: 0.72em, baseline: -0.45em, number-type: "lining", body))
 #let n-mark(k) = raised([#k)])
+// a note to a place in a figure: #marked("id", body) before the figure, #nref("id") in it
+#let marked(id, body) = [#metadata(id)<n-mark>#footnote(numbering: (..n) => none, body)<numbered>]
+#let nref(id) = context { let m = query(<n-mark>).filter(m => m.value == id); if m.len() > 0 { n-mark(fn-count(m.first().location(), <n-mark>)) } }
 #let n(body) = [#sym.wj#metadata(none)<n-mark>#sym.wj#footnote(numbering: (..n) => context [#fn-count(here(), <n-mark>))], body)<numbered>]
 #let tr-fn(body) = [#sym.wj#metadata(none)<tr-mark>#sym.wj#footnote(numbering: (..n) => context numbering("a", fn-count(here(), <tr-mark>)), body)<lettered>]
 #let orig-fn(body) = tr-fn(text(lang: "ru")[«#body»])
@@ -131,3 +171,5 @@
   block(above: 1.7mm, below: 2.3mm, width: 100%, par(first-line-indent: (amount: 8mm, all: true), [#m"#e"#if tail.pos().len() > 0 [ #tail.pos().at(0)]]))
 }
 #let short-rule = align(center, block(above: 3.6mm, below: 3.6mm, line(length: 36mm, stroke: 0.7pt)))
+// a cinnabar mark (m-…) with its middle at x, y
+#let mk(at, name, x, y, s: 1) = { let (a, b, w, h, bl) = P.at("m-" + name); at(x - w * s / 2, y - h * s / 2, image("img/m-" + name + ".svg", width: w * s * px, height: h * s * px)) }

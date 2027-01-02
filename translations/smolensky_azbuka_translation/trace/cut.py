@@ -1,9 +1,12 @@
 """cut.py [NAME...]: traces the pieces listed in pieces.txt (all, or the named ones) to ../img/NAME.svg, cut to their ink, and
 writes their places to ../img/pieces.json: NAME -> [x, y, width, height, baseline], in pixels of the page.
 pieces.txt: name page x0 y0 x1 y1 [b=BASELINE] [k=THRESHOLD] [e=x0,y0,x1,y1] [m=AREA] [red] [soft]
+            name page x0 y0 x1 @FILE [e=…]
+  @FILE: a strip of neumes over a staff; the staff that follows put("NAME") in ../FILE tells where the strip ends, and which
+  of its notes stand out above the top line and are to be kept out of the strip.
   red: the cinnabar alone; black: the black alone; soft: the cinnabar not traced, but kept in its soft tones as NAME-r.png
   (the tables, where the marks are too small to trace). Pages 143-170, the tables, are measured from the corner of the picture."""
-import sys, json, os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import sys, json, os, re; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from layers import *
 here=os.path.dirname(os.path.abspath(__file__)); out=here+'/../img'; J=out+'/pieces.json'
 meta=json.load(open(J)) if os.path.exists(J) else {}
@@ -20,11 +23,24 @@ def soft(im,box,bk,er=()):
     al*=np.clip(nd.gaussian_filter(nd.binary_dilation(ok,iterations=3).astype(float),1),0,1); al=al[P*F:-P*F,P*F:-P*F]
     for e in er: al[max(0,int((e[1]-box[1])*F)):max(0,int((e[3]-box[1])*F)),max(0,int((e[0]-box[0])*F)):max(0,int((e[2]-box[0])*F))]=0
     return Image.fromarray(np.dstack([np.full(al.shape,196),np.full(al.shape,40),np.full(al.shape,27),al*255]).astype('uint8'),'RGBA')
+DEG={'C,':-3,'D,':-2,'E,':-1,**{c:i for i,c in enumerate('FGABcdefgabCD')}}
+def notes_over(f,name,y1):
+    t=open(f'{here}/../{f}').read(); m=re.compile(r'st\(at, ([\d.]+), ([\d.]+), ([\d.]+), ([\d.]+),\s*"([^"]*)"').search(t,t.index(f'put("{name}")')); x,y,w,A=map(float,m.groups()[:4]); e=[]
+    for q in m[5].split():
+        n,nx=q.split('@'); nx=float(nx)
+        if n=='|': continue
+        if n=='flat' or n[0]=='-': e.append((nx-(1.2 if n=='flat' else 2.6)*A,y-2.3*A,nx+(1 if n=='flat' else -.5)*A,y+2))
+        if n=='flat': continue
+        n=n.strip('-^'); hy=y+(4-DEG[n[:-1]]/2)*A; ty=n[-1]; up={'2':1.5,'4':.5,'8':.5,'1':1.0,'.':.5}[ty]; a,b={'2':(.65,1.0),'1':(.65,.65),'.':(.6,.6)}.get(ty,(.65,.8))
+        if hy-up*A<y: e.append((nx-a*A,hy-up*A,nx+b*A,y+2))
+    return (y-2.5 if y1 is None else y1),e
 for l in open(here+'/pieces.txt'):
     l=l.split('#')[0].split()
     if not l or (sys.argv[1:] and l[0] not in sys.argv[1:]): continue
-    name,p=l[0],int(l[1]); b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0]!='e'); fl=[x for x in l[6:] if '=' not in x]
-    er=[tuple(map(float,x[2:].split(','))) for x in l[6:] if x.startswith('e=')]
+    name,p=l[0],int(l[1]); at=[x[1:] for x in l if x[0]=='@']; l=[x for x in l if x[0]!='@']; ov=[]
+    if at: y1,ov=notes_over(at[0],name,None); l.insert(5,str(y1))
+    b=[int(float(v)) for v in l[2:6]]; o=dict(x.split('=') for x in l[6:] if '=' in x and x[0]!='e'); fl=[x for x in l[6:] if '=' not in x]
+    er=[tuple(map(float,x[2:].split(','))) for x in l[6:] if x.startswith('e=')]+ov
     dx,dy=(10,471) if p>=143 else (0,0); B=[b[0]+dx,b[1]+dy,b[2]+dx,b[3]+dy]; er=[(e[0]+dx,e[1]+dy,e[2]+dx,e[3]+dy) for e in er]
     im=page(p); bk,rd=layers(im,B,float(o.get('k',.66)),er)
     if 'm' in o or 'soft' in fl:   # specks: smaller than m pixels, or the tops and tails of letters cut by the edge of a strip

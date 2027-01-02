@@ -65,5 +65,6 @@
 }
 #include "primer.typ"
 #include "preface.typ"
-#include "notes57.typ"
+#include "notes1.typ"
+#include "notes2.typ"
 #include "table1.typ"
