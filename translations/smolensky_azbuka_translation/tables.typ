@@ -17,14 +17,15 @@
 #let small(c, s: 8.6pt) = centred(text(size: s, c))
 // the left half: no the number of the table; v the four upright lines; names the traced columns; fols "x,y,4v": the leaves of
 // the manuscripts; notes: explanations at the heads of the columns
-// lit: the lithographer's name at the foot
-#let left-half(no, v, names, fols, y1: 811, y0: 45, notes: ([], [], []), lit: none) = half((at, put) => {
+// lit: the lithographer's name at the foot; txt (x, y, what): other remarks between the columns
+#let left-half(no, v, names, fols, y1: 811, y0: 45, notes: ([], [], []), lit: none, txt: ()) = half((at, put) => {
   let m = (v.at(0) + v.at(1), v.at(1) + v.at(2), v.at(2) + v.at(3), v.at(3) + 1221).map(k => k / 2)
   at(m.at(0), y0 - 15, H[12th–13th c.]); at(m.at(1), y0 - 15, H[End of the 15th c.#notes.at(0)]); at(m.at(2), y0 - 15, H[Filaret text.#notes.at(1)]); at(m.at(3), y0 - 15, H[Joseph text.#notes.at(2)])
   hr(at, v.at(0), 1221, y0)
   for x in v { vr(at, x, y0 - 25, y1) }
   for k in names { put(k) }
   for f in fols.split(" ").filter(k => k != "") { let (x, y, n) = f.split(","); let w = 46 + if n.ends-with("v") { 7 } else { 0 } + 9 * (n.len() - if n.ends-with("v") { 2 } else { 1 }); let r = v.filter(k => k > float(x)).at(0, default: 1221); at(calc.min(float(x), r - w - 3), float(y), left-on(text(size: 7.4pt)[(fol. #n)])) }
+  for (x, y, c) in txt { at(x, y, left-on(text(size: 7.4pt, c))) }
   if lit != none { at(v.at(1) + 14, 806, left-on(text(size: 7.4pt, style: "italic", lit))) }
   at(v.at(0) + 10, 805, left-on(text(size: 11pt, style: "italic")[#no.]))
 })
@@ -38,18 +39,20 @@
   if parts.at(0) != [] { at(mid(0, 1), y0 + 30, small(s: 8.4pt, parts.at(0))); at(mid(1, 2), y0 + 30, small(s: 8.4pt, parts.at(1))) }
   for k in names { put(k) }
   for (y, c) in rems { at(2, y, block(width: (v.at(0) - 5) * u, text(size: 8.4pt, hyphenate: false, par(leading: .48em, c)))) }
-  let s(x0, y, x1, notes, words, e: false, b: false, a: ga) = {
+  let s(x0, y, x1, notes, words, e: false, b: false, a: ga, w: 11.5) = { // w: how far the words stand under the staff
     at(x0, y, staff((x1 - x0) * u, a * u, u, items(notes).map(((t, x)) => (t, x - x0)), end: e, bar: b))
-    let q = items(notes).filter(k => k.at(0).ends-with("8^")) // eighths with their stems upwards, joined in pairs
-    for k in range(0, q.len() - 1, step: 2) {
-      let p = (q.at(k), q.at(k + 1)).map(((t, x)) => (x * u + .34 * a * u, (y + (4 - deg.at(t.slice(0, -2)) / 2 - 2.2) * a) * u))
-      place(top + left, line(start: p.at(0), end: p.at(1), stroke: .5 * a * u))
+    let l = items(notes); let k = 0 // eighths: joined in pairs, a single one with a tail
+    while k < l.len() {
+      let t = l.at(k).at(0); if not (t.ends-with("8") or t.ends-with("8^")) { k += 1; continue }
+      let up = t.ends-with("^"); let end((t, x)) = ((x + .34 * a) * u, (y + (4 - deg.at(t.trim("^").slice(0, -1)) / 2 + if up { -2.2 } else { 2.2 }) * a) * u)
+      if k + 1 < l.len() and l.at(k + 1).at(0).ends-with(if up { "8^" } else { "8" }) { place(top + left, line(start: end(l.at(k)), end: end(l.at(k + 1)), stroke: .5 * a * u)); k += 2 }
+      else { let p = end(l.at(k)); place(top + left, dx: p.at(0), dy: p.at(1), line(end: (.75 * a * u, if up { .9 } else { -.9 } * a * u), stroke: .2 * a * u)); k += 1 }
     }
     context { let r = 0 // a syllable that would run into the one before it moves a little to the right
       for (t, x) in items(words) { let c = text(size: 5.9pt, lang: "ru", style: "italic", hyphenate: false, t.replace("_", " ")); let x = calc.max(x, r); r = x + measure(c).width / u + if t.match(regex("^[-–—]+$")) != none or t.match(regex("[-–—]$")) != none { 1 } else { 4 }
-        at(x, y + 4 * a + 11.5, left-on(c)) } }
+        at(x, y + 4 * a + w, left-on(c)) } }
   }
-  let n(x, y, c) = at(x - 64, y, box(width: 60 * u, height: 0pt, align(right + horizon, text(size: 6.8pt, style: "italic", c)))) // x: its right edge
+  let n(x, y, c, s: 6.8pt) = at(x - 64, y, box(width: 60 * u, height: 0pt, align(right + horizon, text(size: s, style: "italic", c)))) // x: its right edge
   let h(x, y, c, s: 7.4pt) = context { let w = v.at(4) - 3 - x; let b = text(size: s, c); let k = calc.min(1, w * u / measure(b).width); at(x, y, left-on(text(size: s * k, c))) }
   body(s, n, h)
 })
