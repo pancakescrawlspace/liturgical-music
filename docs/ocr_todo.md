@@ -42,7 +42,7 @@ Chosen 2027-01-01. In the suggested order:
 
 - [ ] Voznesensky, *Осмогласные роспевы трех последних веков* (*The Eight-Tone Chants of the Last Three Centuries*); part I (Kievan) is [done](../translations/voznesensky_osmoglasie_translation/osmoglasie1_en.pdf).
   - [x] [Part II, Bulgarian chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-2/), Kiev 1891, 96 pp.: [done](../translations/voznesensky_osmoglasie2_translation/osmoglasie2_en.pdf).
-  - [ ] [Part III, Greek chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/), Kiev 1893, 115 pp.
+  - [x] [Part III, Greek chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/), Kiev 1893, 115 pp.: [done](../translations/voznesensky_osmoglasie3_translation/osmoglasie3_en.pdf).
   - [ ] Part IV, *Образцы осмогласия* (music examples to parts I–III), Riga 1893, 197 pp. (**G**). To find.
 - [x] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes: [done](../translations/metallov_osmoglasie_translation/osmoglasie_en.pdf).
 - [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. To find.

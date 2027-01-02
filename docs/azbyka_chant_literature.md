@@ -41,7 +41,7 @@ A suggested reading order for the theory behind the eight-tone system and the hi
 
   The Bulgarian chant of the troparia, kontakia and sessional hymns sung to «Бог Господь»: the Byzantine eight-tone theory applied to it, its kinds of melodic movement, its periods and lines and their variants, how the melody varies with the kind of chant, the tone, the kind of hymn and the place in the hymn, its rhythm, practical exercises, the lesser (daily) Bulgarian chant, and its origin. Compared: the only full treatment of Bulgarian chant on the site; the theory behind the «Бог Господь» melodies listed in vol. II, section IV of the translated book.
 
-- [— Ч. III](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/): Греческий роспев в России. Kiev 1893.
+- [— Ч. III](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/): Греческий роспев в России. Kiev 1893. English translation: [PDF](../translations/voznesensky_osmoglasie3_translation/osmoglasie3_en.pdf).
 
   The "Greek" chant brought to Russia in the 17th century (Deacon Meletius), analysed the same way: the Byzantine theory applied to it, the range and characteristic notes of each tone, lines and periods, melodic movement, rhythm, practical exercises, and a comparison with genuine Greek-Byzantine chant, with its merits and defects (§ 8). Compared: completes the trilogy with parts I–II; it is the Russian form of the chant that Voznesensky's 1898 book finds absent from the South-Western Irmologia.
 
