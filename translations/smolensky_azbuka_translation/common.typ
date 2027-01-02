@@ -36,7 +36,7 @@
   box(width: w * px * s, height: 0pt, place(top + left, dy: -(b - y) * px * s, image("img/" + name + ".svg", width: w * px * s, height: h * px * s)))
 }
 // a figure on the coordinates of the page: at(x, y, body), put(name)
-#let canvas(x0, y0, w, h, body, u: px) = block(width: w * u, height: h * u, above: 0pt, below: 0pt, breakable: false, body(
+#let canvas(x0, y0, w, h, body, u: px, above: 0pt, below: 0pt) = block(width: w * u, height: h * u, above: above, below: below, breakable: false, body(
   (x, y, c) => place(top + left, dx: (x - x0) * u, dy: (y - y0) * u, c),
   (name, dx: 0, dy: 0) => { let (x, y, w, h, b) = P.at(name); place(top + left, dx: (x + dx - x0) * u, dy: (y + dy - y0) * u, image("img/" + name + ".svg", width: w * u, height: h * u)) },
 ))
@@ -107,8 +107,9 @@
   for (t, nx) in l { note(t, (nx - x) * px, a * px) }
   // eighths come in pairs, joined by a stroke
   let e = l.filter(q => q.at(0).ends-with("8"))
-  for k in range(0, e.len() - 1, step: 2) {
-    let (p, q) = (e.at(k), e.at(k + 1)); let d = calc.min(..(p, q).map(r => deg.at(r.at(0).slice(0, -1)))) - beam
+  for k in range(0, e.len() - 1, step: 2) { // beam: how far below the lower head; a list, where the pairs differ
+    let b = if type(beam) == array { beam.at(calc.quo(k, 2)) } else { beam }
+    let (p, q) = (e.at(k), e.at(k + 1)); let d = calc.min(..(p, q).map(r => deg.at(r.at(0).slice(0, -1)))) - b
     place(top + left, dx: (p.at(1) - x + .3 * a) * px, dy: (4 - d / 2) * a * px, line(length: (q.at(1) - p.at(1)) * px, stroke: .55 * a * px))
   }
 })
@@ -187,3 +188,10 @@
 }
 // a heading of the table: the original, and the translation beneath it; x its middle, y its top
 #let thead(at, x, y, o, e) = at(x, y, place(center + top, { set par(leading: .4em, first-line-indent: 0pt, justify: false); set align(center); text(size: 9.6pt, weight: "bold", ru(o)); linebreak(); text(size: 9pt, style: "italic", e) }))
+// the heading of a note to one of the articles, or lines: the original, and the translation after it
+#let art(o, e, f: none) = [*#ru(o)* (_#{e}_#if f != none [, #f]):]
+// a figure within a footnote, on lines of its own
+#let infn(c) = [#linebreak()#box({ set par(first-line-indent: 0pt); c })]
+// text in a figure: its first line at y, w pixels wide
+#let para(at, x, y, w, size: body-size, p: pitch, c) = at(x, y, block(width: w * px, { set text(size: size); set par(first-line-indent: 0pt, leading: lead(size, p)); c }))
+#let lbl(at, x, y, c, size: body-size) = at(x, y, left-on(text(size: size, c)))

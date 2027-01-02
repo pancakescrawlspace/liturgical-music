@@ -68,4 +68,6 @@
 #include "notes1.typ"
 #include "notes2.typ"
 #include "notes3.typ"
+
+#include "notes4.typ"
 #include "table1.typ"
