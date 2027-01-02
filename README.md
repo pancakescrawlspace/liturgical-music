@@ -52,8 +52,9 @@ of a score video.
   - Fr. S. Protopopov, *On the Artistic Element in Orthodox Church Singing*
     (1901), in `translations/protopopov_translation/`;
   - I. Voznesensky, *The Eight-Tone Chants of the Last Three Centuries of the
-    Orthodox Russian Church*, part I, Kievan chant (1888), in
-    `translations/voznesensky_osmoglasie_translation/`;
+    Orthodox Russian Church*: part I, Kievan chant (1888), in
+    `translations/voznesensky_osmoglasie_translation/`, and part II, Bulgarian
+    chant (1891), in `translations/voznesensky_osmoglasie2_translation/`;
   - Archpriest D. Razumovsky, *Church Singing in Russia* (1867–69), in
     `translations/razumovsky_translation/`;
   - I. Voznesensky, *On Church Singing in the Orthodox Graeco-Russian Church:
