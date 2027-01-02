@@ -16,7 +16,7 @@
 ]
 #let stitle(body) = text(weight: "bold", size: 11pt, hyphenate: false, body)
 
-#signpage(top: 4mm, spacing: 3.4mm)[#stitle[Staffless signs of Znamenny chant.#tr-fn[#ru[Безлинейные знаки знаменнаго роспѣва.] This table, in the print two pages inside the covers of the first issue, and the irmos and the table after it, inside those of the second, are the only specimens of this kind in the scan used here, which lacks the appendices (see the list at the end). The English glosses are the translation's.]]][
+#signpage(top: 4mm, spacing: 3.4mm)[#stitle[Staffless signs of Znamenny chant.#tr-fn[#ru[Безлинейные знаки знаменнаго роспѣва.] This table, in the print two pages inside the covers of the first issue, and the irmos and the table after it, inside those of the second, are small specimens; the full azbuka is Appendix~I (p.~#pr(267)). The English glosses are the translation's.]]][
   #sign([Stopitsa, "little foot"], "Стопица", "zt1", 210)
   #sign([Chelyustka, "little jaw"], "Челюстка", "zt2", 210)
   #sign([Perevodka, "carrying over"], "Переводка", "zt3", 196)
@@ -105,16 +105,16 @@
 #[
   #set par(first-line-indent: 0pt, justify: false)
   #v(34mm)
-  #align(center, text(size: 17pt, tracking: 0.22em)[APPENDICES:#tr-fn[#ru[Приложенія.] They made up the greater part of the third and last issue of the book (1869, pp.~259–368). The scan used for this translation ends with this list and has not the appendices themselves.]])
+  #align(center, text(size: 17pt, tracking: 0.22em)[APPENDICES:#tr-fn[#ru[Приложенія.] They make up the greater part of the third and last issue of the book (1869, pp.~259–368).]])
   #v(4mm)
   #align(center, image("img/wave.png", width: 12mm))
   #v(9mm)
   #let A(num, body) = grid(columns: (11mm, 1fr), column-gutter: 2.4mm, row-gutter: 0pt, align(right)[#num.], par(hanging-indent: 6mm, body))
   #set block(spacing: 4mm)
-  #A("I")[The azbuka of the stolp, staffless, signs of Znamenny chant (p.~269).]
-  #A("II")[The kokizy of Znamenny chant (p.~289).]
-  #A("III")[The fitnik of Znamenny chant (p.~305).]
-  #A("IV")[Specimens of singing from the staffless signs of Znamenny chant (pp.~322–323).]
-  #A("V")[The azbuka of the demestvennoe znamya (p.~325).]
-  #A("VI")[A specimen of singing from the staffless demestvenny signs (p.~365).]
+  #A("I")[The azbuka of the stolp, staffless, signs of Znamenny chant (p.~#pr(269)).]
+  #A("II")[The kokizy of Znamenny chant (p.~#pr(289)).]
+  #A("III")[The fitnik of Znamenny chant (p.~#pr(305)).]
+  #A("IV")[Specimens of singing from the staffless signs of Znamenny chant (pp.~#pr(322)–#pr(323)).]
+  #A("V")[The azbuka of the demestvennoe znamya (p.~#pr(325)).]
+  #A("VI")[A specimen of singing from the staffless demestvenny signs (p.~#pr(365)).]
 ]

@@ -96,8 +96,8 @@
 #nohead
 #[
   #set text(size: 9.2pt)
-  #set par(leading: lead(9.2pt, 11.1pt), spacing: lead(9.2pt, 11.1pt))
-  #v(-4mm)
+  #set par(leading: lead(9.2pt, 10.9pt), spacing: lead(9.2pt, 10.9pt))
+  #v(-6mm)
   #align(center, text(font: condensed, weight: "medium", size: 11pt)[Note on this translation])
   #v(1.5mm)
   Archpriest Dimitry Vasilievich Razumovsky (1818–1889) came of a family of clergy in the province of Tula. He studied at the Kiev Theological Academy, taught physics, mathematics and Hebrew at the Bethany Seminary, and served in Moscow from 1850 to the end of his life. In 1866 the Moscow Conservatory opened the first chair of the history of church singing in Russia, and gave it to him. _Church Singing in Russia_ grew out of his lessons there, and came out in three issues: pp.~1–136 in 1867, pp.~137–258 in 1868, and the contents and appendices in 1869. It was the first full history of the subject, and those who wrote after him, Voznesensky, Metallov and others, build on it.
@@ -112,7 +112,9 @@
 
   _Music._ The staves and neumes are taken from the print, with their Russian text; only the headings and captions are in English. The colours, red and black, are those of the print. In the tables of the tones F (final) and D (dominant) stand for the #ru[К] and #ru[Г] of the print.
 
-  _What is missing._ The scan used here lacks the six appendices (pp.~269–368); only their list can be given. Where a broken letter or figure could not be made out with certainty, a note says so. Small misprints are corrected silently, plain mistakes of fact in a note.
+  _The appendices_ (pp.~267–368) come from another scan, as the first lacks them. Specks have been cleaned away, and faded staff lines drawn again where a trace of them is left. The Russian name of each sign stands with the English.
+
+  _Corrections._ Where a broken letter or figure could not be made out with certainty, a note says so. Small misprints are corrected silently, mistakes of fact in a note.
 ]
 #pagebreak()
 
