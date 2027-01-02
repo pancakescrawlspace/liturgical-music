@@ -40,12 +40,12 @@
   for k in names { put(k) }
   for (y, c) in rems { at(2, y, block(width: (v.at(0) - 5) * u, text(size: 8.4pt, hyphenate: false, par(leading: .48em, c)))) }
   let s(x0, y, x1, notes, words, e: false, b: false, a: ga, w: 11.5) = { // w: how far the words stand under the staff
-    at(x0, y, staff((x1 - x0) * u, a * u, u, items(notes).map(((t, x)) => (t, x - x0)), end: e, bar: b))
-    let l = items(notes); let k = 0 // eighths: joined in pairs, a single one with a tail
+    at(x0, y, staff((x1 - x0) * u, a * u, u, items(notes).map(((t, x)) => (t.trim("~"), x - x0)), end: e, bar: b))
+    let l = items(notes); let k = 0 // eighths: joined in pairs, a single one ("e8" between other notes, or "e8~") with a tail
     while k < l.len() {
-      let t = l.at(k).at(0); if not (t.ends-with("8") or t.ends-with("8^")) { k += 1; continue }
-      let up = t.ends-with("^"); let end((t, x)) = ((x + .34 * a) * u, (y + (4 - deg.at(t.trim("^").slice(0, -1)) / 2 + if up { -2.2 } else { 2.2 }) * a) * u)
-      if k + 1 < l.len() and l.at(k + 1).at(0).ends-with(if up { "8^" } else { "8" }) { place(top + left, line(start: end(l.at(k)), end: end(l.at(k + 1)), stroke: .5 * a * u)); k += 2 }
+      let t = l.at(k).at(0); if not t.contains("8") { k += 1; continue }
+      let up = t.ends-with("^"); let end((t, x)) = ((x + .34 * a) * u, (y + (4 - deg.at(t.slice(0, t.position("8"))) / 2 + if up { -2.2 } else { 2.2 }) * a) * u)
+      if k + 1 < l.len() and not t.ends-with("~") and l.at(k + 1).at(0).ends-with(if up { "8^" } else { "8" }) { place(top + left, line(start: end(l.at(k)), end: end(l.at(k + 1)), stroke: .5 * a * u)); k += 2 }
       else { let p = end(l.at(k)); place(top + left, dx: p.at(0), dy: p.at(1), line(end: (.75 * a * u, if up { .9 } else { -.9 } * a * u), stroke: .2 * a * u)); k += 1 }
     }
     context { let r = 0 // a syllable that would run into the one before it moves a little to the right
