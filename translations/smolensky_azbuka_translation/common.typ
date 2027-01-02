@@ -71,6 +71,7 @@
 #let note(t, x, a) = {
   if t == "|" { place(top + left, dx: x, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .26 * a)); return }
   if t == "flat" { place(top + left, dx: x - .1 * a, dy: -a, flat-sign(a)); return }
+  if t.starts-with("*") { place(top + left, dx: x - .14 * a, dy: (4 - deg.at(t.slice(1)) / 2) * a - .14 * a, circle(radius: .15 * a, fill: black)); return } // a dot after a note: "*e"
   if t.contains("/") { // two heads on one stem: "e/c"
     let (p, q) = t.split("/").map(k => (4 - deg.at(k) / 2) * a)
     for (i, y) in (p, q).enumerate() { place(top + left, dx: x - .12 * a + i * .24 * a, dy: y, polygon(fill: black, (-.4 * a, -.3 * a), (.4 * a, -.4 * a), (.4 * a, .2 * a), (-.4 * a, .32 * a))) }
@@ -83,7 +84,7 @@
   for k in range(2, -d + 1, step: 2) { place(top + left, dx: x - .75 * a, dy: (4 + k / 2) * a, line(length: 1.5 * a, stroke: .07 * a)) }
   if fl { place(top + left, dx: x - 1.5 * a, dy: y, flat-sign(a)) }
   if v == "." { place(top + left, dx: x, dy: y, polygon(fill: black, (-.4 * a, 0pt), (0pt, -.32 * a), (.4 * a, 0pt), (0pt, .32 * a))) }
-  else if v == "8" { sq(x, y, 4, a) }
+  else if v == "8" { sq(x, y, 4, a, up: up) }
   else { sq(x, y, int(v), a, up: up) }
 }
 #let staff-lines(w, a, bar: true, end: false, cl: true) = {

@@ -72,3 +72,6 @@
 #include "notes4.typ"
 #include "notes5.typ"
 #include "table1.typ"
+#include "table2.typ"
+#include "table3.typ"
+#include "table4.typ"

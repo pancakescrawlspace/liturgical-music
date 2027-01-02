@@ -301,7 +301,7 @@ The second rozvod of #g("n106-d", s: .88) (see #ru[«враги»], "the enemies
 
 The meaning of the strela kryzhevaya with an ottyazhka indicated above is kept in this rozvod also. (See also line No.~58.)
 
-#no(23) In this line the chashka is set out, by a lomka, with a skameitsa (see #ru[«возоп#emph[ій]»], "having cried out"), and the skameitsa is sung on one degree, wholly as above in line No.~14. The great pauk (which must stand here; cf.~all the other expositions) is set out in accordance with its napev in Tone~2. The marks in the rozvod of this line are given a soglasie lower.
+#no(23) In this line the chashka is set out, by a lomka, with a skameitsa (see #ru[«возоп#emph[ій]»], "cry out"), and the skameitsa is sung on one degree, wholly as above in line No.~14. The great pauk (which must stand here; cf.~all the other expositions) is set out in accordance with its napev in Tone~2. The marks in the rozvod of this line are given a soglasie lower.
 
 #no(24) This irmos is not met with in the Znamenny manuscripts; the rozvod of the truba (#ru[«Поя»], "singing") consists here of 4 degrees. The klyuch is interpreted in the rozvod by a dark statiya. The popevka "koleso" #g("n106-e", s: .88), consisting of a perevodka, a klyuch and a chelyustka (see above the note to No.~5, and lines Nos.~32 and 41), is performed here with the triplet _mi, fa, re_.
 

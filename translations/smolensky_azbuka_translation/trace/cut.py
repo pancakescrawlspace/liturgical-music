@@ -53,6 +53,10 @@ for l in open(here+'/pieces.txt'):
             ar=nd.sum(bk,lab,range(1,n+1))/K/K; bad=ar<float(o.get('m',0))
             if 'soft' in fl:
                 ed=set(np.unique(lab[:3]))|set(np.unique(lab[-3:])); sl_=nd.find_objects(lab)
+                for i,o_ in enumerate(sl_):   # bits of the rules, and the edge of the paper, at the sides
+                    h,w,l_,r_=o_[0].stop-o_[0].start,o_[1].stop-o_[1].start,o_[1].start,bk.shape[1]-o_[1].stop
+                    if min(l_,r_)<14*K and h>2.5*w and w<5*K and (min(l_,r_)<K or h>24*K) or r_<3*K and h>50*K or min(l_,r_)<16*K and h>100*K and w<25*K: bad[i]=True
+                    elif ar[i]<9 and not (lab[max(0,o_[0].start-22*K):o_[0].stop+22*K,max(0,o_[1].start-22*K):o_[1].stop+22*K]*(lab[max(0,o_[0].start-22*K):o_[0].stop+22*K,max(0,o_[1].start-22*K):o_[1].stop+22*K]!=i+1)).any(): bad[i]=True   # a speck by itself
                 bad|=np.array([(i in ed) and (sl_[i-1][0].stop-sl_[i-1][0].start)<9*K and ar[i-1]<22 for i in range(1,n+1)])
             bk&=~np.isin(lab,1+np.where(bad)[0])
     if 'ink' in fl: bk|=rd; rd[:]=False
