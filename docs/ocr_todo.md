@@ -7,7 +7,7 @@ Source: "azbyka" = scan or text on azbyka.ru; "to find" = not on azbyka.ru, no s
 ## Now
 
 - [x] Razumovsky, [Церковное пение в России](https://azbyka.ru/otechnik/Dimitrij_Razumovskij/tserkovnoe-penie-v-rossii/) (*Church Singing in Russia*), Moscow 1867–69. The main text, pp. 1–263: [done](../translations/razumovsky_translation/razumovsky_en.pdf).
-- [ ] Find a complete copy of its third part («Выпускъ третій и послѣдній», 1869). The scan on azbyka.ru lacks the appendices, roughly pp. 265–365: the azbuka of the Znamenny neumes, the kokizy, the fitnik, the azbuka of the demestvenny neumes, and the examples of singing from both.
+- [ ] The six appendices of the same book (1869, pp. 267–368), which the scan on azbyka.ru lacks: the azbuka of the Znamenny neumes, the kokizy, the fitnik, an example of singing from them, the azbuka of the demestvenny neumes, and an example. Found 2027-01-02, complete, in the library of the Moscow regents' seminary ([«Церковное пение в России»](https://seminaria.ru/razumovskiy-d-v-prot-tserkovnoye-peniye-v-rossii)), to be added to the translation. Nearly all neumes and square notes, with very little text. The links on that site lead to an empty server (2027-01-02); the Internet Archive has the files: put `https://web.archive.org/web/2022id_/` before the address, and if a file comes down cut off at 1 MB, try another year.
 
 ## Next
 
@@ -35,8 +35,8 @@ Chosen 2027-01-01. In the suggested order:
 
 - [ ] Preobrazhensky, *Культовая музыка в России* (*Cult Music in Russia*), Leningrad 1924, 123 pp. **G**: "very vividly written", without references; the 19th century to 1917 is the fullest part. To find.
 - [ ] Metallov, *Богослужебное пение русской церкви в период домонгольский* (*The Liturgical Singing of the Russian Church in the Pre-Mongol Period*), Moscow 1912, 349 pp. and 12 plates. **G**: "a serious work of scholarly research". To find.
-- [ ] Allemanov, *Курс истории русского церковного пения* (*A Course in the History of Russian Church Singing*), Moscow 1912–14, 107 + 192 pp. **G**: a textbook and compilation, but one that also treats the musical structure of the hymns. To find.
-- [ ] Undolsky, *Замечания для истории церковного пения в России* (*Notes for the History of Church Singing in Russia*), Moscow 1846, 46 pp. **G**: "a very valuable collection of materials", used by Razumovsky and Metallov. To find.
+- [ ] Allemanov, *Курс истории русского церковного пения* (*A Course in the History of Russian Church Singing*), Moscow 1912–14, 107 + 192 pp. **G**: a textbook and compilation, but one that also treats the musical structure of the hymns. [Part I](https://seminaria.ru/prot-dimitriy-allemanov-kurs-istorii-russkogo-tserkovnogo-peniya), the singing of the universal Church, 107 pp., found 2027-01-02; part II to find.
+- [ ] Undolsky, *Замечания для истории церковного пения в России* (*Notes for the History of Church Singing in Russia*), Moscow 1846, 46 pp. **G**: "a very valuable collection of materials", used by Razumovsky and Metallov. Listed section by section [here](https://seminaria.ru/undolskiy-v-zamechaniya-dlya-istorii-tserkovnogo-peniya-v-rossii) (2027-01-02); to be checked.
 
 ### The eight tones and the chants
 
@@ -45,12 +45,12 @@ Chosen 2027-01-01. In the suggested order:
   - [x] [Part III, Greek chant](https://azbyka.ru/otechnik/Ioann_Voznesenskij/osmoglasnye-rospevy-treh-poslednih-vekov-pravoslavnoj-russkoj-tserkvi-chast-3/), Kiev 1893, 115 pp.: [done](../translations/voznesensky_osmoglasie3_translation/osmoglasie3_en.pdf).
   - [ ] Part IV, *Образцы осмогласия* (music examples to parts I–III), Riga 1893, 197 pp. (**G**). To find.
 - [x] Metallov, [Осмогласие знаменного роспева](https://azbyka.ru/kliros/wp-content/uploads/2022/09/prot_vasiliy_metallov_osmoglasie_znamennogo_r.pdf) (*The Eight Tones of Znamenny Chant*), Moscow 1899, 92 pp. **G**: "a fundamental work, unique of its kind"; 283 popevki by tone, in square notes: [done](../translations/metallov_osmoglasie_translation/osmoglasie_en.pdf).
-- [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. To find.
+- [ ] Razumovsky, *Теория и практика церковного пения* (*Theory and Practice of Church Singing*), Moscow 1886, 172 pp. **G**: a practical textbook of the singing in the Synodal books. Listed section by section [here](https://seminaria.ru/razumovskiy-d-v-prot-bogosluzhebnoye-peniye-pravoslavnoy-greko-rossiyskoy-tserkvi-m-1886) (2027-01-02): theory (scale, tones, rhythm, harmonisation), then practice, book by book and chant by chant. The link to the section on the books is broken; the rest is to be checked. It belongs with [the texts in the chant books](chant_book_texts.md).
 - [ ] Arnold, [Гармонизация древнерусского церковного пения](https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/garmonizatsija-drevnerusskogo-tserkovnogo-penija-po-ellinskoj-i-vizantijskoj-teorii-i-akusticheskomu-analizu/) (*The Harmonisation of Old Russian Church Singing*), Moscow 1886, about 270 pp. Very theoretical.
 
 ### Chant books
 
-Separate pieces and sections to transcribe, by service, with the books in order of importance: [chant books to transcribe](transcription_todo.md).
+Separate pieces and sections to transcribe, by service, with the books in order of importance: [chant books to transcribe](transcription_todo.md). Their prefaces and chapters of instruction, to collect in one translation: [the texts in the chant books](chant_book_texts.md).
 
 - [ ] [«Спутник псаломщика»](http://quadratum.glagol-verbum.com/biblioteka/Спутник%20псаломщика.pdf) (*The Psalm-reader's Companion*), 2nd ed., St Petersburg 1914, and [3rd ed.](https://minei.ru/djvu/sputnik_ps.djvu), Petrograd 1916, 656 pp., nearly all music in square notes. To transcribe, preferably from the third, with the music as cropped images: [contents and plan](sputnik_psalomshchika_1914.md).
 

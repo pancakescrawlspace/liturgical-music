@@ -1,0 +1,37 @@
+# The texts in the chant books
+
+The old chant books are nearly all music, but several have a preface, an introduction or a chapter of instruction. This is a plan to collect those texts in one English edition, compiled 2027-01-02. Only books in the public domain. The music itself is a separate matter: [chant books to transcribe](transcription_todo.md).
+
+Page numbers are PDF pages, with the printed pages in parentheses. When ecmr.fi is down, put `https://web.archive.org/web/2025id_/` before the link.
+
+## 1. How the chants were written down: the prefaces
+
+About 21 pages in all.
+
+- [ ] **Uspensky Cathedral, Moscow**, [«Собраніе церковныхъ пѣснопѣній напѣва Московскаго Большаго Успенскаго собора»](http://quadratum.glagol-verbum.com/biblioteka/Pesnopenia_Moskovskogo_Uspenskogo_Sobora.pdf), 1882: 4–5 (two small pages). The napev was written down because the singers who knew it were dying out; from the voice of Archpriest P. I. Vinogradov, who had served at the cathedral since 1847.
+- [ ] **The Moscow «Круг»**, [part I](http://quadratum.glagol-verbum.com/biblioteka/moscow_vsen.pdf), 1911: 3–6 (I–IV); [part II](http://quadratum.glagol-verbum.com/biblioteka/moscow_irm.pdf), 1910: 3–5 (I–III); [part IV](http://quadratum.glagol-verbum.com/biblioteka/moscow_lit.pdf), 1915: 3–8 (I–VI). The difference between *rospev*, common *napev* and local version; how the melodies were taken down from the psalm-readers and compared; dividing the text by its sense. Metallov was one of the editors of parts I and II.
+- [ ] **Valaam**, [Obikhod](https://ecmr.fi/Scanned_Chantbooks/ValObih1909C.pdf), 2nd ed., 1909: 2 (one page). Written down because the lead singers (головщики), who had sung it from memory for thirty or forty years, had died or grown too old to sing.
+- [ ] **The Kiev Caves Lavra**, Obikhod, [part I](https://ecmr.fi/Scanned_Chantbooks/KPLObih1.pdf), 1910: 7–10 (I–IV); the same preface stands in [part II](https://ecmr.fi/Scanned_Chantbooks/KPLObih2.pdf). The history of the Lavra's chant from its manuscript Irmologion of 1728, and its harmony, which the singers handed down by ear: the melody in the second tenor, the first tenor a third above it, the bass, and the alto.
+- [ ] **Solovki**, [Obikhod](https://ecmr.fi/Scanned_Chantbooks/SolovObihod1912.pdf), 1912: 3 (one page). Its sources, in manuscripts and in living use, and what is peculiar to Solovki.
+
+## 2. Instruction for singers and readers
+
+- [ ] **«Спутникъ псаломщика»**, [2nd ed.](http://quadratum.glagol-verbum.com/biblioteka/Спутник%20псаломщика.pdf), 1914: 3–6, the preface and Archbishop Arseny's resolution; 8–23 (7–22), the introduction: I. The eight tones, II. The chants, III. What is wrong with kliros singing, IV. The singing congresses; 578–581, recommended books and notes on the order of the services. Also the short notes before each tone. See [its contents](sputnik_psalomshchika_1914.md).
+- [ ] **D. N. Solovyov**, «Краткое руководство къ первоначальному изученію церковнаго пѣнія по квадратной нотѣ» (*A Short Guide to the First Study of Church Singing from Square Notes*), 10th ed., St Petersburg 1898: [part 1](http://quadratum.glagol-verbum.com/biblioteka/part_01.pdf), 10 pages, nearly all text: the notation, the scale, and the order of the melodic lines in each tone; notes under the exercises in parts [2](http://quadratum.glagol-verbum.com/biblioteka/part_02.pdf) and [3](http://quadratum.glagol-verbum.com/biblioteka/part_03.pdf).
+- [ ] **N. M. Potulov**, [«Руководство къ практическому изученію древняго богослужебнаго пѣнія Православной Россійской Церкви»](http://quadratum.glagol-verbum.com/biblioteka/Потулов%20Руководство.pdf) (*A Guide to the Practical Study of the Ancient Liturgical Singing of the Orthodox Russian Church*), 4th ed., Moscow 1888, 462 pp. Part I, 3–33 and 42: the notation and how to practise. Part II, 60–111 (61–112), with many music examples: I. the kinds of hymns and their names; II. the napevy and the differences between them, tone by tone; III. how they are sung and used now; IV. how to learn them, with closing words on singing as prayer. The fullest of these texts.
+- [ ] **Evfimy Bogdanov**, [«Пособіе къ церковному чтенію»](http://quadratum.glagol-verbum.com/biblioteka/Posobie_k_tserkovnomu_chteniyu.pdf) (*An Aid to Church Reading*), Moscow 1891, 25 double pages, about half of it music: how psalms, stichera, the Epistle, the Gospel and the exclamations are chanted, as the compilers heard it in Novgorod, St Petersburg, Vladimir, Kiev and Pochaev.
+
+## Without texts
+
+Looked through; they have only title pages, tables of contents and rubrics: the «Круг», part III; the Court Obikhod (Bakhmetev 1869, and 1914); the Synodal Obikhods of 1809 (which opens with an *azbuka*, a few pages of solfège exercises), 1860 and 1909; the Synodal [Irmologion](http://quadratum.glagol-verbum.com/biblioteka/irmology.pdf) of 1890, the Octoechos, Feasts and Triodion; the «Учебный обиход»; Dranitsyn's Nizhny Novgorod collection; the Valaam collection of 1902; Metallov's *Singing at the All-Night Vigil*, 1898 (one short notice).
+
+## To find
+
+Often cited, and searched for on 2027-01-02 in the web, in the lists of the «Глаголь» library and seminaria.ru, and at IMSLP and the choir sites.
+
+- [ ] **Kastalsky**, «Практическое руководство къ выразительному пѣнію стихиръ при помощи различныхъ гармонизацій» (*A Practical Guide to the Expressive Singing of Stichera by Means of Various Harmonisations*), Moscow: Jurgenson, 1909. How to choose the harmony of a tone by the sense of the text; «Господи, воззвахъ» in four versions. No scan found. A new edition of 60 pages, Moscow 2005 (Живоносный Источник, for the Moscow Orthodox Regents' Courses), is [sold](https://slovo.net.ru/book/29926/) [in](https://lbspring.com/product/119-kastalskiy-a-d-prakticheskoe-rukovodstvo-k-vyrazitelnomu-peniyu-stihir-pri-pomoschi-razlichnyh-garmonizatsiy) [shops](https://zyorna.ru/catalog/item/prakticheskoe-rukovodstvo-k-vyrazitelnomu-peniyu-stihir-pri-pomoshi-razlichnyh-garmonizacij-80715). Its text is said to follow the original, with changes in the music examples only.
+- [ ] **Allemanov**, «Теорія и практика церковнаго осмогласія обычнаго напѣва» (*Theory and Practice of the Church's Eight Tones in the Common Napev*), the appendix to his «Пѣснопѣнія годового круга богослуженій обычнаго напѣва», Moscow 1907; 2nd ed. Petrograd 1915. No scan found. His views on the eight tones can be read meanwhile in his [*Course in the History of Russian Church Singing*](https://seminaria.ru/prot-dimitriy-allemanov-kurs-istorii-russkogo-tserkovnogo-peniya), part I, ch. 4, which has been found: see [books to digitise](ocr_todo.md).
+- [ ] **«Церковно-пѣвческій сборникъ»** of the Synod's School Council: [vol. 1, the Vigil, 1898](https://seminaria.ru/tserkovno-pevcheskiy-sbornik-t-1-vsenoshchnoye-bdeniye-spb-1898), and [the festal antiphons, 3rd ed., 1903](https://seminaria.ru/tserkovno-pevcheskiy-sbornik-antifony-prazdnichnyye-izd-3-ye-spb-1903), are listed piece by piece in the library of the Moscow regents' seminary, but the link to the preface of vol. 1 is broken. The preface is still to find. The links on that site lead to an empty server (2027-01-02); the Internet Archive has the files: put `https://web.archive.org/web/2022id_/` before the address, and if a file comes down cut off at 1 MB, try another year.
+- [ ] Lvov's Court Obikhod, 1848, and the «Кругъ простого церковнаго пѣнія», 1830
+- [ ] Turchaninov's collected works
+- [ ] Abramychev's collection of the common napev of the diocese of Vyatka

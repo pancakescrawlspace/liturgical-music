@@ -72,7 +72,7 @@ What a choir needs every Sunday.
 ## 6. Whole books
 
 - [ ] «Спутник псаломщика», with the music as cropped images: [contents and plan](sputnik_psalomshchika_1914.md). The one book here that is worth having complete, since it covers the whole year.
-- [ ] The prefaces to the «Круг», parts I, II and IV (4, 3 and 6 pages; Metallov was one of the editors of I and II), in English: on the difference between *rospev*, common *napev* and local version, on how the melodies were written down from the psalm-readers, and on dividing the text by its sense.
+- [ ] The prefaces and other texts of these books, in English, without the music: [the texts in the chant books](chant_book_texts.md).
 
 ## For comparison, when a piece calls for it
 

@@ -185,7 +185,8 @@ All four parts, found online on 2026-10-25: see "The Moscow diocese's
   [АЛЛЕМАНОВ](https://www.pravenc.ru/text/114702.html),
   [Издательства и издания духовно-музыкальные](https://www.pravenc.ru/text/293876.html)).
   Pravenc also mentions a 1928 lithograph and a 1914 Synodal-press printing
-  of the collection. No scan found.
+  of the collection. No scan found, also not in a second, wider search on
+  2027-01-02: see [the texts in the chant books](chant_book_texts.md).
 - **N. A. Potemkina, «Проблемы изучения полного круга песнопений
   современного церковного обихода на примере московской традиции»**,
   dissertation (кандидат искусствоведения, 17.00.02), Gnesin Academy
