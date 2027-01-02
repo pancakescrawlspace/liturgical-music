@@ -56,16 +56,14 @@
   #sub[Names of the znamya of one degree of the voice.]
   #v(1mm)
   #{
-    set par(leading: lead(11.6pt, 20.5pt))
     [Paraklit ¤, stopitsa ¤, kryuk ¤, – dark ¤, – bright ¤, thrice-bright ¤, bright with a _sorochya nozhka_#tr-fn[#sl[соро́чьѧ но́жка], "magpie's foot".] ¤, simple kryuk with a sorochya nozhka ¤. The same kryuki with _otyazhki_#tr-fn[#sl[ѿтѧ́жка], "a drawing out", "a lengthening".] ¤ ¤ ¤ ¤ ¤ ¤; zapyataya ¤, – with a small cross ¤.]
   }
 ]
 #pagebreak()
 // ---------------------------------------------------------------- 4
-#cu(4, (137, 1372), top: 215, fx: 250, fy: 1930)
-#en-page(4, pg: 8, size: 12pt, pitch: 21pt)[
-  #let sub = sub.with(above: 7mm, below: 5mm)
-  #set par(spacing: lead(12pt, 21pt))
+#cu(4, (137, 1372), close: .14, top: 235, fx: 250, fy: 1905)
+#en-page(4, pg: 8, size: 11.6pt, pitch: 15.6pt)[
+  #let sub = sub.with(above: 4.6mm, below: 3.2mm)
   #cont[Statii by their names, from the low concord, and with them the simple strela.#tr-fn[_Statiya_, "a standing"; _strela_, "arrow"; _zapyataya_, "comma"; "little cloud", #sl[ѡ҆́блачко].]]
 
   Statiya with a zapyataya and a small cross ¤, – with a small cross ¤, with a zapyataya ¤, – simple ¤, – dark ¤, simple strela ¤, bright statiya ¤, with a sorochya nozhka ¤, – dark with a little cloud ¤, – bright with a little cloud ¤.
@@ -82,10 +80,9 @@
 ]
 #pagebreak()
 // ---------------------------------------------------------------- 5
-#cu(5, (78, 1318), top: 155, fx: 1240, fy: 1875)
-#en-page(5, pg: 9, size: 12pt, pitch: 21pt)[
-  #let sub = sub.with(above: 7mm, below: 5mm)
-  #set par(spacing: lead(12pt, 21pt))
+#cu(5, (78, 1318), close: .12, top: 170, fx: 1240, fy: 1865)
+#en-page(5, pg: 9, size: 12pt, pitch: 16.6pt)[
+  #let sub = sub.with(above: 5.4mm, below: 3.6mm)
   #cont[– gromomrachnaya ¤, with a small cross: gromosvetlaya ¤, with a small cross: gromotresvetlaya ¤, – dark with a sorochya nozhka ¤, – gromomrachnaya ¤, crossed with a sorochya nozhka ¤.]
   #sub[Znamya of four degrees of the voice.]
   – Povodnaya with a sorochya nozhka ¤, bright ¤, – gromnaya ¤, gromosvetlaya ¤, gromomrachnaya ¤, with a small cross: gromosvetlaya ¤, gromomrachnaya with a small cross ¤.
@@ -103,7 +100,6 @@
 #cu(6, (130, 1368), top: 180, fx: 245, fy: 1882)
 #en-page(6, pg: 10, size: 12pt, pitch: 16pt)[
   #{
-    set par(leading: lead(12pt, 21pt))
     cont[– with a small cross ¤; kulizma: great ¤ ¤ ¤, – middle ¤ ¤ ¤; polkulizma: great ¤, – small ¤; palka#tr-fn[_Polkulizma_, "half-kulizma"; _palka_, "staff", _vzdernutaya_, "jerked up"; _klyuch_, "key"; _chelyustka_, "little jaw"; _dva v chelnu_, "two in a boat"; _tryasoglasnaya_ and _tryasostrelnaya_, "of the shaking voice" and "of the shaking strela"; _pauk_, "spider"; _duda_, "pipe"; _truba_, "trumpet"; _rog_, "horn"; _fita_, the letter ѳ; _mechik_, "little sword".] ¤, – vzdernutaya ¤, slow palka ¤; slow with a zapyataya ¤; chashka ¤; – full ¤; khamilo ¤, klyuch ¤, chelyustka ¤; dva v chelnu ¤, – with an otyazhka ¤; tryasoglasnaya ¤, tryasostrelnaya ¤; pauk: small ¤, – great ¤; duda ¤, truba ¤; rog ¤; fita ¤; mechik ¤.]
   }
   #v(3mm)
@@ -137,9 +133,9 @@
 ]
 #pagebreak()
 // ---------------------------------------------------------------- 9
-#cu(9, (82, 1322), fx: 1235, fy: 1845, extra: (put, z, word) => {
+#cu(9, (82, 1322), close: .06, open: ((360, 22), (430, 9), (530, 9), (624, 9), (718, 9), (825, 9)), fx: 1235, fy: 1845, extra: (put, z, word) => {
   signs-at(put, z, 362, ("ts", 1135), ("t", 1212), ("v", 1258), ("vt", 1330))
-  piece(put, z, "p13-tab")
+  for i in range(1, 7) { piece(put, z, "p13-r" + str(i), at: if i == 1 { 370 } else { auto }) }
   signs-at(put, z, 1572, ("xgn", 300), ("gn", 440), ("m", 530), ("gv", 612))
   for (x, t) in ((420, ","), (502, ","), (592, ","), (690, ".")) { put(x, 1572, box(text(fill: red, word(t, slav, 15pt)))) }
 })
@@ -153,7 +149,6 @@
   #head[Of the znamya set apart, of the first part, without tokens.]
   #v(2mm)
   #{
-    set par(leading: lead(12pt, 21pt))
     [Strela gromomrachnaya ¤, – with a small cross ¤, – with a little cloud ¤ ¤, – gromotresvetlaya ¤, – with a small cross ¤, – with a podchashie ¤ ¤; quick thrice-bright podchashie ¤; thrice-bright kryuk ¤, – with a podchashie ¤ are sung by the first informing part, at four marks of the concords, by degrees, in the low and the high tones, without change: #for m in ("xgn", "gn", "m", "gv") [#h(.4em)#box(g("m-" + m, s: .86)) ].]
   }
   #v(3mm)
@@ -173,7 +168,6 @@
     Tone 5, Ode 2: #inc[Вонми небо][Attend, O heaven].
 
     Tone 2, Ode 1: #inc[Шествуетъ морскую][He marches through the sea's].])[
-    #set par(leading: lead(11pt, 18.6pt))
     The simple stopitsa ¤ and these kryuki: ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ and the zapyataya ¤ are sung in all eight tones, with tokens or without tokens, high or low, with a change of voice; yet in the stepping of the voice they are of one degree, save in the first and the fifth tone. In the first and the fifth tone the bright kryuk in a certain litso (which we will indicate further on, in the singing) is sung on two degrees of the voice, with an intention of its own. But the quickness of this znamya and its slowness, and its very fineness in the tones, in singing and in measure, will be made known further on. And the zapyataya with a small cross is used at times in some litsa, at the beginning of the lowest concords, in place of the statiya with a small cross.
   ]
   #art(3, [Of the znamya of one degree: of the statii and their differences, and of the simple strela.])[
@@ -183,7 +177,7 @@
 #pagebreak()
 // ---------------------------------------------------------------- 11
 #odd(11, 65, top: 290, fy: 2000)
-#en-page(11, pg: 15, size: 11.8pt, pitch: 16.4pt)[
+#en-page(11, pg: 15, size: 11.6pt, pitch: 15.6pt)[
   #art(none, none, mar: [
     Tone 1, Ode 2: #inc[Видите видите][See, see].
 
@@ -241,7 +235,6 @@
   ]
   #art(7, [Of the znamya of three degrees of the voice, that is, of the strely in their various forms.], mar: [
     Tone 1, Ode 1: #inc[Фараона съ колесницами][Pharaoh with his chariots].])[
-    #set par(leading: lead(11.6pt, 20pt))
     The strely of three voices, in their various forms: ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤; and the same strely with otyazhki: ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤. They are sung on three degrees of the voice, from below upwards; but they differ in singing, and in the litsa, in all the tones. This fineness of the znamya will be shown further on, with explanation.
   ]
   #art(8, [Of the znamya of four degrees of the voice.])[
@@ -288,7 +281,6 @@
   ]
   #art(16, [Of the kulizmy, great and middle.], mar: [
     Tone 1, Ode 1: #inc[Столпомъ огненнымъ][By a pillar of fire].])[
-    #set par(leading: lead(11.4pt, 18pt))
     The great kulizma ¤ ¤ ¤ and the middle ¤ ¤ ¤ are sung in all eight tones, in the rozvody, variously, and this will appear further on in the description.
   ]
 ]
@@ -317,7 +309,7 @@
 #pagebreak()
 // ---------------------------------------------------------------- 17
 #odd(17, 70, top: 360, fy: 2065)
-#en-page(17, pg: 21, size: 11.8pt, pitch: 16.2pt)[
+#en-page(17, pg: 21, size: 11.6pt, pitch: 15.7pt)[
   #art(20, [Of the khamilo.], mar: [
     Tone 1, Ode 2: #inc[Вонми небо][Attend, O heaven].])[
     The khamilo ¤ is sung on two degrees, and in other places also on three degrees; in litsa and rozvody, over two syllables, in quick course. But in singing by degrees it has not one measure: for in all eight tones there are popevki and litsa, and in the litsa the measure and the concord and the rozvody are various: and of this khamilo and its differences it will be made clear further on, in the znamya of small division.
@@ -380,12 +372,12 @@
 #pagebreak()
 // ---------------------------------------------------------------- 20
 #let syl(put, word, y, conv, t) = { let w = t.split(" "); for i in range(0, w.len(), step: 2) { put(conv(float(w.at(i + 1))), y, box(word(w.at(i), slav, 13.2pt))) } }
-#even(20, 282, top: 290, fy: 1990, extra: (put, z, word) => {
+#even(20, 282, open: ((1200, 9), (1340, 9), (1480, 9), (1625, 9), (1765, 9), (1905, 9)), top: 290, fy: 1990, extra: (put, z, word) => {
   let u = U * z
   let st = .9pt
-  put(282, 1015, rect(width: 1240 * u, height: 927 * u, stroke: st))
-  put(290, 1023, rect(width: 1224 * u, height: 911 * u, stroke: .4pt))
-  put(902, 1023, line(angle: 90deg, length: 911 * u, stroke: (thickness: .5pt, dash: "dashed")))
+  put(282, 1015, rect(width: 1240 * u, height: (927 + 54) * u, stroke: st))
+  put(290, 1023, rect(width: 1224 * u, height: (911 + 54) * u, stroke: .4pt))
+  put(902, 1023, line(angle: 90deg, length: (911 + 54) * u, stroke: (thickness: .5pt, dash: "dashed")))
   put(600, 1060, place(center, box(word("Ча́сть а҃.", slav, 14pt))))
   put(1215, 1060, place(center, box(word("Часть в҃.", slav, 14pt))))
   for i in range(1, 7) { piece(put, z, "p24-a" + str(i), soft: true); piece(put, z, "p24-b" + str(i), soft: true) }
@@ -420,7 +412,7 @@
 
 #pagebreak()
 // ---------------------------------------------------------------- 21
-#odd(21, 90, top: 330, fy: 2025, extra: (put, z, word) => {
+#odd(21, 90, open: ((1005, 8), (1022, 13), (1126, 8), (1140, 13), (1242, 8), (1255, 13), (1360, 8), (1375, 13), (1475, 8)), top: 330, fy: 2025, extra: (put, z, word) => {
   for i in range(1, 6) { piece(put, z, "p25-e" + str(i), soft: true) }
   let c = x => (20 + x / 1.7) * 1.45
   for (y, t) in (
@@ -432,7 +424,6 @@
 })
 #en-page(21, pg: 25, size: 12pt, pitch: 17pt)[
   #art(none, [The measure of the znamya in the third part is this:], mar: [#v(9mm) See.])[
-    #set par(leading: lead(12pt, 19pt))
     Two stopitsy ¤ ¤, then, with tokens or without tokens, are in measure, in the swift running of the voice, equal to one kryuk ¤, of whatever kind the case may be. Two kryuki, in measure ¤ ¤, stand for one kryuk with an otyazhka ¤. And two kryuki with otyazhki ¤ ¤, in the drawing out of the voice, are in measure equal to the statii, or to the strela; in the highest and the lowest concords ¤ ¤ ¤ ¤ ¤ ¤ ¤ ¤, of whatever kind the case may be;
   ]
   #art(none, none, mar: [#v(2mm) Part 3. See.])[

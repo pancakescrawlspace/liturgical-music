@@ -214,12 +214,9 @@ _Of the podchashiya_#orig[О подчашіяхъ]. The podchashiya are sung fai
 
 "_Of the podchashiya tikhie_"#orig[О подчашіяхъ тихихъ], that is, properly speaking, of the kryuki with podchashiya, it need only be said that they are sung still more slowly than the "brisk"#orig[борзыя] podchashiya indicated above.
 
-#[
-#set par(leading: lead(body-size, 14.4pt), spacing: lead(body-size, 14.4pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[з҃]], [Note to article 7], f: [f.~13]) The strely indicated here are: the strela povodnaya#n[The strela povodnaya is found in Mezenets's lines Nos.~3, 28, 44 (twice), 75, 83; the same strela with the quiet mark #g("n85-x") is found in Nos.~15, 20, 55, 59; the same strela with a zaderzhka #g("n85-y") in Nos.~44, 72, 80.] #g("n85-a"), the strela svetlaya#n[The strela svetlaya is found in lines Nos.~2, 5, 19, 44 (twice), 53, 74, 75; and the strela svetlotikhaya #g("n85-z") in Nos.~6, 7, 9, 13, 51, 67, 70.] #g("n85-b"), the strela gromosvetlaya#n[The strela gromosvetlaya is found in lines Nos.~18, 20, 42, 46, 75.] #g("n85-c"), the strela gromosvetlaya tikhaya #g("n85-d"), the strela gromomrachnaya (or vozvodnaya)#n[The strela vozvodnaya is found in lines Nos.~60, 61 and 75 (twice).] #g("n85-e"), the strela gromotresvetlaya#n[The strela gromotresvetlaya is found in Nos.~20 and 79.] #g("n85-f"), the strela gromosvetlaya with a kryzh (or polukryzhevaya) #g("n85-g"), the strela gromomrachnaya with a kryzh #g("n85-h"), the strela gromotresvetlaya with a kryzh #g("n85-i"), the strela mrachnaya with a sor.~nozhka #g("n85-j"), the strela kryzhevaya with a sor.~nozhka #g("n85-k"). Mezenets's remark that "this fineness of the znamya will be shown further on, with explanation"#orig[сія тонкость знаменная послѣди изъяснительнѣ укажется] gives the singer a hope of understanding the fine rhythmic difference in the performance of these strely only after much practice.
 
 This difference may be defined, approximately, in this way: the simple strely, which have a statiya at the beginning, for example #g("n85-l"), and the thunderous strely, which have two zapyatye at the beginning, for example #g("n85-m"), have a rhythmic stress in the second part of their napev, but in the simple ones it is stronger and in the thunderous ones weaker, so that the first two notes (usually two quarters) serve as a melodic introduction to the third note, the main sound of these znamena and most often also the highest. For example:
-]
 #canvas(38, 890, 860, 160, (at, put) => {
   put("n85-1"); st(at, 40, 940.4, 855, 11.55, "e4@77 f4@92 g2@107 c4@166 d4@181 e4@196 d4@211 d4@271 e4@286 f2@300 d4@361 e4@377 f4@392 e4@407 e4@481 f4@496 g2@511 a.@527 a4@541 f4@616 e4@632 f2@646 f4@721 e4@736 f4@751 e4@766 d4@840 e4@856 f2@870")
   labs(at, 998, size: 7.4pt, (97, [strela \ svetlaya.]), (190, [strela \ poezdnaya.]), (286, [strela \ povodnaya.]), (388, [str.~povod- \ naya with \ podvertka.]), (508, [str.~povodnaya \ with sorochya \ nozhka.]), (628, [strela \ gromnaya.]), (740, [strela \ gromnaya with \ podvertka.]), (852, [strela \ gromo- \ mrachnaya.]))
@@ -404,10 +401,7 @@ The same kulizma, without the "very brisk"#orig[вельми борзаго] ros
 })
 #par(first-line-indent: 0pt)[(cf.~for example lines Nos.~44 and 12; see above the notes to the slozhitii).]
 
-#[
-#set par(leading: lead(body-size, 13.6pt), spacing: lead(body-size, 13.6pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[з҃і]], [Note to article 17], f: [f.~16]) The exceptions from the ordinary rospev of the middle polukulizma are found in lines Nos.~47 and 49. The ordinary rospev of the small polukulizma is the opposite of the middle one in its leading of the voice. The other expositions of the small polukulizma indicated in the lines may be found: in place of a strela svetlaya #g("n92-e"), in No.~43; in place of a strela kryzhevaya with an oblachko #g("n92-f"), in Nos.~18, 44 (#ru[«непри#emph[ча]стны»]) and No.~75 (#ru[«воспѣ#emph[ва]шеся»], "was sung"); the exposition which follows ("at first the voice is taken up", #ru[«напреди же вземлется»], and so on), in No.~57; in place of two quick podchashiya #g("n92-g"), in No.~4; in place of a slozhitiya with a podchashie, in No.~16; see another rospev in line No.~17.
-]
 #print-page(93)In the #ru[«Знаменія осмогл.~пѣнія»] (f.~18 and verso) almost all the lines indicated by Mezenets are adduced, but for the middle polukulizma and not for the small one. Here are the most interesting of these indications:#tr-fn[Tone~1, #ru[«Яко горнею глубиною»], "as with a lofty depth"; #ru[«Егоже»], "Whom"; 2, #ru[«Крещаема Зиждителя»], "the Maker being baptized"; 3, #ru[«Страстію Твоею, Христе»], "by Thy Passion, O Christ"; 4, #ru[«Вонми, небо»], "Attend, O heaven"; 5, #ru[«Водрузивый»], "Thou who didst set firm".]
 #canvas(38, 212, 855, 438, (at, put) => {
   at(60, 560, place[#marked("93a")[Cf.~line No.~16.]])
@@ -444,8 +438,6 @@ The remaining lines belong to the ordinary rospev of the middle polukulizma. The
 })
 #par(first-line-indent: 0pt)[(cf.~in the Octoechos with notes the 1st Sunday sticheron at "Lord, I have cried"#orig[Г.~возвахъ] of Tone~2; cf.~the #ru[«Кругъ»], f.~16; this line is called by a name of its own, "the kavychka with a bright rise"#orig[кавычка съ подъемомъ свѣтлымъ]).]
 
-#[
-#set par(leading: lead(body-size, 12.6pt), spacing: lead(body-size, 12.6pt))
 #print-page(94)#art([Примѣчаніе къ статьѣ #sl(size: 11pt)[и҃і]], [Note to article 18], f: [f.~16]) The most ordinary rospev of the palka is that on one degree, in the dark or the bright concord, in measure like a stopitsa or like a kryuk. Besides this meaning, however, other rospevy of the palka, of one degree of the voice and of two, are very frequent in the popevki. Of the rozvody indicated by Mezenets the following may be found in the lines: for example, like a stopitsa with an ochko, in lines Nos.~15, 27, 28, 36, 43, 45, 62; like a statiya, in No.~13; like a simple stopitsa, in Nos.~5, 10, 21, 44; like a kryuk, in Nos.~1, 3, 6, 17, 28, 42.
 
 The rozvod of the palka like a skameitsa is not shown by Mezenets in the lines, since it is very ordinary. For example, this rozvod is indicated in the #ru[«Знаменія осм.~пѣнія»] in this way:#tr-fn[#ru[«И дадите славу въ Немъ»], "and give glory therein".]
@@ -465,7 +457,6 @@ Worthy of remark is the use at the palka of the so-called cinnabar podvertka, wh
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[ѳ҃і]], [Note to article 19], f: [f.~16]) The quiet palka has a drawing-out on one degree a little longer than a kryuk, and is now set most often before a khamila. The quiet palka with a zapyataya is now out of use; it is not in Mezenets's lines, and I therefore cannot explain its meaning; judging, however, by Mezenets's explanations, the performance of this znamya may be supposed to be quiet, on one degree or two as occasion falls, and in the dark concord.
 
 The drawn-up palka#orig[палка воздернутая] is in use in two meanings: the first, in Tones 2 and 6 (before #g("n94-c") or #g("n94-d")\), for two podchashiya (for example in No.~20, #ru[«#emph[чер]мный»], "red"), and the second, for a kryuk with an ottyazhka (for example Nos.~28, 65, 66, 69, 75), in the litso "skachek sredny"#orig[скачекъ средній], "the middle leap": #g("n94-e")
-]
 #v(1.6mm)
 
 #print-page(95)#art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃]], [Note to article 20], f: [f.~17]) The khamila is not met with in Tones 3 and 7; in the others it has mostly the following rospevy (after a palka):
@@ -475,8 +466,6 @@ The drawn-up palka#orig[палка воздернутая] is in use in two mean
 })
 But this performance, especially in Tone~8, is not always kept.#tr-fn[In the first figure the third note stands a step lower in the print (_re_); corrected after the list of misprints at the end of the book.] Mezenets indicates this on purpose in line No.~81, where the khamila is sung as in Tones 1 and 5, and in No.~83 (#ru[«дѣвамъ»], "to the virgins"), with the rospev of Tones 2 and 6; in this same line (#ru[«чюжде»], "foreign") the khamila is set out rightly. All these cases belong alike to Tone~8. The chief meaning of this znamya consists in a deliberately unsymmetrical text, "over two syllables"#orig[надъ двѣма слогинями], like the rospev of the derbitsa and of the svyazni (see Nos.~21, 28, 59). In lines Nos.~67, 69, 70, 77, in which the variants of the so-called "nakidka"#orig[накидка] are set out, a popevka of Tones 4, 6 and 8, yet another reading of the khamila appears. The same unsymmetrical character, with a strong stress, belongs to this znamya in other litsa too, even when no syllable of the text falls upon its second part.
 
-#[
-#set par(leading: lead(body-size, 13.8pt), spacing: lead(body-size, 13.8pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃а]], [Note to article 21], f: [f.~17]) In the ancient Znamenny writing the chashki were far more in use and more varied. This znamya is met with, for example, in the Resurrection Irmologion in the following forms: #g("n95-c1"), #g("n95-c2"), #g("n95-c3"), #g("n95-c4")\; #g("n95-c5"), #g("n95-c6"). Of these forms there have remained only the simple (or small) chashka and the full chashka. The simple chashka is sung downwards on two degrees, and is set most often at the so-called "merezhi"#orig[мережи], "nets".
 
 For example the "merezha polnaya"#orig[мережа полная], "the full net", common to all the tones (see lines Nos.~14, the end of 20, 21, 28, 59, 83): #g("n95-m1") or: #g("n95-m2").
@@ -496,7 +485,6 @@ The use of the full chashka over a strela in place of a sorochya nozhka I have n
 #print-page(96)#art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃г]], [Note to article 23], f: [f.~17]) A rospev of the chelyustka of its own is indicated in line No.~73. On this joining of a slozhitiya with a zapyataya and a chelyustka see above, in the note to article~15. (See also the znamya No.~99.)
 
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃д]], [Note to article 24], f: [f.~18]) The dva v chelnu are sung briskly, and their quiet rospev depends on a holding-back on the last sound. To this znamya the mark #g("m-zz") is usually added. A meaning of this znamya on four voices is indicated in line No.~68, for a zmiitsa. In the #ru[«Знам.~осм.~п.»] (f.~20, lines 3, 6 and 7) the following examples are indicated of a rozvod of the dva v chelnu _with a lomka_, for a _small polukulizma_, and for the _slozhitiya with a zapyataya and a chashka_ which Mezenets indicates:#tr-fn[#ru[«Всякія скорби насъ измѣняющи»], "delivering us from every sorrow"; #ru[«Помилуй насъ»], "have mercy on us"; #ru[«Господь съ Тобою»], "the Lord is with Thee".]
-]
 #canvas(38, 352, 855, 290, (at, put) => {
   put("n96-1"); st(at, 169, 425.2, 625, 11.28, "f1@216 f2@288 g2@334 e2@393 g2@408 f1@440 f4@483 e4@499 g2@513 f2@557 f2@587 c4@632 d4@647 e2@662 d1@709 c1@754")
   syl(at, 496, "Всѧ@192 –@248 кі@278 –@307 ѧ@327 скорби@378 насъ@468 измѣ@551 –@598 нѧ@612 –@663 ю@699 –@718 щи.@728")
@@ -513,10 +501,7 @@ The other meanings of this same znamya, indicated in the same place (f.~21), are
   at(546, 857, left-on(nref("96a")))
 })
 
-#[
-#set par(leading: lead(body-size, 14.2pt), spacing: lead(body-size, 14.2pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃е]], [Note to article 25], f: [f.~18]) The tryasoglasnaya strela, or _tryaska_#orig[тряска], "the shake", is adduced in lines Nos.~30, 31, 34, 42, 43 and 74. This strela is not given tokens, for its rospev is always the same in its sounds, but it differs in speed, according to the marks #g("m-dash"), the quiet one, or #g("m-u"), the udarka (see the notes to lines Nos.~30, 42, 74). It deserves attention that the usual writing of the tryasoglasnaya in staff notes, with two eighths at the beginning, is hardly right, for the rhythmic stress on the first sound (#g("m-pt")\) must be somewhat prolonged in its sound, and the two notes that follow must be quick; in all the cases of the tryasoglasnaya Mezenets sets out this znamya at first by a _kryuk_ (with an otseka), and then by a slozhitiya. In the "grammars", by the way, it is said of this znamya: "the tryaska has in all the eight tones five and four degrees; the 1st and 2nd by an eighth, the 3rd, 4th and 5th by a quarter, thus: #g("n96-a")\; in four, only the last, the fourth, is for a kryuk: #g("n96-b")\; and when there is at the tryaska a quiet mark #g("m-dash"), then thus: #g("n96-c")\; in this form it is in Tone~3. It falls in Tones 1, 5, 7 #print-page("96¹")on five degrees, the fifth in measure like a statiya, so: #g("n961-a") and so: #g("n961-b")."#orig-fn[тряска имѣетъ во всѣхъ осми гласѣхъ пять и четыре степени; а~в по осмой, г~д~е по четверти, сице …; въ четыре же – точію послѣдняя, четвертая, за крюкъ: …; а когда у тряски тихая – то сице: … – симъ видомъ бываетъ въ г гласѣ. Прилучается въ а, е, з гласахъ въ пять степеней, мѣрою пятая за статію, тако: … и тако: …] Mezenets indicates the brisk performance of the tryaska in line No.~43, calling its rospev in this place "its own rozvod"#orig[своимъ розводомъ]. D.~V.~Razumovsky (#ru[«Церк.~П.~въ Россіи»], p.~291, the 4th litso from above) indicates one litso more with a tryaska:
-]
 #canvas(38, 240, 855, 146, (at, put) => {
   lbl(at, 322, 290, [or:]); lbl(at, 576, 290, [or:])
   put("n961-1"); st(at, 83, 314.7, 255, 11.28, "a1@147 g1@190 a4@234 g4@249 f4@263 g1@295")
@@ -526,10 +511,7 @@ The other meanings of this same znamya, indicated in the same place (f.~21), are
 })
 In Mezenets's lines this litso is not met with. The rospev of the tryasoglasnaya with a podvertka (see the znamya No.~103) may be seen in the 2nd verse of the irmos #ru[«Христосъ раждается»], "Christ is born", set out below, and in line No.~83 (see #ru[«странно»], "strange").
 
-#[
-#set par(leading: lead(body-size, 13.4pt), spacing: lead(body-size, 13.4pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃ѕ]], [Note to article 26], f: [f.~18]) The pauki#n[D.~V.~Razumovsky considers that the names of the znamena kulizma, khamila, kryuk, pauk and others, in spite of the names of the latter being, as it seems, purely Russian, come from the corresponding names of Greek znamena (see the paper read at the Archaeological Congress of 1871, in Moscow, p.~11). I may add that, although these names really are taken from the Greek notation, the very figures of these znamena are not like ours among the Greeks. For example, the khamila among us is #g("n961-k"), but among the Greeks #g("n961-r"), and so on.] differ by the statiya that goes before the simple pauk #g("n961-p")\; the meanings of the simple pauk are indicated by Mezenets in lines Nos.~10, 23, 25, 29, 43, 49, 50, 57, for Tones 1, 2, 4, 5, and of the great pauk #g("n961-q"), for Tones 2 and 6, in lines Nos.~38 and 39. These meanings are the following:
-]
 #canvas(38, 600, 855, 134, (at, put) => {
   put("n961-2"); st(at, 84, 661.0, 788, 12.28, "e4@145 f4@159 g2@174 f2@188 e2@204 |@248 e4@295 f4@310 g2@325 f1@342 |@385 e4@431 f4@446 g2@461 f4@476 e4@492 d2@505 |@551 d4@597 e4@612 f2@626 e2@642 d2@656 |@702 c4@747 d4@762 e4@778 d4@792 c2@821 d1@839")
   labs(at, 718, size: 9.4pt, (169, [Tone 1.]), (319, [Tone 2.]), (466, [Tone 4.]), (621, [Tone 5.]), (789, [Tones 2 and 6.]))
@@ -539,10 +521,7 @@ Besides this, the difference in the rospev of the pauk in Christianin's and in t
   put("n961-3"); st(at, 261, 932.2, 255, 11.52, "c2@327 B.@344 B4@357 c4@388 d4@403 e4@419 d4@434 c2@463 d1@480")
 })
 
-#[
-#set par(leading: lead(body-size, 13pt), spacing: lead(body-size, 13pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃з]], [Note to article 27], f: [f.~18]) The tryasostrelnaya strela is met with most often in the sequence: #g("n961-t"). In the #ru[«Знаменія осмогл.~пѣнія»] (f.~17) there is indicated, besides this znamya, also an example of a tryasostrelnaya with an oblachko:#tr-fn[#ru[«Небеса звѣзду»], "the heavens, a star"; #ru[«И подаде мирови»], "and gave to the world".]
-]
 #canvas(38, 134, 855, 142, (at, put) => {
   put("n962-1"); st(at, 41, 199.8, 855, 11.65, "e2@107 e4@153 d4@168 f4@213 g1@229 f4@287 f.@304 e/c@318 d4@333 c4@349 d4@363 e1@380 d1@425 |@454 f2@484 f4@545 d4@559 e4@590 f4@604 g2@635 f4@680 g4@696 a1@728 g1@758 a8@799 g8@815 f4@831 g2@846 a4@861 g4@876", beam: 2.6)
   syl(at, 270, "Не@89 –@128 бе@148 –@182 са@204 звѣ@270 —@346 здꙋ.@411 И@480 по@536 –@574 да@586 –@612 де@629 ми@672 –@718 ро@746 –@774 ви.@797")
@@ -556,10 +535,7 @@ Besides this, the difference in the rospev of the pauk in Christianin's and in t
 
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[к҃ѳ]], [Note to article 29], f: [f.~19]) The truba is adduced in Mezenets in lines Nos.~19, 24 and 66.
 
-#[
-#set par(leading: lead(body-size, 13.8pt), spacing: lead(body-size, 13.8pt))
 #art([Примѣчаніе къ статьѣ #sl(size: 11pt)[л҃]], [Note to article 30], f: [f.~19]) The mechik, according to the indications in the "singing grammars", has in itself five degrees and four; if five, then the first two (which make up the meaning of the "mechik" proper) are sung very briskly, and three simply briskly: #g("n962-b")\; and if four, then all equally briskly: #g("n962-c"). The last rospev is met with only in Tone~7. Besides these rospevy there is one more, common to all the tones and for that reason called "_mechik osmoglasny_"#orig[мечикъ осмогласный], "of the eight tones". The rozvod of this litso is the following:
-]
 #canvas(38, 838, 855, 124, (at, put) => {
   put("n962-3"); st(at, 352, 908.1, 420, 11.73, "g4@434 f4@448 g2@463 f2@522 e2@538 d2@611 e4@673 f4@688 g2@702 f.@720 d4@733")
 })

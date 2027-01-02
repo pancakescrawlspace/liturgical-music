@@ -211,12 +211,9 @@ It is worthy of remark that this same small kulizma is set out by a rozvod in th
 })
 This same place, and with this same rospev, but with an indication of the _middle_ polukulizma, is indicated in the #ru[«Знаменія осмогласнаго пѣнія»] (f.~18 verso).
 
-#[
-#set par(leading: lead(body-size, 13pt), spacing: lead(body-size, 13pt))
 #no(18) In this line there are two cases of a rozvod by a lomka of a stopitsa with an ochko (#ru[«ви#emph[дѣн]ную»], "seen", and #ru[«іезекі#emph[и]лемъ»], "by Ezekiel"; cf.~line No.~15).
 
 The zmiitsa (#ru[«дверь»], "door") is sung here on three voices; worthy of remark is the use of this znamya in place of those which mean almost the same: the middle polukulizma #g("n103-a") in the khomovye redactions, and the dva v chelnu #g("n103-b") in the Resurrection Irmologion; for this reason the whole note _re_ in the exposition of the Syn.~Irmologion with Notes is wrong. The rozvod of the small polukulizma #g("n103-c") (cf.~the old texts in the word #ru[«Іезекилемъ»]) by a strela kryzhevaya with an oblachko is the 3rd interpretation of this znamya in Tone~1 (see Nos.~16 and 17). The exposition of this line is marked in the Joseph text by a likeness of the napev, but with a shifting of the syllables of the text, and in the khomovye texts by a peculiarity of the napev. For example:
-]
 
 Joseph text (cf.~Mez.~and the Syn.~Irm.):
 #canvas(38, 1042, 855, 96, (at, put) => {

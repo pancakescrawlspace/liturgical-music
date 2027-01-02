@@ -6,13 +6,32 @@
 #let U = 0.165mm / 1.45
 #let step = 65.25
 #let signs3 = ("paraklit", "stopitsa", "kryuk", "kr-mr", "kr-sv", "kr-tr", "kr-sv-s", "kr-s", "ot1", "ot2", "ot3", "ot4", "ot5", "ot6", "zapyataya", "zap-kr")
-#let sign(pg, i, s: 1) = if pg == 7 { g("s-" + signs3.at(i - 1), s: s) } else { let two(k) = if k < 10 { "0" + str(k) } else { str(k) }; g("p" + two(pg) + "-" + two(i), s: s) }
+#let sign-name(pg, i) = if pg == 7 { "s-" + signs3.at(i - 1) } else { let two(k) = if k < 10 { "0" + str(k) } else { str(k) }; "p" + two(pg) + "-" + two(i) }
+#let sign(pg, i, s: 1, flat: false) = g(sign-name(pg, i), s: s, flat: flat)
+// How far the lines of a page are to be moved down, so that the signs stay clear of the line above: a list of (y, by), for all
+// that stands at y or lower. close: how far lines with room to spare may come closer together, as a part of their distance
+#let openings(pg, src, more, close) = {
+  let l = ()
+  let (si, y, below) = (0, 0, 0)
+  for s in src.split("\n").filter(s => s.trim() != "") {
+    let w = s.trim().split(" ")
+    if w.at(1) in ("m", "M") { continue }
+    let y1 = if w.at(0) == "." { y + step } else { float(w.at(0)) }
+    let (up, down) = (44, 14) // the letters: a stroke or letter above the line, a tail below it
+    for k in range(s.split("¤").len() - 1) { si += 1; let (_, sy, _, h, b) = P.at(sign-name(pg, si)); up = calc.max(up, (b - sy) * 1.45); down = calc.max(down, (sy + h - b) * 1.45) }
+    let need = up + below + 5 - (y1 - y)
+    if y > 0 and need > 0 and (up > 44 or below > 14) { l.push((y1 - 45, need)) }
+    else if y > 0 and need < 0 and close > 0 and y1 - y < 130 { l.push((y1 - 45, calc.max(need, -close * (y1 - y)))) }
+    (y, below) = (y1, down)
+  }
+  l + more
+}
 
 // A page of the print. Each line of src: its baseline (. : the next line), what it is, and the text; ¤ is the next sign.
 //   |  a full line    >  the same, indented    <  the last line of a paragraph    ><  the same, indented
 //   #<X  a heading, as far as X    #@X  a heading from X on
 //   =  centred    s  centred and spaced    #  a heading, full line    #=  a heading, centred    @X  from X on    m  in the margin
-#let cu-page(pg, src, x: (0, 1240), left: none, mx: 0, top: 150, folio: none, fx: 80, fy: 1800, size: 15pt, hsize: 15.5pt, extra: none) = {
+#let cu-page(pg, src, x: (0, 1240), left: none, mx: 0, top: 150, folio: none, fx: 80, fy: 1800, open: (), close: 0, size: 15pt, hsize: 15.5pt, extra: none) = {
   // with a margin for the numbers and references the print is wider: it is reduced a little
   let full = if left == none { 141mm } else { 150mm }
   let (xa, xb) = x
@@ -20,13 +39,16 @@
   let xr = if left == none { xb } else { left.at(1) }
   let u = full / (xr - xl)
   let z = u / U
-  let put(px, py, c) = place(std.top + std.left, dx: (px - xl) * u, dy: (py - top) * u, c)
+  let opens = openings(pg, src, open, close)
+  let off(y) = opens.filter(o => o.at(0) <= y).map(o => o.at(1)).sum(default: 0)
+  let put(px, py, c, at: auto) = place(std.top + std.left, dx: (px - xl) * u, dy: (py + off(if at == auto { py } else { at }) - top) * u, c)
   let word(t, font, size) = text(font: font, lang: "cu", size: size * z, hyphenate: false, top-edge: "baseline", bottom-edge: "baseline", t)
   nohead
   context pad(x: (141mm - full) / 2, box(width: full, height: 200mm, {
     set par(justify: true, first-line-indent: 0pt, leading: 0pt, spacing: 0pt)
     let si = 0
     let y = 0
+    let my = (-100, 0) // the last line in the margin, and the first of its note: a note is moved as a whole
     for l in src.split("\n").filter(l => l.trim() != "") {
       let w = l.trim().split(" ")
       y = if w.at(0) == "." { y + step } else { float(w.at(0)) }
@@ -35,10 +57,11 @@
       let parts = t.split("¤")
       let c = parts.at(0)
       let body = [#c]
-      for p in parts.slice(1) { si += 1; body = body + sign(pg, si, s: z) + [#p] }
+      for p in parts.slice(1) { si += 1; body = body + sign(pg, si, s: z, flat: true) + [#p] }
+      if mode in ("m", "M") { my = (y, if y - my.at(0) < 72 { my.at(1) } else { y }) }
       if mode == "m" { let c = word(body, slav, 11pt); let wm = measure(box(c)).width; let k = calc.min(1, 222 * u / wm)
-        put(mx - calc.min(wm, 222 * u) / u / 2, y, scale(x: k * 100%, origin: std.top + std.left, box(width: wm + .5pt, c))); continue }
-      if mode == "M" { put(mx, y, place(center, box(word(body, ustav, 14.5pt)))) ; continue }
+        put(mx - calc.min(wm, 222 * u) / u / 2, y, at: my.at(1), scale(x: k * 100%, origin: std.top + std.left, box(width: wm + .5pt, c))); continue }
+      if mode == "M" { put(mx, y, at: my.at(1), place(center, box(word(body, ustav, 14.5pt)))) ; continue }
       let head = mode.starts-with("#")
       let c = if head { word(body, ustav, hsize) } else if mode == "s" { word(text(tracking: .32em, body), slav, size) } else { word(body, slav, size) }
       let ind = if mode.starts-with(">") { 55 } else { 0 }
@@ -63,9 +86,9 @@
   }))
 }
 // a piece of the scan in its place, in units of the page
-#let piece(put, z, name, soft: false) = {
+#let piece(put, z, name, soft: false, at: auto) = {
   let (x, y, w, h, b) = P.at(name)
-  put(x * 1.45, y * 1.45, { place(image("img/" + name + ".svg", width: w * px * z)); if soft { place(image("img/" + name + "-r.png", width: w * px * z)) } })
+  put(x * 1.45, y * 1.45, at: if at == auto { y * 1.45 } else { at }, { place(image("img/" + name + ".svg", width: w * px * z)); if soft { place(image("img/" + name + "-r.png", width: w * px * z)) } })
 }
 #let mark-at(put, z, name, x, y) = { let (_, y0, w, h, b) = P.at("m-" + name); put(x, y - (b - y0) * 1.45, image("img/m-" + name + ".svg", width: w * px * z)) }
 
@@ -98,7 +121,7 @@
 #let cont(c) = par(first-line-indent: 0pt, c)
 // an article of the third part, with its number and references in the margin
 #let art(num, title, mar: [], body) = block(above: if title == none { 3mm } else { 5mm }, below: 0pt, grid(columns: (1fr, 27mm), column-gutter: 4.5mm,
-  { if title != none { sub(above: 0pt, below: 5mm, emph(title)) }; body },
+  { if title != none { sub(above: 0pt, below: 3.8mm, emph(title)) }; body },
   { set text(size: 8.8pt); set par(justify: false, first-line-indent: 0pt, leading: lead(8.8pt, 10.8pt), spacing: lead(8.8pt, 10.8pt) + 2.5pt)
     if num != none { align(center, block(above: 0pt, below: 5mm, text(size: 12pt, weight: "bold", number-type: "lining", str(num)))) }; mar }))
 #let inc(cu, en) = [«#text(lang: "ru", cu)» (#en)]

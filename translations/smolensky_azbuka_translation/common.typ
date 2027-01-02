@@ -30,10 +30,18 @@
 
 // ---- signs ------------------------------------------------------------------------------------------
 #let P = json("img/pieces.json")
-// #g("s-kryuk"): a sign in the line of the text, at the height it has in the print
-#let g(name, s: 1) = {
+// #g("s-kryuk"): a sign in the line of the text, at the height it has in the print. The line is opened as far as a tall sign
+// needs to stay clear of the line above (in the print they run into each other); flat: it is not
+#let g(name, s: 1, flat: false) = {
   let (x, y, w, h, b) = P.at(name)
-  box(width: w * px * s, height: 0pt, place(top + left, dy: -(b - y) * px * s, image("img/" + name + ".svg", width: w * px * s, height: h * px * s)))
+  let (up, down) = ((b - y) * px * s, (y + h - b) * px * s)
+  let img = image("img/" + name + ".svg", width: w * px * s, height: h * px * s)
+  if flat { box(width: w * px * s, height: 0pt, place(top + left, dy: -up, img)) } else { context {
+    let em = text.size
+    let a = calc.max(0pt, up - par.leading.to-absolute() + .32 * em) // what stands above the space between two lines
+    let d = calc.max(0pt, down - .12 * em)
+    box(width: w * px * s, height: a + d, baseline: d, place(top + left, dy: a - up, img))
+  } }
 }
 // a figure on the coordinates of the page: at(x, y, body), put(name)
 #let canvas(x0, y0, w, h, body, u: px, above: 0pt, below: 0pt) = block(width: w * u, height: h * u, above: above, below: below, breakable: false, body(

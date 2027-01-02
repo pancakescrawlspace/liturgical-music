@@ -9,7 +9,7 @@
   #v(3mm)
   This book is two books in one: the primer in which the elder Alexander Mezenets, in 1668, set out the Znamenny notation for the singers of Moscow, and the commentary on it by Stepan Vasilyevich Smolensky (1848–1909), then a teacher in Kazan and later director of the Synodal School in Moscow. The translation follows the only edition (Kazan, 1888), and the misprints listed at its end have been set right in the text.
 
-  _The primer_ stands in Church Slavonic on the left-hand pages, line for line as in the print, with the English facing it. In the notes and tables the English is a help in reading the Slavonic, not a text for singing.
+  _The primer_ stands in Church Slavonic on the left-hand pages, line for line as in the print, with the English facing it. Where the signs of the print run into the line above them, the lines have been set a little further apart. In the notes and tables the English is a help in reading the Slavonic, not a text for singing.
 
   _The signs_ are not set from a font: they have been traced from the print, the black and the red apart. In the tables, which reproduce the writing of five centuries, they are small, and some of the cinnabar marks, pale or blurred in the scan, have kept their place and colour but not a clear shape. Whoever needs to be sure of one of these should look at the print.
 
