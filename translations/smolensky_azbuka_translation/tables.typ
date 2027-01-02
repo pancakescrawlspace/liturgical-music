@@ -50,7 +50,7 @@
         at(x, y + 4 * a + 11.5, left-on(c)) } }
   }
   let n(x, y, c) = at(x - 64, y, box(width: 60 * u, height: 0pt, align(right + horizon, text(size: 6.8pt, style: "italic", c)))) // x: its right edge
-  let h(x, y, c) = context { let w = v.at(4) - 3 - x; let b = text(size: 7.4pt, c); let k = calc.min(1, w * u / measure(b).width); at(x, y, left-on(text(size: 7.4pt * k, c))) }
+  let h(x, y, c, s: 7.4pt) = context { let w = v.at(4) - 3 - x; let b = text(size: s, c); let k = calc.min(1, w * u / measure(b).width); at(x, y, left-on(text(size: s * k, c))) }
   body(s, n, h)
 })
 // the words of the lines: w(no, where, (column, Slavonic, English), …)
@@ -61,6 +61,6 @@
   v(3mm)
   for (no, where, ..v) in rows.pos() {
     block(above: 8pt, below: 3pt, sticky: true)[*No.~#no.* #h(.5em) #it(where)]
-    for (w, s, e) in v { block(above: 4.5pt, below: 0pt, inset: (left: 8mm), { set par(first-line-indent: 0pt, hanging-indent: 5mm, justify: false); [#text(size: 9pt)[#w:] #sl(size: 12.5pt, s) #linebreak() #if type(e) != str { e } else if e.starts-with("(") { e.replace("'", "’") } else ["#e.replace("'", "’")"]] }) }
+    for (w, s, e) in v { block(above: 4.5pt, below: 0pt, inset: (left: 8mm), { set par(first-line-indent: 0pt, hanging-indent: 5mm, justify: false); [#text(size: 9pt)[#w:] #sl(size: 12.5pt, s) #h(.5em) #if type(e) != str { e } else if e.starts-with("(") { e.replace("'", "’") } else ["#e.replace("'", "’")"]] }) }
   }
 })

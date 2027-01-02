@@ -75,3 +75,7 @@
 #include "table2.typ"
 #include "table3.typ"
 #include "table4.typ"
+#include "table5.typ"
+#include "table6.typ"
+#include "table7.typ"
+#include "table8.typ"
