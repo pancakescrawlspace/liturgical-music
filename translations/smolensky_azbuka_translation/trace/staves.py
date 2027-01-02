@@ -2,7 +2,7 @@
 One line of output for each staff: its left end, the height of its top line, its length and the distance of two lines (pixels of
 the page), then the notes: degree and value (4 a quarter, 2 a half, 1 a whole, . a dot; ^ stem upwards), and x from the left end
 of the staff; | a bar line; ? a doubtful height or value. The reading is a proposal: it is checked by eye against the overlay
-(DIR/sPAGE.png), and corrected in the text. -d: with the heights before rounding."""
+(DIR/sPAGE.png), and corrected in the text. -d: with the heights before rounding. -t: staves without a stroke at the beginning."""
 import sys, os, argparse; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from layers import page
 import numpy as np
@@ -50,6 +50,39 @@ def staves(v):
             if abs(np.interp(q[0],[t[0] for t in k[4]],[t[1] for t in k[4]])-q[1])<6 and q[0]<k[2]-3: k.append(q[0]); break
         else: keep.append(q)
     return sorted(keep,key=lambda q:(q[1]//25,q[0]))
+def open_staves(v):
+    # staves without a stroke at the beginning (the tables of pp. 64-72): five lines at one distance, in windows across the page
+    H,W=v.shape; hl=nd.binary_opening(nd.binary_closing(v>.20,np.ones((1,F*5+1))),np.ones((1,F*14))).astype(float)
+    hl=nd.maximum_filter1d(hl,F,axis=0); As=np.arange(11,13.3,.1); ww,ss=50,10; got=[]
+    def score(c,A):
+        prof=hl[:,c].mean(1); z=np.zeros(H)
+        for k in range(5): z+=np.roll(prof,-int(round(k*A*F)))
+        for k in range(4): z-=.6*np.roll(prof,-int(round((k+.5)*A*F)))
+        return z
+    for X in range(0,int(W/F)-ww,ss):
+        S=np.array([score(slice(X*F,(X+ww)*F),A) for A in As]); b=S.max(0); m=nd.maximum_filter1d(b,F*30)
+        for y in np.where((b==m)&(b>3.0))[0]: got.append([X,y/F,As[S[:,y].argmax()],b[y]])
+    runs=[]
+    for g in got:
+        for r in runs:
+            if 0<=g[0]-r[-1][0]<=3*ss and abs(g[1]-r[-1][1])<2.5: r.append(g); break
+        else: runs.append([g])
+    out=[]
+    for r in runs:
+        if len(r)<4: continue
+        A=float(np.median([g[2] for g in r])); xs=[g[0]+ww/2 for g in r]; yy=[g[1]+2*(g[2]-A) for g in r]
+        line=np.polyfit(xs,yy,1); yl=lambda x: np.polyval(line,x)
+        on=lambda x: sum(hl[min(H-1,max(0,int((yl(x)+k*A+.3)*F))),int(x*F)] for k in range(5))
+        a=xs[0]; 
+        while a>3 and max(on(a-1),on(a-2),on(a-4))>=3: a-=1
+        b=xs[-1]
+        while b<W/F-6 and max(on(b+1),on(b+2),on(b+4))>=3: b+=1
+        out.append([a,yl(a),b,A,[(x,yl(x)) for x in np.linspace(a,b,6)]])
+    keep=[]     # one staff found twice, or a piece of text
+    for q in sorted(out,key=lambda q:q[0]-q[2]):
+        if q[2]-q[0]>100 and not any(abs(q[1]-k[1])<30 and q[0]<k[2] and q[2]>k[0] for k in keep): keep.append(q)
+    return sorted(keep,key=lambda q:(q[0]>W/F*.45,q[1]))
+OPEN=False
 def prepare(p):
     im=page(p); W,H=im.size
     g=np.array(im.convert('L').resize((W*F,H*F),Image.LANCZOS)).astype(float)
@@ -87,7 +120,7 @@ def read(p):
     global _M
     if _M is None: _M=models()
     im,v=prepare(p); H,W=v.shape; res=[]
-    for st in staves(v):
+    for st in (open_staves if OPEN else staves)(v):
         x0,y0,x1,A=st[:4]; bars=sorted(st[5:]); u,yl=lines_out(v,st)
         t=max(0,int((y0-4*A)*F)); b=min(H,int((y0+7.4*A)*F)); l=max(0,int((x0-8)*F)); z=u[t:b,l:min(W,int((x1+16)*F))]; C=[]
         for ty,T,hx,hy,A1 in _M:
@@ -105,12 +138,13 @@ def words(x0,A,items,bars,raw=False):
     out=[]
     for s,x,y,d,ty in items:
         if ty=='K': continue
+        if OPEN and ty in '.2' and (d>9.6 or (ty=='.' and s<.72)): continue     # a joint of the lines
         D=d+(.15 if d<8.6 else -.05 if d>9 else 0)*(ty=='2'); f=abs(D-round(D)); n=('flat' if ty=='b' else name(round(D))+ty)+('?' if f>.38 or s<.70 else '')+(f'[{D:.2f},{s:.2f}]' if raw else ''); out.append((x-x0,n))
     for b in bars: out=[q for q in out if abs(q[0]-b)>.4*A]+[(b,'|')]
     return sorted(out)
 COL={'4':(0,150,0),'2':(210,0,0),'1':(150,0,200),'.':(240,130,0),'b':(0,90,255)}
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('page',type=int,nargs='+'); a.add_argument('-o'); a.add_argument('-d',action='store_true'); a=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('page',type=int,nargs='+'); a.add_argument('-o'); a.add_argument('-d',action='store_true'); a.add_argument('-t',action='store_true'); a=a.parse_args(); OPEN=a.t
     for p in a.page:
         im,res=read(p); S=2; big=im.convert('RGB').resize((im.width*S,im.height*S),Image.LANCZOS); dr=ImageDraw.Draw(big,'RGBA')
         print(f'== {p}',flush=True)

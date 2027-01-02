@@ -67,4 +67,5 @@
 #include "preface.typ"
 #include "notes1.typ"
 #include "notes2.typ"
+#include "notes3.typ"
 #include "table1.typ"

@@ -38,7 +38,7 @@
 // a figure on the coordinates of the page: at(x, y, body), put(name)
 #let canvas(x0, y0, w, h, body, u: px) = block(width: w * u, height: h * u, above: 0pt, below: 0pt, breakable: false, body(
   (x, y, c) => place(top + left, dx: (x - x0) * u, dy: (y - y0) * u, c),
-  name => { let (x, y, w, h, b) = P.at(name); place(top + left, dx: (x - x0) * u, dy: (y - y0) * u, image("img/" + name + ".svg", width: w * u, height: h * u)) },
+  (name, dx: 0, dy: 0) => { let (x, y, w, h, b) = P.at(name); place(top + left, dx: (x + dx - x0) * u, dy: (y + dy - y0) * u, image("img/" + name + ".svg", width: w * u, height: h * u)) },
 ))
 #let centred(c) = place(center + bottom, box(c)) // text centred on a point, its foot on it
 #let left-on(c) = place(left + bottom, box(c))
@@ -71,6 +71,12 @@
 #let note(t, x, a) = {
   if t == "|" { place(top + left, dx: x, dy: -.04 * a, line(angle: 90deg, length: 4.08 * a, stroke: .26 * a)); return }
   if t == "flat" { place(top + left, dx: x - .1 * a, dy: -a, flat-sign(a)); return }
+  if t.contains("/") { // two heads on one stem: "e/c"
+    let (p, q) = t.split("/").map(k => (4 - deg.at(k) / 2) * a)
+    for (i, y) in (p, q).enumerate() { place(top + left, dx: x - .12 * a + i * .24 * a, dy: y, polygon(fill: black, (-.4 * a, -.3 * a), (.4 * a, -.4 * a), (.4 * a, .2 * a), (-.4 * a, .32 * a))) }
+    place(top + left, dx: x + .2 * a, dy: p, line(length: calc.sqrt(.04 + calc.pow((q - p) / a, 2)) * a, angle: 84deg, stroke: .15 * a))
+    place(top + left, dx: x + .42 * a, dy: q - .1 * a, line(angle: 90deg, length: 1.9 * a, stroke: .15 * a)); return
+  }
   let up = t.ends-with("^"); let t = t.trim("^"); let fl = t.starts-with("-"); let t = t.trim("-")
   let d = deg.at(t.slice(0, -1)); let v = t.last(); let y = (4 - d / 2) * a
   for k in range(10, d + 1, step: 2) { place(top + left, dx: x - .75 * a, dy: (4 - k / 2) * a, line(length: 1.5 * a, stroke: .07 * a)) }
@@ -173,3 +179,11 @@
 #let short-rule = align(center, block(above: 3.6mm, below: 3.6mm, line(length: 36mm, stroke: 0.7pt)))
 // a cinnabar mark (m-…) with its middle at x, y
 #let mk(at, name, x, y, s: 1) = { let (a, b, w, h, bl) = P.at("m-" + name); at(x - w * s / 2, y - h * s / 2, image("img/m-" + name + ".svg", width: w * s * px, height: h * s * px)) }
+// one sign of the numbered table (pp. 64-72): its neumes, its staff, its name at the left, a remark at the right
+#let sig(c, n, x, y, w, a, notes, name, lx: 57, r: none, dy: 0) = {
+  let (at, put) = c; put("z" + str(n)); st(at, x, y, w, a, notes, beam: 3.5, bar: false, cl: false)
+  at(lx, y - 7 + dy, block(width: (x - lx - 10) * px, { set par(leading: .42em, justify: false, first-line-indent: (amount: 2.2mm, all: true)); set text(hyphenate: false); lab[#n. #name] }))
+  if r != none { at(x + w + 9, y + 26, place(left + horizon, { set par(leading: .42em, first-line-indent: 0pt); lab(r) })) }
+}
+// a heading of the table: the original, and the translation beneath it; x its middle, y its top
+#let thead(at, x, y, o, e) = at(x, y, place(center + top, { set par(leading: .4em, first-line-indent: 0pt, justify: false); set align(center); text(size: 9.6pt, weight: "bold", ru(o)); linebreak(); text(size: 9pt, style: "italic", e) }))
