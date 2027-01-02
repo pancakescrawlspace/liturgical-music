@@ -78,7 +78,12 @@ of a score video.
     comparative tables (1888), in `translations/smolensky_azbuka_translation/`;
   - V. Undolsky, *Notes for the History of Church Singing in Russia* (1846),
     with its documents of the 17th century in Russian and English, in
-    `translations/undolsky_translation/`.
+    `translations/undolsky_translation/`;
+  - Archpriest D. Razumovsky, *The Liturgical Singing of the Orthodox
+    Graeco-Russian Church. I. Theory and Practice of Church Singing* (1886), a
+    guide to the singing in the Synodal notated books, in
+    `translations/razumovsky_theory_translation/` (pp. 26–29, 103 and 153–172
+    are missing in the scan).
 - **`transcription/`**: the note texts and settings from which the
   transcription tools make the scores again (`pdf/` for PDFs, `scan/` for
   scans).
