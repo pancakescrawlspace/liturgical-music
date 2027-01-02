@@ -47,7 +47,7 @@
   ("9", [Irmos of Ode 2, Tone 1.],
     ([12th–13th c.], [Видите видите ꙗко богъ аꙁъ], "See, see that I am God"),
     ([Joseph text], [Видите видите ꙗкѡ аꙁъ есмь бг҃ъ], "(the same)"),
-    ([Mezenets], [Видите видите ꙗкѡ богъ аꙁъ есмь], [(the same). The second line of the rozvod, #sl(size: 11pt)[И на.], that is "or otherwise", gives another leading of the voice.])),
+    ([Mezenets], [Видите видите ꙗкѡ богъ аꙁъ есмь], [(the same). The second line of the rozvod, #sl(size: 11pt)[И на.], that is "or otherwise", gives another movement of the voice.])),
   ("10", [Irmos of Ode 3, Tone 1; not in the two oldest manuscripts.],
     ([Mezenets], [Ѹтверди владыкѡ христе], "Make firm, O Master Christ")),
   ("11", [Irmos of Ode 3, Tone 1; not in the older manuscripts.],

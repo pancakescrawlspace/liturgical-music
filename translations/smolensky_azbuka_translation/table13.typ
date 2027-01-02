@@ -7,7 +7,7 @@
 #left-half("XIII", (65, 406, 725, 969), ("t13-a", "t13-b", "t13-c", "t13-d"), "518,714,106v 828,699,119", y0: 42)
 #right-half((142, 407, 690, 944, 1191), ("t13-e", "t13-f"), (
     (78, [See: the slozhitiya on 4~degrees.]), (132, [Here the slozhitiya with its own rozvod, in quick singing.]), (224, [In this litso the strela gromnaya for a dva v chelnu.]),
-    (318, [See: the khamila on 4~degrees.]), (364, [Art. 3, see: the strela prostaya for a kryzhevaya with an oblachko.]), (448, [See: the khamila.]), (686, [See: here the khamila with a different soglasie and rozvod.])),
+    (318, [See: the khamila on 4~degrees.]), (364, [Art. 3, see: the strela prostaya for a kryzhevaya with an oblachko.]), (448, [See: the khamila.]), (686, [See: here the khamila with a different concord and rozvod.])),
   y0: 47, (s, n, h) => {
   s(690, 75, 944, "d1@720 d4@747 e4@755 f2@763 e8@781 d8@791 e4@800 d2@810 e4@833 f4@841 |@854 |@857 d4@869 e4@877 f2@885 e4@901 c4@909 d4@918 e4@927 f2@936", "–имъ@708 слав—@742 но@783 бо@835 слав–@866 но@900")
   s(944, 75.4, 1191, "d1@970 d4@996 e4@1002 f2@1013 e8@1029 d8@1038 e4@1046 d2@1061 e4@1085 f4@1093 g2@1109", "–имъ@950 слав———@990 но@1059 бо@1083 про–@1104")

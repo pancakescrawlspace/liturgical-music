@@ -138,14 +138,14 @@ Mezenets's remarks "on the golubchik for a skameitsa and the strela gromnaya for
   st(at, 167, 1020.6, 615, 11.45, "e2@232 e4@263 f4@278 e4@308 d4@322 c4@352 d4@367 e4@383 d4@398 e1@430 d2@457 e4@488 f4@503 g4@592 f4@608 g2@637 e4@667 f4@683 d4@698 e1@729 d1@760")
   syl(at, 1098, "Пре@210 –@248 оу@256 –@282 кра@292 –@327 шен@336 –@378 на@410 Бо@438 –@469 жі@478 —@512 —@552 е@588 —@604 ю@626 сла@658 —@692 во@713 –@737 ю.@746")
 })
-In Mezenets's exposition the stress is for some reason carried over to the syllable #ru[«кра́»], and in consequence of this the exposition in kryuki (right in its own way) is changed so that an essential part of the popevka, over the one word #ru[«преукраше́нная»], "richly adorned", the so-called "rutka"#orig[рутка], is lost; for the strela poezdnaya (#ru[«ше́»]) is shut out of the notation, and the leading of the voice that goes before it, made up of a skameitsa and a palka (#ru[«укра»]), is replaced by a zmiitsa alone.
+In Mezenets's exposition the stress is for some reason carried over to the syllable #ru[«кра́»], and in consequence of this the exposition in kryuki (right in its own way) is changed so that an essential part of the popevka, over the one word #ru[«преукраше́нная»], "richly adorned", the so-called "rutka"#orig[рутка], is lost; for the strela poezdnaya (#ru[«ше́»]) is shut out of the notation, and the movement of the voice that goes before it, made up of a skameitsa and a palka (#ru[«укра»]), is replaced by a zmiitsa alone.
 
 #print-page(101)The two lomki indicated in the S.~Irmologion are not confirmed by the Znamenny expositions. This popevka, the so-called "treslovna"#orig[тресловна], does nevertheless belong to Tone~1, but in a wholly different notation. For example:#tr-fn[#ru[«Твоя побѣдительная десница»], "Thy victorious right hand".]
 #canvas(38, 212, 865, 154, (at, put) => {
   put("n101-1"); st(at, 172, 281.9, 615, 11.62, "e4@257 d4@272 f2@316 e2@361 d2@405 e2@451 e2@495 e4@541 c4@556 d4@600 f4@615 e4@660 d4@675 c2@719 d2@734 e1@781")
   syl(at, 361, "Тво@238 —@273 ѧ@296 по@341 –@367 бѣ@381 –@411 ди@424 –@455 тел@463 —@500 на@528 —@557 ѧ@582 дес@642 –@682 ни@706 —@733 ца.@760")
 })
-The end of this line in Mezenets, with its characteristic triplet (see the Azbuka, f.~11, in the margin at the bottom, and the remark before the line: "a perevodka on three degrees"#orig[переводка въ три степени]), forms a popevka of its own, the so-called "koleso"#orig[колесо], "the wheel", which is signified by just these znamena: #g("n101-a") (see below Nos.~13, 18). Another such leading of the voice by a triplet, the same in its build and likewise with a perevodka on three degrees, but different in the arrangement of the tones, is (see art.~22 in the Azbuka) the sequence of a perevodka, a klyuch and a chelyustka, for example:
+The end of this line in Mezenets, with its characteristic triplet (see the Azbuka, f.~11, in the margin at the bottom, and the remark before the line: "a perevodka on three degrees"#orig[переводка въ три степени]), forms a popevka of its own, the so-called "koleso"#orig[колесо], "the wheel", which is signified by just these znamena: #g("n101-a") (see below Nos.~13, 18). Another such movement of the voice by a triplet, the same in its build and likewise with a perevodka on three degrees, but different in the arrangement of the tones, is (see art.~22 in the Azbuka) the sequence of a perevodka, a klyuch and a chelyustka, for example:
 #canvas(38, 530, 855, 46, (at, put) => { put("n101-b") })
 (Cf.~below Nos.~24, 32 and 65; see also in Raz., #ru[«Церк.~пѣніе въ~Р.»], p.~292, the 3rd line, and p.~291, the 7th line.) Both of these very similar litsa, however, are sung in different tones with certain changes. (For example see below Nos.~41, 47.)
 
@@ -239,7 +239,8 @@ The beginning of such a napev meets with confirmation in the khomovye exposition
 })
 In Mezenets's rozvod, in the word #ru[«#emph[от]крылъ»], "uncovered", the bright podchashie is sung with a lomka. All the lines of the Syn.~Irmologion in Tone~2 are set out a fourth lower.
 
-#no(20) The Josephite text is sung thus:
+#pagebreak(weak: true)
+#no(20) The Joseph text is sung thus:
 #canvas(46, 690, 865, 334, (at, put) => {
   st(at, 60, 706.1, 795, 11.98, "f4@127 e4@143 f4@173 g4@188 f4@218 e4@233 d2@261 e4@293 f4@307 g1@338 a2@380 g1@413 a2@440 a4@472 g4@487 f2@515 e2@546 d1@578 f4@607 g4@622 a2@650 f4@682 a4@697 g4@758 e4@773 f1@804 g1@833")
   syl(at, 785, "Пꙋ@111 —@142 ть@164 мор@192 –@229 скі@236 —@282 и@316 вол@352 –@384 нꙋ@390 –@420 ѧ@426 –@443 сѧ@454 пѣ@484 –@515 на@521 –@546 ми@553 сꙋ@626 –@655 хъ@665 ѧ@751 —@772 ви@790 –@814 сѧ@824")
@@ -258,7 +259,7 @@ This popevka is ordinarily set out in Tones 2 and 6 in the following manner:
 #canvas(38, 334, 855, 44, (at, put) => {
   lbl(at, 88, 359, [Tone~2.]); put("n105-a"); lbl(at, 478, 359, [Tone~6.]); put("n105-b")
 })
-Here, as is understandable, the performance in Tone~6 is indicated by the marks one soglasie higher. (See article~3 in the Azbuka, "Of the bright statiya"#orig[о свѣтлой статіи].)
+Here, as is understandable, the performance in Tone~6 is indicated by the marks one concord higher. (See article~3 in the Azbuka, "Of the bright statiya"#orig[о свѣтлой статіи].)
 
 The references from Mezenets's Azbuka point to the zmiitsa (#ru[«явль#emph[шу]юся»], "that was made manifest") and to the strela gromotresvetlaya (without a token, in the word #ru[«три#emph[ста]ты»], "the captains"). The difference between the exposition in Mezenets and in the Syn.~Irmologion is insignificant. It deserves attention that in the Filaret exposition the popevka over the word #ru[«пѣнами»], "with foam" (with a khamila), is repeated with the same znamena over the word #ru[«крѣпокою»], "mighty", in line No.~21.
 
@@ -292,13 +293,13 @@ The absence of a syllable of the text at the note _re_ (see the letter _a_) does
 #canvas(38, 766, 855, 142, (at, put) => {
   put("n106-c"); st(at, 218, 826.1, 545, 11.70, "e2@283 d2@297 c4@329 c4@359 d4@374 e4@389 d1@405 |@449 c2@494 B4@509 B4@540 A2@554 |@598 B4@644 c4@660 d4@674 e4@690 e4@721 d1@737")
   let w(x, c) = at(x, 903, centred(text(size: 9pt, c)))
-  w(335, ["skazni"]); w(518, ["khamila", in Tones 2 and 6]); w(706, ["derbitsa"])
+  w(335, ["svyazni"]); w(518, ["khamila", in Tones 2 and 6]); w(706, ["derbitsa"])
 })
 The second rozvod of #g("n106-d", s: .88) (see #ru[«враги»], "the enemies") is probably an interpretation of this litso in Christianin's rospev.
 
 The meaning of the strela kryzhevaya with an ottyazhka indicated above is kept in this rozvod also. (See also line No.~58.)
 
-#no(23) In this line the chashka is set out, by a lomka, with a skameitsa (see #ru[«возоп#emph[ій]»], "cry out"), and the skameitsa is sung on one degree, wholly as above in line No.~14. The great pauk (which must stand here; cf.~all the other expositions) is set out in accordance with its napev in Tone~2. The marks in the rozvod of this line are given a soglasie lower.
+#no(23) In this line the chashka is set out, by a lomka, with a skameitsa (see #ru[«возоп#emph[ій]»], "cry out"), and the skameitsa is sung on one degree, wholly as above in line No.~14. The great pauk (which must stand here; cf.~all the other expositions) is set out in accordance with its napev in Tone~2. The marks in the rozvod of this line are given a concord lower.
 
 #no(24) This irmos is not met with in the Znamenny manuscripts; the rozvod of the truba (#ru[«Поя»], "singing") consists here of 4 degrees. The klyuch is interpreted in the rozvod by a dark statiya. The popevka "koleso" #g("n106-e", s: .88), consisting of a perevodka, a klyuch and a chelyustka (see above the note to No.~5, and lines Nos.~32 and 41), is performed here with the triplet _mi, fa, re_.
 
@@ -327,7 +328,7 @@ This line, according to Mezenets's indication (see the Azbuka, f.~12, in the mar
 
 #no(28) This irmos likewise is not met with in the ancient Znamenny manuscripts. The translation into notes, set out in the Syn.~Irmologion with Notes a fourth lower, of necessity admits a low note on the 1st line;#n[On the notes that go down and up beyond the limits of the gamut of the tsefaut scale according to the #ru[«Азбука начальнаго обученія простаго нотнаго пѣнія»], _Azbuka for the Elementary Teaching of Plain Singing by Notes_ (see in the #ru[«Обиходъ нотный»], _Obikhod with Notes_), indications may be found in I.~I.~Voznesensky, #ru[«О церковномъ пѣніи православной Грекорос.~церкви»], _On the Church Singing of the Orthodox Greco-Russian Church_ (pp.~30, 31), and in the article of Archpriest Ivanov, #ru[«Попытки къ возстановленію древне-церковнаго пѣнія»], "Attempts at the Restoration of the Ancient Church Singing" (_Tula Diocesan Gazette_, November 1884, p.~7).] besides this, that translation is wrong in the word #ru[«нѣсть»].
 
-In Mezenets's rozvod the two ottyazhki at the simple and the dark kryuk in the word #ru[«пѣснь»], "song", and at the simple kryuk in the word #ru[«нѣсть»], are likewise wrong; besides this, the lomka shown at the chashka (in the word #ru[«принесу»], "I shall bring") is not set out in the rozvod and ought not to be in this #print-page(108)place. The ending of this line is a litso, the so-called "skachek maly"#orig[скачекъ малый], "the little leap", which is met with in Tones 2, 6 and 8 (cf.~in Raz., #ru[«Церк.~п.~въ~Р.»], p.~292, the 1st litso above):
+In Mezenets's rozvod the two ottyazhki at the simple and the dark kryuk in the word #ru[«пѣснь»], "song", and at the simple kryuk in the word #ru[«нѣсть»], are likewise wrong; besides this, the lomka shown at the chashka (in the word #ru[«принесу»], "I shall bring") is not set out in the rozvod and ought not to be in this #print-page(108)place. The ending of this line is a litso, the so-called "skachek maly"#orig[скачекъ малый], "the small leap", which is met with in Tones 2, 6 and 8 (cf.~in Raz., #ru[«Церк.~п.~въ~Р.»], p.~292, the 1st litso above):
 #canvas(38, 172, 855, 66, (at, put) => {
   put("n108-a"); lbl(at, 440, 212, [or:])
   st(at, 490, 183.9, 316, 11.70, "c4@572 e4@587 d4@631 c4@677 d1@693 B4@736 c4@752 d1@798")
@@ -399,7 +400,7 @@ In the khomovye expositions of this line the use of a palka in place of a golubc
   st(at, 293, 850.0, 346, 11.95, "f4@361 g4@376 a2@404 g4@436 e4@451 |@480 c4@541 d4@556 e2@585 d2@614"); at(497, 850, clef(11.95 * px))
   syl(at, 931, "По@352 –@376 не@384 –@418 же@431 По@533 –@559 не@574 –@596 же@604")
 })
-#par(first-line-indent: 0pt)[points to a difference which exists in the ending, or conclusion, of the preceding popevka in this irmos, since in comparison with Mezenets's exposition these beginnings are adduced in the greater soglasie "fa, sol, la" (or a fourth lower: "ut, re, mi"). A litso that answers to it, with a rospev of the strela gromnaya on the same 4 degrees, is shown in Raz.~(#ru[«Церк.~П.~въ~Р.»], p.~293, No.~3 from above).]
+#par(first-line-indent: 0pt)[points to a difference which exists in the ending, or conclusion, of the preceding popevka in this irmos, since in comparison with Mezenets's exposition these beginnings are adduced in the major concord "fa, sol, la" (or a fourth lower: "ut, re, mi"). A litso that answers to it, with a rospev of the strela gromnaya on the same 4 degrees, is shown in Raz.~(#ru[«Церк.~П.~въ~Р.»], p.~293, No.~3 from above).]
 #canvas(38, 1062, 855, 124, (at, put) => {
   put("n110-4"); st(at, 235, 1131.7, 395, 11.70, "f4@316 g4@331 f4@375 e4@391 d4@436 e4@451 f4@466 g4@482 f2@540 e4@557 f4@572 g1@603")
   lbl(at, 645, 1160, [(see the next line).])
@@ -477,7 +478,7 @@ This irmos is not met with in the ancient manuscripts.
   st(at, 294, 344.6, 306, 11.78, "e1@364 d2@390 d2@421 d4@451 c4@466 d4@496 f4@511 d4@525 e1@558 d1@587")
   syl(at, 424, "Безд@324 нꙋ@380 из@408 –@430 сꙋ@438 —@464 ши@498 —@529 вы@550 –@573 и.@582")
 })
-#par(first-line-indent: 0pt)[that is, this litso ("koleso") has been altered only in order to perform at the end of the word an #ru[«#emph[и]»], and not the #ru[«#emph[й]»] which the Old Believers reject (cf.~the forms #ru[«иссоуши»] in the old redactions). It deserves attention that this irmos, #ru[«Дивенъ въ славахъ»], "Wonderful in glories", is set out in the #ru[«Кругъ»] (f.~516 verso), although more exactly as to the znamena and the rospev, yet with the introduction of a perevodka with a lomka and a _podvertka_\; this znamya is three times explained in the Azbuka appended to the #ru[«Кругъ»] (f.~2, on the last line) as a movement in a triplet, while the cinnabar mark "lomka" is not indicated. In the #ru[«Кругъ»] this line is set out in the following manner (cf.~the _cinnabar_ podvertka at the perevodka, for example in lines Nos.~5, 13, 18, 24, 65):]
+#par(first-line-indent: 0pt)[that is, this litso ("koleso") has been altered only in order to perform at the end of the word an #ru[«#emph[и]»], and not the #ru[«#emph[й]»] which the Old Ritualists reject (cf.~the forms #ru[«иссоуши»] in the old redactions). It deserves attention that this irmos, #ru[«Дивенъ въ славахъ»], "Wonderful in glories", is set out in the #ru[«Кругъ»] (f.~516 verso), although more exactly as to the znamena and the rospev, yet with the introduction of a perevodka with a lomka and a _podvertka_\; this znamya is three times explained in the Azbuka appended to the #ru[«Кругъ»] (f.~2, on the last line) as a movement in a triplet, while the cinnabar mark "lomka" is not indicated. In the #ru[«Кругъ»] this line is set out in the following manner (cf.~the _cinnabar_ podvertka at the perevodka, for example in lines Nos.~5, 13, 18, 24, 65):]
 #canvas(38, 664, 855, 74, (at, put) => {
   put("n113-1"); syl(at, 731, "Без@290 днꙋ@338 изъ@398 сꙋ@444 ши@478 —@537 вый.@588")
 })
@@ -491,7 +492,7 @@ The khomovye Znamenny expositions are much more like the exposition in Mezenets;
   syl(at, 1231, "пред@68 –@108 сто@123 —@160 ѧ@191 –@207 ще@221 ю@264 –@281 но@291 –@314 ши.@322")
 })
 
-#print-page(114)However, the last part of this line is set out differently in the Josephite singing books, for example thus:#tr-fn[#ru[«Юноши»], "the youths".]
+#print-page(114)However, the last part of this line is set out differently in the Joseph singing books, for example thus:#tr-fn[#ru[«Юноши»], "the youths".]
 #canvas(38, 170, 855, 152, (at, put) => {
   put("n114-a"); put("n114-b")
   lbl(at, 145, 250, ru[«Кругъ»,]); lbl(at, 118, 274, [f.~530 verso:]); lbl(at, 518, 250, [or]); lbl(at, 510, 274, [thus:])
@@ -551,7 +552,7 @@ Mezenets's explanations of the polukulizma and of the strela gromnaya belong to 
 
 Mezenets's reference to the article "on the pauki"#orig[о паукахъ] belongs to the rospev of this znamya in Tone~4 (see #ru[«явиша#emph[ся]»] and further on #ru[«поющ#emph[ія]»]\; see in Tone~1 line No.~10, in Tone~2 Nos.~23, 25, 29).
 
-2) The perevodka, inserted for a more convenient passage to the bright soglasie, forms, in connection with the following podchashie (#ru[«югу»], "the south wind"), a movement which is signified precisely by the strela poezdnaya. This movement of the voice, which serves as the most usual means of modulation (see, for example, below in the word #ru[«бурею»], "by the storm"), is confirmed on the one hand by the khomovoe exposition (#ru[«югу»]), and on the other by the rozvod in Mezenets, precisely by a perevodka (#ru[«#emph[вла]ги»], "moisture"). In the rozvod in Mezenets the two middle znamena in the word #ru[«вла – – ги»] (a bright kryuk and a stopitsa), which answer to the bright podchashie (see the Jos.~t.), ought in my opinion to be marked with otseki.
+2) The perevodka, inserted for a more convenient passage to the bright concord, forms, in connection with the following podchashie (#ru[«югу»], "the south wind"), a movement which is signified precisely by the strela poezdnaya. This movement of the voice, which serves as the most usual means of modulation (see, for example, below in the word #ru[«бурею»], "by the storm"), is confirmed on the one hand by the khomovoe exposition (#ru[«югу»]), and on the other by the rozvod in Mezenets, precisely by a perevodka (#ru[«#emph[вла]ги»], "moisture"). In the rozvod in Mezenets the two middle znamena in the word #ru[«вла – – ги»] (a bright kryuk and a stopitsa), which answer to the bright podchashie (see the Jos.~t.), ought in my opinion to be marked with otseki.
 
 3) The strela povodnaya with an ottyazhka (see Mez.), on the syllable #ru[«прича#emph[стны]»], "partaking", is distinguished by the quiet mark and is therefore set out at first by a golubchik tikhy. The simple kryuk with a podchashie that stands before it (Mez.), which answers to the podchashie on the syllable #ru[«прича#emph[сте]ни»] (Fil.~t.), is confirmed also by the Joseph "other" rozvod#orig[инъ]. These two half notes (_mi, re_) are left out in the Syn.~Irmologion. In the #ru[«Кругъ»] (f.~537 verso) this part is sung in the same way, but is set out in the following manner:#marked("116-1")[Cf.~the peculiarities of the exposition of this napev in the #ru[«Знам.~осм.~п.»], f.~12 verso.]
 #canvas(38, 676, 855, 80, (at, put) => {
@@ -629,7 +630,7 @@ The exposition in the Syn.~Irm.~holds the middle place between these redactions.
 
 NB. In the Irmologion with Notes the irmoi of Tone~5 are set out a fourth higher.
 
-#no(52) The napev in the word #ru[«людіе»], "people", is the popevka "dolinka menshaya" in its exposition for Tone~5 (cf.~above No.~4), and in the words #ru[«избавль#emph[шему Богу]»], "to God who delivered", a middle kulizma, performed like the middle kulizma in Tone~1, but a soglasie higher (cf.~above No.~2). Both these litsa are fully preserved in all the expositions.
+#no(52) The napev in the word #ru[«людіе»], "people", is the popevka "dolinka menshaya" in its exposition for Tone~5 (cf.~above No.~4), and in the words #ru[«избавль#emph[шему Богу]»], "to God who delivered", a middle kulizma, performed like the middle kulizma in Tone~1, but a concord higher (cf.~above No.~2). Both these litsa are fully preserved in all the expositions.
 
 #no(53) This line is adduced for the interpretation of the "zmiitsa with a slozhitiya"#orig[зміицы со сложитіею] (#ru[«по#emph[я]ше»], "sang"). The rospev of the Irmologion with Notes in this place is wrong. This irmos is not met with in the ancient manuscripts.
 
@@ -668,7 +669,7 @@ The exposition of the Usolye rozvod is like the one indicated here. Comparing ou
 
 In the Jos.~text the dva v chelnu is set out by a rozvod, while in Mezenets a golubchik borzy is inserted (#ru[«быв#emph[ши]»]). In the performance of this litso in Tone~6 too (see above the notes to lines Nos.~14, 21 and 23) the chashka is sung on two degrees, and the skameitsa on one. This litso has been very well preserved in the khomovye expositions\; but the napev in the Irmologion with Notes, on the syllables #ru[«#emph[бывши про]ходима»], "having become passable", is not confirmed by the Znamenny exposition.
 
-The napev in the words #ru[«и всеоружнымъ гробъ»], "and to the men in full armour a tomb", is also a separate litso, similar to the preceding one, the so-called "merezha s paukom"#orig[мережа съ паукомъ], "the net with a spider" (see also the khomovye expositions of lines Nos.~29 and 38). The rospev of the "great" pauk is the same as in Tone~2 (see Mezenets's indication at line No.~38). In this litso the chashka is performed with a lomka upwards (cf.~line No.~14), and the skameitsa on one degree. The last two znamena are evidently wrongly replaced in the Jos.~text by a skameitsa and a palka with a podvertka\; here the leading of the voice does remain the same, but the litso is no longer kept up (cf.~the khomovye expositions).
+The napev in the words #ru[«и всеоружнымъ гробъ»], "and to the men in full armour a tomb", is also a separate litso, similar to the preceding one, the so-called "merezha s paukom"#orig[мережа съ паукомъ], "the net with a spider" (see also the khomovye expositions of lines Nos.~29 and 38). The rospev of the "great" pauk is the same as in Tone~2 (see Mezenets's indication at line No.~38). In this litso the chashka is performed with a lomka upwards (cf.~line No.~14), and the skameitsa on one degree. The last two znamena are evidently wrongly replaced in the Jos.~text by a skameitsa and a palka with a podvertka\; here the movement of the voice does remain the same, but the litso is no longer kept up (cf.~the khomovye expositions).
 
 The further exposition differs in the division of the singing lines, because of the change of the text in the syllables #ru[«богу красная»] and #ru[«богокрасная»].#tr-fn[#ru[«Пѣснь же Богу красная воспѣвашеся»], "and to God a fair song was sung"\; #ru[«Пѣснь же богокрасная воспѣвашеся»], "and a song made fair by God was sung".] The Jos.~text reads thus:
 #print-page(121)
@@ -721,7 +722,7 @@ In the exposition of the Syn.~Irmologion the two eighths ought evidently to be r
 #canvas(38, 448, 855, 74, (at, put) => {
   put("n122-1"); syl(at, 515, "о@362 —@376 дер@401 жи@432 –@485 ма@518 бѣ@581")
 })
-#par(first-line-indent: 0pt)[that is, the interpretation by a dva v chelnu has been preferred to the original. Besides this, the last small polukulizma by no means expresses the leading of the voice that is required, and ought to be replaced either by a simple statiya with a podvertka, that is, #g("n122-b", s: .85), as an indication of the musical and rhythmic completeness of this line among the others, or else by a simple statiya which forms, in connection with what goes before, the popevka "podvertka" (see article~3 in the Azbuka).]
+#par(first-line-indent: 0pt)[that is, the interpretation by a dva v chelnu has been preferred to the original. Besides this, the last small polukulizma by no means expresses the movement of the voice that is required, and ought to be replaced either by a simple statiya with a podvertka, that is, #g("n122-b", s: .85), as an indication of the musical and rhythmic completeness of this line among the others, or else by a simple statiya which forms, in connection with what goes before, the popevka "podvertka" (see article~3 in the Azbuka).]
 
 #no(65) The napev #ru[«во еже пѣти»], "that we may sing", with its unsymmetrical disposition of the text, is an ordinary popevka in Tones 2, 6 and 8, the so-called "skachek maly", represented in the following manner:
 #canvas(38, 740, 855, 66, (at, put) => { put("n122-2") })
@@ -737,7 +738,7 @@ This irmos is not met with in the ancient Znamenny manuscripts.
 })
 #no(67) The indication of this line by Mezenets through a palka with a khamila is inexplicable, because the ordinary popevka of Tones 4, 6 and 8, #g("n123-a", s: .85), the so-called "nakidka"#orig[накидка] (cf.~the khomovye expositions, likewise No.~69 at the beginning and No.~70; the variant reading in No.~77; cf.~also Raz., #ru[«Церк.~п.~въ~Р.»], p.~291, the sixth litso from above), is adduced further on in its genuine form. Cf.~also the shifting of the napev in the syllables #ru[«#emph[расши]ришася»], "were enlarged", in the Joseph text and the Syn.~Irmologion.
 
-#no(68) This line indicates the rospev of the middle kulizma _at the end_ of Tones 2 and 6 (cf.~No.~60). In the Joseph text the rozvod of this kulizma is set out in cinnabar above. The rozvod of the 15th century presents in this line an inexplicable contradiction. The znamya that precedes the kulizma, the dva v chelnu, is sung here "on four degrees, as though a zmiitsa with a statiya #g("n123-b", s: .9), or a middle polukulizma #g("n123-c", s: .9)"#orig[въ четыре степени, аки бы зміица со статіею …, или полукулизмы средняя …] (see art.~24 in the Azbuka).
+#no(68) This line indicates the rospev of the middle kulizma _at the end_ of Tones 2 and 6 (cf.~No.~60). In the Joseph text the rozvod of this kulizma is set out in cinnabar above. The rozvod of the 15th century presents in this line an inexplicable discrepancy. The znamya that precedes the kulizma, the dva v chelnu, is sung here "on four degrees, as though a zmiitsa with a statiya #g("n123-b", s: .9), or a middle polukulizma #g("n123-c", s: .9)"#orig[въ четыре степени, аки бы зміица со статіею …, или полукулизмы средняя …] (see art.~24 in the Azbuka).
 
 #no(69) The Joseph text of this line is read in the following manner:#tr-fn[#ru[«Оудивися твой разумъ отъ мене, оуслышавшу преславная велѣнія»], "Thy knowledge is become wonderful to me, who have heard the most glorious decrees".]
 #canvas(38, 578, 865, 210, (at, put) => {
@@ -811,7 +812,7 @@ Cf.~also Mezenets's exposition with the khomovoe one of the 15th century. In the
 
 The exposition #ru[«водное естество»] in the Jos.~text is an altered one, for in the singing manuscripts and in the "singing grammars" of the present century just this litso is often indicated with the words #ru[«воденъ родъ»], "the watery kind".
 
-6) The napev #ru[«тѣмже»], "wherefore", in Mezenets, for want of the mark "udarka" at the strela tryasoglasnaya and because of the absence in the rozvod of an otseka at the bright kryuk, is translated into notes with a quiet rospev. This exposition, however, is hardly right, for the strela tryasoglasnaya in this litso, the so-called "dertitsa"#orig[дерти́ца], is always sung "very briskly"#orig[вельми борзо] and is almost always marked with an udarka. The note _fa_ (the last one) ought to require the presence of a podvertka at the strela tryasoglasnaya (cf.~No.~83, in the word #ru[«#emph[стран]но»], "strangely", in Mezenets), but in this litso it is not put, and is admitted as a passing note (cf.~also the #ru[«Кругъ»], f.~611 verso). The quiet and the brisk exposition of the tryasoglasnaya (cf.~above Nos.~30, 31, 34) presents the following difference in the rhythm and the composition of the napev:
+6) The napev #ru[«тѣмже»], "wherefore", in Mezenets, for want of the mark "udarka" at the strela tryasoglasnaya and because of the absence in the rozvod of an otseka at the bright kryuk, is translated into notes with a quiet rospev. This exposition, however, is hardly right, for the strela tryasoglasnaya in this litso, the so-called "dertitsa"#orig[дерти́ца], is always sung "very briskly"#orig[вельми борзо] and is almost always marked with an udarka. The note _fa_ (the last one) ought to require the presence of a podvertka at the strela tryasoglasnaya (cf.~No.~83, in the word #ru[«#emph[стран]но»], "strange", in Mezenets), but in this litso it is not put, and is admitted as a passing note (cf.~also the #ru[«Кругъ»], f.~611 verso). The quiet and the brisk exposition of the tryasoglasnaya (cf.~above Nos.~30, 31, 34) presents the following difference in the rhythm and the composition of the napev:
 #canvas(38, 490, 855, 74, (at, put) => {
   put("n126-1"); st(at, 351, 508.6, 135, 11.70, "a4@401 g4@417 f2@431 g1@463"); put("n126-2"); st(at, 759, 506.5, 115, 12.08, "a8@787 g8@803 f4@819 g2@848", cl: false)
 })
@@ -900,11 +901,11 @@ The popevka under consideration is met with once more lower down in this irmos, 
 })
 In Potulov (the _Manual_#orig[Руководство], pp.~222–223) this same popevka, met with 6~times in the Theotokion #ru[«Царь небесный»], "The King of heaven", is set out thus:
 #canvas(38, 930, 855, 60, (at, put) => { st(at, 337, 940.6, 256, 11.53, "f4@389 f.@406 g/e@421 a4@449 g8@479 f8@494 a2@522 a.@541 g4@555") })
-All these expositions, however, cannot be acknowledged to be right, for the quiet mark, which is always indicated at the last statiya of this litso, shows neither an "udarka" nor a "very brisk"#orig[вельми борзаго] movement; the ordinary rospev, on the other hand, is altered in a triplet by the insertion of passing notes in eighths, which are indicated neither by the znamena nor by the marks. In the Octoechos and the Feasts with notes of the Syn.~edition this triplet is kept throughout, but in the Obikhods and the Irmologion the variant readings indicated above occur especially often.
+All these expositions, however, cannot be acknowledged to be right, for the quiet mark, which is always indicated at the last statiya of this litso, shows neither an "udarka" nor a "very brisk"#orig[вельми борзаго] movement; the ordinary rospev in a triplet, on the other hand, is altered by the insertion of passing notes in eighths, which are indicated neither by the znamena nor by the marks. In the Octoechos and the Feasts with notes of the Syn.~edition this triplet is kept throughout, but in the Obikhods and the Irmologion the variant readings indicated above occur especially often.
 
 4) The napev #ru[«ея-же»], "which", in place of #ru[«ея же нѣсте видѣло»], "which it had not seen" (eight syllables), is wholly lost in the expositions of Mezenets and in the Syn.~Irmologion, because of the new exposition with the words #ru[«юже не видѣ»] (five syllables), but is preserved in the Jos.~text alike with the khomovoe. In the old expositions with the word #ru[«нѣсть»], and in the new with #ru[«же»], there begins #print-page(130)the middle kulizma #g("n130-a"), which has a peculiar rospev in Tone~8; the rospev of this kulizma is met with 2~times more, in the middle and at the end of this irmos.
 
-5) The strela gromomrachnaya, or vozvodnaya, in the word #ru[«#emph[лю]таго»] (cf.~in Mezenets and in the #ru[«Кругъ»], f.~629) cannot rhythmically replace the skameytsa, which is rightly adduced in the Jos.~text (cf.~the khomov.~t.), the more so as this znamya enters into the composition of the "povorotka" that follows (see the 3rd note to this irmos). Therefore, and in view of the small polukulizma that follows in the litso, the exposition of this place in notes ought to be as follows:
+5) The strela gromomrachnaya, or vozvodnaya, in the word #ru[«#emph[лю]таго»] (cf.~in Mezenets and in the #ru[«Кругъ»], f.~629) cannot rhythmically replace the skameitsa, which is rightly adduced in the Jos.~text (cf.~the khomov.~t.), the more so as this znamya enters into the composition of the "povorotka" that follows (see the 3rd note to this irmos). Therefore, and in view of the small polukulizma that follows in the litso, the exposition of this place in notes ought to be as follows:
 #canvas(38, 328, 855, 98, (at, put) => {
   st(at, 317, 343.4, 215, 11.50, "d4@369 f4@384 e4@415 d4@429 e4@445 f4@460 g1@490"); syl(at, 423, "лю@368 —@391 та@415 —@448 го@479"); lbl(at, 544, 372, [(cf.~the Irm.~with Notes)])
 })
@@ -947,7 +948,7 @@ As to the variant readings see in the Octoechos with Notes the Sunday Theotokion
 
 #no(80) In this line there is the quiet rozvod of the strela povodnaya (cf.~No.~72).
 
-#no(80)#tr-fn[So in the print, for No.~81.] The khamila is sung here with the rozvod _upwards_, as in Tones 1 and 5, but in the upper soglasie.
+#no(80)#tr-fn[So in the print, for No.~81.] The khamila is sung here with the rozvod _upwards_, as in Tones 1 and 5, but in the upper concord.
 
 #no(82) This great kulizma is wholly preserved in the exposition of the 15th century.#n[Lines Nos.~82 and 83 are not adduced in the exposition of the 12th century, since the last leaves of the Resurrection Irmologion are lost.] The Jos.~exposition of this kulizma is more like the 2nd rozvod in Mezenets. In the Irmologion with Notes this kulizma is not preserved. (Cf.~also the #ru[«Кругъ»], f.~651 verso.)
 

@@ -17,7 +17,7 @@
 
   _The scans._ The text and its signs follow the scan on azbyka.ru\; the signs of the tables have been traced from a finer scan of the same copy, on Wikimedia Commons. Both lack pp.~120–121 (the end of the note to line No.~56, the notes to Nos.~57–62 and the beginning of that to No.~63). They have been supplied from another scan, a coarser one and without colour, in which the cinnabar marks are told from the black signs only by their paler tone.
 
-  _Terms._ The names of the signs, marks and melodic figures are kept in transliteration, with their meaning in a note at their first appearance. #ru[_Знамя_] is "znamya", plural "znamena"\; #ru[_напѣвъ_], "napev"\; #ru[_роспѣвъ_], "rospev"\; #ru[_согласіе_], "concord", but "soglasie" in the notes to the lines and in the tables\; #ru[_степень_], "degree"\; #ru[_лицо_], "litso", the short form of a figure as it is written\; #ru[_розводъ_], "rozvod", the same figure written out in simple signs.
+  _Terms._ The names of the signs, marks and melodic figures are kept in transliteration, with their meaning in a note at their first appearance. #ru[_Знамя_] is "znamya", plural "znamena"\; #ru[_напѣвъ_], "napev"\; #ru[_роспѣвъ_], "rospev"\; #ru[_согласіе_], "concord"\; #ru[_степень_], "degree"\; #ru[_лицо_], "litso", the short form of a figure as it is written\; #ru[_розводъ_], "rozvod", the same figure written out in simple signs.
 
   _Quotations_ keep the original, in the spelling of the print: a short one follows the English in parentheses, a longer one stands in a lettered note. The notes with letters are the translation's, the numbered ones Smolensky's. The numbers at the head of the pages are those of the print.
 ]
